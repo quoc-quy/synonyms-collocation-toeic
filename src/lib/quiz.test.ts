@@ -6,6 +6,7 @@ import {
   collectGroupStrings,
   generateMatchRound,
   generateOddOneOutRound,
+  generatePart5ClozeRounds,
   getDistractorTerms,
 } from "./quiz";
 
@@ -96,5 +97,25 @@ describe("quiz and distractor safety", () => {
     expect(round).not.toBeNull();
     expect(round!.options).toHaveLength(4);
     expect(round!.options.filter((o) => o.isOdd)).toHaveLength(1);
+  });
+
+  it("generates Part 5 cloze rounds with 4 unique options including the exact answer", () => {
+    const rng = seededRng(123);
+    const rounds = generatePart5ClozeRounds(
+      generatedDeck.collocations.slice(0, 15),
+      new Set(["g28", "g29", "g30"]),
+      generatedDeck,
+      {},
+      new Set(["c1", "c2"]),
+      10,
+      rng
+    );
+    expect(rounds).toHaveLength(10);
+    for (const r of rounds) {
+      expect(r.options).toHaveLength(4);
+      expect(new Set(r.options.map((o) => o.toLowerCase())).size).toBe(4);
+      expect(r.options).toContain(r.answer);
+      expect(r.sentence).toContain("_____");
+    }
   });
 });

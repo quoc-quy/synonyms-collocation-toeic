@@ -1,167 +1,109 @@
 {
-  "c1": {
-    "sentence": "The operations committee voted to implement a change in our weekend shift rotation.",
-    "answer": "implement",
-    "distractors": ["invent", "imply", "impress"]
-  },
-  "c2": {
-    "sentence": "Management decided to institute a system for tracking visitor badges digitally.",
-    "answer": "institute",
-    "distractors": ["instruct", "insist", "inspect"]
-  },
-  "c3": {
-    "sentence": "Ms. Cho received a promotion in recognition of her exemplary performance this year.",
-    "answer": "exemplary",
-    "distractors": ["empty", "exempt", "excessive"]
-  },
-  "c4": {
-    "sentence": "Before opening the southern factory, engineers completed an exhaustive study of soil drainage.",
-    "answer": "exhaustive",
-    "distractors": ["exhausted", "exclusive", "exotic"]
-  },
-  "c5": {
-    "sentence": "Our software developers work closely with quality analysts to fix bugs rapidly.",
-    "answer": "closely",
-    "distractors": ["narrowly", "tightly", "nearly"]
-  },
-  "c6": {
-    "sentence": "The board members unanimously approve the revised sustainability budget every autumn.",
-    "answer": "unanimously",
-    "distractors": ["anonymously", "unusually", "unevenly"]
-  },
-  "c7": {
-    "sentence": "Every newsletter subscriber receives a redeemable coupon for twenty percent off stationery.",
-    "answer": "redeemable",
-    "distractors": ["readable", "reliable", "removable"]
-  },
-  "c8": {
-    "sentence": "The new training center is conveniently located two blocks from Central Station.",
-    "answer": "conveniently",
-    "distractors": ["commonly", "currently", "constantly"]
-  },
-  "c9": {
-    "sentence": "Sponsoring regional design workshops helped the studio build recognition among architects.",
-    "answer": "recognition",
-    "distractors": ["recollection", "recommendation", "recreation"]
-  },
-  "c10": {
-    "sentence": "All passenger elevators undergo routine maintenance on the first Sunday of each month.",
-    "answer": "routine",
-    "distractors": ["route", "casual", "random"]
-  },
-  "c11": {
-    "sentence": "The bank agreed to waive a fee for new business accounts opened in May.",
-    "answer": "waive",
-    "distractors": ["wave", "waste", "wait"]
-  },
-  "c12": {
-    "sentence": "All panel speakers are asked to arrive punctually for the sound check at nine.",
-    "answer": "punctually",
-    "distractors": ["partially", "plainly", "publicly"]
-  },
-  "c13": {
-    "sentence": "The north parking garage will remain closed for resurfacing until further notice.",
-    "answer": "further",
-    "distractors": ["farther", "future", "former"]
-  },
-  "c14": {
-    "sentence": "Please renew a subscription to our industry journal before your access expires Friday.",
-    "answer": "renew",
-    "distractors": ["repair", "return", "replace"]
-  },
-  "c15": {
-    "sentence": "A neutral mediator helped both contractors settle a disagreement over invoice dates.",
-    "answer": "settle",
-    "distractors": ["seat", "send", "sell"]
-  },
-  "c16": {
-    "sentence": "Heating bills were unusually high in February because of the prolonged cold snap.",
-    "answer": "unusually",
-    "distractors": ["unanimously", "urgently", "utterly"]
-  },
-  "c17": {
-    "sentence": "A higher retail price does not necessarily guarantee longer battery lifespan.",
-    "answer": "necessarily",
-    "distractors": ["needlessly", "naturally", "nearly"]
-  },
-  "c18": {
-    "sentence": "The cafeteria replaced plastic forks and disposable containers with compostable trays.",
-    "answer": "disposable",
-    "distractors": ["dependable", "durable", "divisible"]
-  },
-  "c19": {
-    "sentence": "Clear weekly checkpoints help remote teams achieve a goal ahead of schedule.",
-    "answer": "achieve",
-    "distractors": ["arrive", "approve", "advise"]
-  },
-  "c20": {
-    "sentence": "Our packaging plant switched to environmentally friendly inks made from soy oil.",
-    "answer": "environmentally",
-    "distractors": ["economically", "eventually", "equally"]
-  },
-  "c21": {
-    "sentence": "Annual online orders will nearly double once the mobile checkout launches.",
-    "answer": "nearly",
-    "distractors": ["closely", "hardly", "rarely"]
-  },
-  "c22": {
-    "sentence": "Following electrical testing, the expanded cold storage wing is now fully operational.",
-    "answer": "operational",
-    "distractors": ["optional", "occasional", "original"]
-  },
-  "c23": {
-    "sentence": "Launching the bilingual portal ahead of schedule was a true collaborative effort.",
-    "answer": "collaborative",
-    "distractors": ["collectible", "comparable", "comfortable"]
-  },
-  "c24": {
-    "sentence": "Regional warranty terms may slightly differ depending on local consumer statutes.",
-    "answer": "slightly",
-    "distractors": ["strictly", "sharply", "swiftly"]
-  },
-  "c25": {
-    "sentence": "Emergency evacuation maps must be prominently displayed beside every elevator bank.",
-    "answer": "prominently",
-    "distractors": ["promptly", "properly", "previously"]
-  },
-  "c26": {
-    "sentence": "Our budget espresso machine outperforms any comparable brand in durability tests.",
-    "answer": "comparable",
-    "distractors": ["compatible", "capable", "comfortable"]
-  },
-  "c27": {
-    "sentence": "Candidates need a finance degree or five years of equivalent experience in auditing.",
-    "answer": "equivalent",
-    "distractors": ["evident", "efficient", "eloquent"]
-  },
-  "c28": {
-    "sentence": "Municipal inspectors may impose a fine on shops that block fire exits.",
-    "answer": "impose",
-    "distractors": ["import", "improve", "impress"]
-  },
-  "c29": {
-    "sentence": "All conference sessions begin at nine o'clock unless otherwise stated on your badge.",
-    "answer": "otherwise",
-    "distractors": ["likewise", "elsewhere", "nonetheless"]
-  },
-  "c30": {
-    "sentence": "Our analysts conducted preliminary research before recommending the coastal retail site.",
-    "answer": "preliminary",
-    "distractors": ["primary", "permanent", "prominent"]
-  },
-  "c31": {
-    "sentence": "Laboratory technicians must follow guidelines strictly when handling chemical reagents.",
-    "answer": "guidelines",
-    "distractors": ["headlines", "deadlines", "outlines"]
-  },
-  "c32": {
-    "sentence": "Next month Mr. Patel will assume responsibility for overseeing regional warehouse audits.",
-    "answer": "assume",
-    "distractors": ["assure", "assign", "assist"]
-  },
-  "c33": {
-    "sentence": "Technicians calibrated the ventilation sensors so the cooling unit would operate properly.",
-    "answer": "properly",
-    "distractors": ["promptly", "proudly", "publicly"]
-  }
+  "c1": { "sentence": "The operations committee voted to implement a change in our weekend shift rotation.", "answer": "implement", "distractors": ["invent", "imply", "impress"] },
+  "c2": { "sentence": "Management decided to institute a system for tracking visitor badges digitally.", "answer": "institute", "distractors": ["instruct", "insist", "inspect"] },
+  "c3": { "sentence": "Ms. Cho received a promotion in recognition of her exemplary performance this year.", "answer": "exemplary", "distractors": ["empty", "exempt", "excessive"] },
+  "c4": { "sentence": "Before opening the southern factory, engineers completed an exhaustive study of soil drainage.", "answer": "exhaustive", "distractors": ["exhausted", "exclusive", "exotic"] },
+  "c5": { "sentence": "Our software developers work closely with quality analysts to fix bugs rapidly.", "answer": "closely", "distractors": ["narrowly", "tightly", "nearly"] },
+  "c6": { "sentence": "The board members unanimously approve the revised sustainability budget every autumn.", "answer": "unanimously", "distractors": ["anonymously", "unusually", "unevenly"] },
+  "c7": { "sentence": "Every newsletter subscriber receives a redeemable coupon for twenty percent off stationery.", "answer": "redeemable", "distractors": ["readable", "reliable", "removable"] },
+  "c8": { "sentence": "The new training center is conveniently located two blocks from Central Station.", "answer": "conveniently", "distractors": ["commonly", "currently", "constantly"] },
+  "c9": { "sentence": "Sponsoring regional design workshops helped the studio build recognition among architects.", "answer": "recognition", "distractors": ["recollection", "recommendation", "recreation"] },
+  "c10": { "sentence": "All passenger elevators undergo routine maintenance on the first Sunday of each month.", "answer": "routine", "distractors": ["route", "casual", "random"] },
+  "c11": { "sentence": "The bank agreed to waive a fee for new business accounts opened in May.", "answer": "waive", "distractors": ["wave", "waste", "wait"] },
+  "c12": { "sentence": "All panel speakers are asked to arrive punctually for the sound check at nine.", "answer": "punctually", "distractors": ["partially", "plainly", "publicly"] },
+  "c13": { "sentence": "The north parking garage will remain closed for resurfacing until further notice.", "answer": "further", "distractors": ["farther", "future", "former"] },
+  "c14": { "sentence": "Please renew a subscription to our industry journal before your access expires Friday.", "answer": "renew", "distractors": ["repair", "return", "replace"] },
+  "c15": { "sentence": "A neutral mediator helped both contractors settle a disagreement over invoice dates.", "answer": "settle", "distractors": ["seat", "send", "sell"] },
+  "c16": { "sentence": "Heating bills were unusually high in February because of the prolonged cold snap.", "answer": "unusually", "distractors": ["unanimously", "urgently", "utterly"] },
+  "c17": { "sentence": "A higher retail price does not necessarily guarantee longer battery lifespan.", "answer": "necessarily", "distractors": ["needlessly", "naturally", "nearly"] },
+  "c18": { "sentence": "The cafeteria replaced plastic forks and disposable containers with compostable trays.", "answer": "disposable", "distractors": ["dependable", "durable", "divisible"] },
+  "c19": { "sentence": "Clear weekly checkpoints help remote teams achieve a goal ahead of schedule.", "answer": "achieve", "distractors": ["arrive", "approve", "advise"] },
+  "c20": { "sentence": "Our packaging plant switched to environmentally friendly inks made from soy oil.", "answer": "environmentally", "distractors": ["economically", "eventually", "equally"] },
+  "c21": { "sentence": "Annual online orders will nearly double once the mobile checkout launches.", "answer": "nearly", "distractors": ["closely", "hardly", "rarely"] },
+  "c22": { "sentence": "Following electrical testing, the expanded cold storage wing is now fully operational.", "answer": "operational", "distractors": ["optional", "occasional", "original"] },
+  "c23": { "sentence": "Launching the bilingual portal ahead of schedule was a true collaborative effort.", "answer": "collaborative", "distractors": ["collectible", "comparable", "comfortable"] },
+  "c24": { "sentence": "Regional warranty terms may slightly differ depending on local consumer statutes.", "answer": "slightly", "distractors": ["strictly", "sharply", "swiftly"] },
+  "c25": { "sentence": "Emergency evacuation maps must be prominently displayed beside every elevator bank.", "answer": "prominently", "distractors": ["promptly", "properly", "previously"] },
+  "c26": { "sentence": "Our budget espresso machine outperforms any comparable brand in durability tests.", "answer": "comparable", "distractors": ["compatible", "capable", "comfortable"] },
+  "c27": { "sentence": "Candidates need a finance degree or five years of equivalent experience in auditing.", "answer": "equivalent", "distractors": ["evident", "efficient", "eloquent"] },
+  "c28": { "sentence": "Municipal inspectors may impose a fine on shops that block fire exits.", "answer": "impose", "distractors": ["import", "improve", "impress"] },
+  "c29": { "sentence": "All conference sessions begin at nine o'clock unless otherwise stated on your badge.", "answer": "otherwise", "distractors": ["likewise", "elsewhere", "nonetheless"] },
+  "c30": { "sentence": "Our analysts conducted preliminary research before recommending the coastal retail site.", "answer": "preliminary", "distractors": ["primary", "permanent", "prominent"] },
+  "c31": { "sentence": "Laboratory technicians must follow guidelines strictly when handling chemical reagents.", "answer": "guidelines", "distractors": ["headlines", "deadlines", "outlines"] },
+  "c32": { "sentence": "Next month Mr. Patel will assume responsibility for overseeing regional warehouse audits.", "answer": "assume", "distractors": ["assure", "assign", "assist"] },
+  "c33": { "sentence": "Technicians calibrated the ventilation sensors so the cooling unit would operate properly.", "answer": "properly", "distractors": ["promptly", "proudly", "publicly"] },
+
+  "c34": { "sentence": "Our warehouse team worked overtime to fulfill a request for urgent spare valves.", "answer": "fulfill", "distractors": ["fill", "follow", "finish"] },
+  "c35": { "sentence": "The drop in commuter traffic was primarily due to the summer rail closure.", "answer": "primarily", "distractors": ["privately", "plainly", "prior"] },
+  "c36": { "sentence": "After three days of talks, both unions finally managed to reach an agreement.", "answer": "reach", "distractors": ["touch", "catch", "arrive"] },
+  "c37": { "sentence": "The executive board will announce officially the merger timetable during Friday's press briefing.", "answer": "officially", "distractors": ["efficiently", "offensively", "optionally"] },
+  "c38": { "sentence": "Updated remote expense caps are effective immediately across all domestic offices.", "answer": "effective", "distractors": ["efficient", "effortless", "elective"] },
+  "c39": { "sentence": "Automated sorters distribute evenly incoming parcels among six regional delivery belts.", "answer": "evenly", "distractors": ["eventually", "eagerly", "entirely"] },
+  "c40": { "sentence": "Before migrating customer databases, engineers always take a precaution by encrypting backups.", "answer": "precaution", "distractors": ["preface", "prediction", "preference"] },
+  "c41": { "sentence": "New members must click the confirmation link to activate an account online.", "answer": "activate", "distractors": ["actuate", "accumulate", "accelerate"] },
+  "c42": { "sentence": "Dental checkups are partially covered under our standard employee health plan.", "answer": "partially", "distractors": ["particularly", "patiently", "plainly"] },
+  "c43": { "sentence": "On behalf of the council, I extend our gratitude to every volunteer coordinator.", "answer": "gratitude", "distractors": ["altitude", "aptitude", "magnitude"] },
+  "c44": { "sentence": "A confirmation email will arrive shortly after your wire payment clears.", "answer": "shortly", "distractors": ["briefly", "narrowly", "lightly"] },
+  "c45": { "sentence": "Clients must clear any outstanding balance before requesting an expanded credit limit.", "answer": "outstanding", "distractors": ["outdated", "outgoing", "outspoken"] },
+  "c46": { "sentence": "Storage fees will increase incrementally over the next three fiscal quarters.", "answer": "incrementally", "distractors": ["incidentally", "immediately", "intensely"] },
+  "c47": { "sentence": "Our export desk aims to establish partnerships with regional cold-chain carriers.", "answer": "establish", "distractors": ["estimate", "entitle", "enforce"] },
+  "c48": { "sentence": "The spokesperson plans to issue a statement clarifying the revised warranty terms.", "answer": "issue", "distractors": ["insert", "inspect", "install"] },
+  "c49": { "sentence": "The plant director held an open forum to address a concern about shift lighting.", "answer": "address", "distractors": ["admit", "adjust", "adopt"] },
+  "c50": { "sentence": "Regular filter cleaning keeps industrial air compressors running at optimal performance.", "answer": "optimal", "distractors": ["optional", "optical", "optimistic"] },
+  "c51": { "sentence": "Retail partners eagerly await the launch of our lighter cordless scanner.", "answer": "eagerly", "distractors": ["easily", "evenly", "early"] },
+  "c52": { "sentence": "Forklift operators must exercise caution when turning near the refrigerated loading bay.", "answer": "exercise", "distractors": ["practice", "execute", "examine"] },
+  "c53": { "sentence": "The quiet reading alcove has proved a welcome addition to the staff lounge.", "answer": "welcome", "distractors": ["wealthy", "willing", "weekly"] },
+  "c54": { "sentence": "Several local foundations agreed to contribute financially toward the community coding lab.", "answer": "financially", "distractors": ["finally", "frankly", "formally"] },
+  "c55": { "sentence": "Passengers whose bags were damaged may file a complaint at Counter Four.", "answer": "file", "distractors": ["fill", "fold", "find"] },
+  "c56": { "sentence": "The quarterly budget briefing is tentatively scheduled for Wednesday afternoon in Room 2A.", "answer": "tentatively", "distractors": ["attentively", "marginally", "barely"] },
+  "c57": { "sentence": "Research interns spent two weeks helping analysts compile information on commuter habits.", "answer": "compile", "distractors": ["comply", "compete", "complain"] },
+  "c58": { "sentence": "Express bike couriers serve densely populated neighborhoods much faster than vans.", "answer": "densely", "distractors": ["deeply", "dearly", "dimly"] },
+  "c59": { "sentence": "Direct electronic transfer has become our preferred means of settling supplier bills.", "answer": "preferred", "distractors": ["prepared", "preserved", "prevented"] },
+  "c60": { "sentence": "Updated safety checklists are readily available on every warehouse tablet.", "answer": "readily", "distractors": ["rarely", "really", "rapidly"] },
+
+  "c76": { "sentence": "Dr. Sato is highly regarded across the industry for her battery recycling research.", "answer": "regarded", "distractors": ["rewarded", "recorded", "reminded"] },
+  "c77": { "sentence": "Event organizers reserve the right to relocate outdoor workshops during severe weather.", "answer": "reserve", "distractors": ["preserve", "deserve", "observe"] },
+  "c78": { "sentence": "Meeting the holiday shipping surge required a concentrated effort from every warehouse crew.", "answer": "concentrated", "distractors": ["concerned", "considered", "concluded"] },
+  "c79": { "sentence": "Interns who display initiative during routine audits are often invited back full time.", "answer": "initiative", "distractors": ["initial", "invitation", "invention"] },
+  "c80": { "sentence": "The architectural firm is best known for its critically acclaimed civic museum.", "answer": "acclaimed", "distractors": ["accused", "acquired", "accepted"] },
+  "c81": { "sentence": "Our medical supply division will deal exclusively with certified hospital clinics.", "answer": "exclusively", "distractors": ["excessively", "extensively", "explicitly"] },
+  "c82": { "sentence": "Raw aluminum prices could rise substantially if maritime freight bottlenecks persist.", "answer": "substantially", "distractors": ["subsequently", "sufficiently", "superficially"] },
+  "c83": { "sentence": "Using personal flash drives on accounting terminals is strictly prohibited by policy.", "answer": "strictly", "distractors": ["sharply", "swiftly", "stiffly"] },
+  "c84": { "sentence": "Admission to the weekend small-business seminar is absolutely free for local residents.", "answer": "absolutely", "distractors": ["abundantly", "accurately", "adequately"] },
+  "c85": { "sentence": "The simplified mobile invoice layout was well received by independent contractors.", "answer": "received", "distractors": ["recited", "reached", "recalled"] },
+  "c86": { "sentence": "Our regional rail hub continues to rate among the most punctual stations nationwide.", "answer": "rate", "distractors": ["race", "raise", "reach"] },
+  "c87": { "sentence": "Automated barcode labeling will enhance efficiency across all packaging stations.", "answer": "enhance", "distractors": ["enlarge", "enforce", "enclose"] },
+  "c88": { "sentence": "Shorter status meetings helped engineering squads increase productivity by fifteen percent.", "answer": "productivity", "distractors": ["probability", "proximity", "property"] },
+  "c89": { "sentence": "Human resources will conduct a survey next week to assess commuter shuttle routes.", "answer": "conduct", "distractors": ["construct", "connect", "consult"] },
+  "c90": { "sentence": "Compact electric vans have gained widespread popularity among urban delivery fleets.", "answer": "widespread", "distractors": ["wideband", "worldwide", "wholesale"] },
+  "c91": { "sentence": "Former clients consistently speak highly of our customs brokerage specialists.", "answer": "highly", "distractors": ["narrowly", "loudly", "heavily"] },
+  "c92": { "sentence": "Environmental engineers periodically monitor water filtration levels at the coastal plant.", "answer": "periodically", "distractors": ["personally", "permanently", "partially"] },
+  "c93": { "sentence": "Same-day spare parts delivery gives our distributor a decisive competitive edge.", "answer": "edge", "distractors": ["end", "side", "tip"] },
+  "c94": { "sentence": "Prolonged currency fluctuations may adversely influence profit margins on overseas exports.", "answer": "adversely", "distractors": ["actively", "adequately", "alternately"] },
+  "c95": { "sentence": "Film crews must obtain permission from building management before shooting in the atrium.", "answer": "obtain", "distractors": ["contain", "detain", "sustain"] },
+  "c96": { "sentence": "Shareholders should direct questions to the investor relations desk prior to noon.", "answer": "direct", "distractors": ["deliver", "divide", "derive"] },
+  "c97": { "sentence": "Because customs inspections take extra time in December, exporters should plan accordingly.", "answer": "accordingly", "distractors": ["accurately", "additionally", "apparently"] },
+  "c98": { "sentence": "Our legal team completed a thorough review of every subcontractor safety clause.", "answer": "thorough", "distractors": ["through", "thoughtful", "throughout"] },
+  "c99": { "sentence": "Hospital pharmacies choose suppliers with a long track record of reliable service.", "answer": "reliable", "distractors": ["reluctant", "relative", "readable"] },
+  "c100": { "sentence": "Tier-two technicians stayed late to resolve an issue affecting remote printer queues.", "answer": "resolve", "distractors": ["revolve", "reserve", "resign"] },
+  "c101": { "sentence": "Thanks to early rehearsals, the hybrid annual meeting continued to progress smoothly.", "answer": "smoothly", "distractors": ["softly", "slightly", "slowly"] },
+  "c102": { "sentence": "Every passenger aircraft cabin undergoes a rigorous inspection before returning to service.", "answer": "rigorous", "distractors": ["vigorous", "rigid", "risky"] },
+  "c103": { "sentence": "The successful candidate will manage vendor onboarding across four regional hubs.", "answer": "successful", "distractors": ["successive", "sufficient", "suitable"] },
+  "c104": { "sentence": "This acoustic headset was specifically designed for noisy open-plan call centers.", "answer": "specifically", "distractors": ["specially", "sparsely", "speedily"] },
+  "c105": { "sentence": "Our civil engineering unit hopes to win a bid for the harbor footbridge.", "answer": "bid", "distractors": ["bet", "bill", "badge"] },
+  "c106": { "sentence": "The outgoing CEO will deliver a speech honoring long-serving warehouse supervisors.", "answer": "deliver", "distractors": ["declare", "describe", "decide"] },
+  "c107": { "sentence": "The hospital wing was renovated following a generous donation from local alumni.", "answer": "generous", "distractors": ["general", "genuine", "gentle"] },
+  "c108": { "sentence": "Our commuter café offers reasonably priced lunches for neighboring office workers.", "answer": "reasonably", "distractors": ["recently", "readily", "regularly"] },
+  "c109": { "sentence": "Ms. Ortiz had to decline the panel seat because of a prior engagement.", "answer": "prior", "distractors": ["prime", "primary", "private"] },
+  "c110": { "sentence": "Shared warehouse capacity created a mutually beneficial arrangement for both retailers.", "answer": "mutually", "distractors": ["manually", "marginally", "mentally"] },
+  "c111": { "sentence": "Attendance at the autumn career fair grew beyond expectations on both days.", "answer": "beyond", "distractors": ["behind", "beside", "beneath"] },
+  "c112": { "sentence": "The lead auditor brings extensive knowledge of international maritime tax rules.", "answer": "extensive", "distractors": ["expensive", "excessive", "exclusive"] },
+  "c113": { "sentence": "Lower energy consumption was the anticipated outcome of replacing warehouse skylights.", "answer": "anticipated", "distractors": ["appointed", "applied", "approved"] },
+  "c114": { "sentence": "Post-workshop feedback for our new onboarding mentor has remained consistently positive.", "answer": "consistently", "distractors": ["considerably", "constantly", "conveniently"] },
+  "c115": { "sentence": "Please sign the courier tablet to acknowledge receipt of the confidential parcel.", "answer": "acknowledge", "distractors": ["acquire", "accompany", "achieve"] },
+  "c116": { "sentence": "Regrettably, our chief engineer must decline an invitation to the Brussels symposium.", "answer": "decline", "distractors": ["decide", "decrease", "declare"] },
+  "c117": { "sentence": "Automated expense templates are commonly used across mid-sized consulting practices.", "answer": "commonly", "distractors": ["calmly", "closely", "clearly"] },
+  "c118": { "sentence": "Our safety handbook will put emphasis on preventing repetitive wrist strain.", "answer": "emphasis", "distractors": ["energy", "effort", "effect"] },
+  "c119": { "sentence": "All commercial kitchen hoods must undergo an inspection every six months.", "answer": "undergo", "distractors": ["undertake", "understand", "underline"] },
+  "c120": { "sentence": "Airport officials had to take a measure to ease terminal security lines.", "answer": "measure", "distractors": ["manner", "method", "matter"] }
 }

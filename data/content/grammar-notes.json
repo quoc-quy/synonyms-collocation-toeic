@@ -1,0 +1,174 @@
+{
+  "g15": {
+    "title": "Họ từ bắt buộc: Động từ (#15) vs Tính từ (#16)",
+    "pattern": "Động từ (obligate / oblige / force / compel + O + to V) ↔ Tính từ (be obligatory / mandatory / compulsory / required)",
+    "examples": [
+      "Safety codes compel contractors to wear helmets on site. (Động từ + tân ngữ + to V)",
+      "Wearing a safety helmet is mandatory on every construction site. (Tính từ sau be)"
+    ]
+  },
+  "g16": {
+    "title": "Họ từ bắt buộc: Tính từ (#16) vs Động từ (#15)",
+    "pattern": "be + obligatory / mandatory / compulsory / required (to V / for N) ↔ obligate / force / compel + O + to V",
+    "examples": [
+      "Annual data-privacy training is compulsory for all branch staff.",
+      "The lease obligates tenants to maintain exterior signage."
+    ]
+  },
+  "g28": {
+    "title": "Nguyên nhân: Liên từ (#28) vs Giới từ (#29)",
+    "pattern": "Because / since / as / now that + MỆNH ĐỀ (S + V) ↔ Because of / due to / owing to + CỤM DANH TỪ / V-ing",
+    "examples": [
+      "We delayed the shipment because the port was closed. (Liên từ + mệnh đề)",
+      "We delayed the shipment due to the port closure. (Giới từ + cụm danh từ)"
+    ]
+  },
+  "g29": {
+    "title": "Nguyên nhân: Giới từ (#29) vs Liên từ (#28)",
+    "pattern": "Because of / due to / owing to / on account of / in view of + CỤM DANH TỪ ↔ Because / since + MỆNH ĐỀ",
+    "examples": [
+      "Store hours changed on account of electrical repairs. (Giới từ + cụm danh từ)",
+      "Store hours changed since crews were repairing wiring. (Liên từ + mệnh đề)"
+    ]
+  },
+  "g30": {
+    "title": "Nhượng bộ: Liên từ (#30) vs Giới từ (#31)",
+    "pattern": "Although / even though / though / while + MỆNH ĐỀ (S + V) ↔ Despite / in spite of + CỤM DANH TỪ / V-ing",
+    "examples": [
+      "Although freight costs rose, retail prices remained steady. (Liên từ + mệnh đề)",
+      "Despite rising freight costs, retail prices remained steady. (Giới từ + cụm danh từ)"
+    ]
+  },
+  "g31": {
+    "title": "Nhượng bộ: Giới từ (#31) vs Liên từ (#30)",
+    "pattern": "Despite / in spite of / notwithstanding / regardless of + CỤM DANH TỪ (không dùng 'despite of') ↔ Although + MỆNH ĐỀ",
+    "examples": [
+      "In spite of the storm, all regional branches opened on time. (Giới từ + cụm danh từ)",
+      "Even though a storm hit overnight, all branches opened on time. (Liên từ + mệnh đề)"
+    ]
+  },
+  "g32": {
+    "title": "Ngoại trừ: Giới từ (#32) theo sau bởi danh từ / V-ing",
+    "pattern": "Except (for) / other than / apart from / aside from / barring / excluding + CỤM DANH TỪ",
+    "examples": [
+      "All rooms have video conferencing except for the lobby lounge.",
+      "Barring unexpected weather, the courier will arrive before noon."
+    ]
+  },
+  "g50": {
+    "title": "Phân biệt sắc thái nhóm 'nổi tiếng' (#50)",
+    "pattern": "famous / well-known (trung tính) • popular (được ưa chuộng) • renowned / celebrated / distinguished (danh tiếng cao, trang trọng)",
+    "nuance": "Popular nhấn mạnh số đông yêu thích; famous và well-known mang nghĩa phổ biến chung; renowned, celebrated và distinguished dùng trong bối cảnh trang trọng để ca ngợi thành tựu chuyên môn; prominent chỉ vị thế nổi bật trong ngành.",
+    "examples": [
+      "The compact charger is our most popular travel accessory. (được nhiều người mua)",
+      "A renowned surgeon will deliver the opening keynote. (danh tiếng học thuật/chuyên môn)"
+    ]
+  },
+  "g67": {
+    "title": "Phân biệt sắc thái và cấu trúc nhóm 'bị hỏng' (#67)",
+    "pattern": "Động từ (malfunction / break down / fail / stop working / go down) ↔ Cụm tính từ (be out of order)",
+    "nuance": "Out of order luôn đi sau động từ to be (The elevator is out of order), không dùng làm động từ chính. Malfunction và fail hay dùng cho thiết bị kỹ thuật; go down hay dùng cho hệ thống mạng/máy chủ; break down dùng cho xe cộ và máy móc.",
+    "examples": [
+      "The third-floor copier is out of order until tomorrow morning. (be + out of order)",
+      "The payment server went down briefly during peak checkout hours. (động từ)"
+    ]
+  },
+  "g71": {
+    "title": "Phân biệt sắc thái nhóm 'trì hoãn' (#71)",
+    "pattern": "delay / postpone / put off (dời lại) • reschedule (đổi sang lịch mới cụ thể) • suspend (tạm đình chỉ hoạt động)",
+    "nuance": "Reschedule luôn ngụ ý đã hoặc sẽ ấn định ngày giờ mới; suspend là tạm ngừng một dịch vụ hoặc quy trình đang chạy; defer thường dùng trong tài chính/hành chính (defer payment).",
+    "examples": [
+      "We rescheduled the vendor briefing from Tuesday to Thursday afternoon.",
+      "The airline temporarily suspended direct flights during runway repairs."
+    ]
+  },
+  "g110": {
+    "title": "Họ từ hợp tác: Động từ (#110) vs Tính từ (#111)",
+    "pattern": "collaborate / cooperate / team up + with + ai (Động từ) ↔ collaborative / cooperative + Danh từ (Tính từ)",
+    "examples": [
+      "Our engineers will collaborate with local universities on battery testing.",
+      "The launch succeeded through a collaborative effort across three offices."
+    ]
+  },
+  "g111": {
+    "title": "Họ từ hợp tác: Tính từ (#111) vs Động từ (#110)",
+    "pattern": "collaborative / cooperative (đứng trước danh từ hoặc sau be) ↔ collaborate with / cooperate with (động từ)",
+    "examples": [
+      "She fostered a cooperative workplace where teams share feedback openly.",
+      "Both divisions cooperated with inspectors throughout the safety audit."
+    ]
+  },
+  "g139": {
+    "title": "Trạng từ nối đối lập (#139) vs Liên từ (#30)",
+    "pattern": "Mệnh đề 1; however / nonetheless / nevertheless, Mệnh đề 2 (cần dấu chấm hoặc chấm phẩy, KHÔNG nối hai mệnh đề chỉ bằng dấu phẩy)",
+    "examples": [
+      "Shipping rates increased; however, our retail catalog prices stayed fixed.",
+      "Although shipping rates increased, our retail catalog prices stayed fixed."
+    ]
+  },
+  "g140": {
+    "title": "Trạng từ nối bổ sung (#140)",
+    "pattern": "Mệnh đề 1; moreover / furthermore / additionally / in addition / besides, Mệnh đề 2",
+    "examples": [
+      "The venue sits near the subway; moreover, it offers free underground parking.",
+      "In addition to its low cost, the printer uses recyclable toner cartridges."
+    ]
+  },
+  "g141": {
+    "title": "Trạng từ nối kết quả (#141)",
+    "pattern": "Mệnh đề 1; therefore / consequently / hence / thus / accordingly / as a result, Mệnh đề 2",
+    "examples": [
+      "Raw steel prices doubled; therefore, we revised our quarterly quotation.",
+      "Inventory fell below target; consequently, the plant added a Saturday shift."
+    ]
+  },
+  "g166": {
+    "title": "Phân biệt sắc thái nhóm 'trang phục' (#166)",
+    "pattern": "clothes (số nhiều) • clothing / attire / apparel (danh từ không đếm được) • garment / outfit / uniform (đếm được)",
+    "nuance": "Attire dùng cho quy định trang phục công sở (business attire); apparel dùng trong thương mại/ngành may mặc (athletic apparel); garment chỉ từng món quần áo đơn lẻ; uniform là đồng phục; costume là trang phục biểu diễn/hóa trang.",
+    "examples": [
+      "All seminar attendees are asked to wear formal business attire.",
+      "Each waterproof garment is inspected before leaving the textile plant."
+    ]
+  },
+  "g173": {
+    "title": "Họ từ Attend: Người tham dự (#173) vs Người phục vụ (#174) vs Số lượng (#175)",
+    "pattern": "Attendee (người tham dự) • Attendant (nhân viên phục vụ) • Attendance (sự/số người tham dự)",
+    "examples": [
+      "Every attendee received a printed agenda at the registration table.",
+      "A parking attendant directed arriving guests toward the lower deck."
+    ]
+  },
+  "g174": {
+    "title": "Họ từ Attend: Người phục vụ (#174) vs Người tham dự (#173)",
+    "pattern": "Attendant / server / waiter (nhân viên phục vụ) ↔ Attendee / participant (người tham dự sự kiện)",
+    "examples": [
+      "The flight attendant assisted passengers with stowing carry-on bags.",
+      "Over two hundred attendees joined the morning logistics keynote."
+    ]
+  },
+  "g175": {
+    "title": "Họ từ Attend: Số người tham dự (#175) vs Danh từ chỉ người (#173, #174)",
+    "pattern": "Attendance / turnout (danh từ chỉ sự tham dự hoặc số lượng người có mặt)",
+    "examples": [
+      "Strong attendance at the autumn trade show led us to book a larger hall.",
+      "All participants must wear name badges inside the workshop rooms."
+    ]
+  },
+  "g178": {
+    "title": "Họ từ Reception: Địa điểm (#178) vs Nhân sự (#179)",
+    "pattern": "Reception area / front desk (khu vực lễ tân — nơi chốn) ↔ Receptionist / front desk staff (nhân viên lễ tân — người)",
+    "examples": [
+      "Visitors should check in at the reception area upon entering the tower.",
+      "The receptionist issued temporary badges to all visiting auditors."
+    ]
+  },
+  "g179": {
+    "title": "Họ từ Reception: Nhân sự (#179) vs Địa điểm (#178)",
+    "pattern": "Receptionist / front desk staff (người trực quầy) ↔ Reception area / front desk (khu vực quầy)",
+    "examples": [
+      "Our front desk staff can arrange airport taxis on short notice.",
+      "Complimentary coffee is available in the ground-floor reception area."
+    ]
+  }
+}
