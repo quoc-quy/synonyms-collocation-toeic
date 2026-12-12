@@ -113,7 +113,7 @@ export default function ProgressPage() {
             Dự báo thẻ đến hạn 7 ngày tới
           </h2>
           <span className="text-[13px] text-ink-2 tabular-nums">
-            Tính từ {todayIso}
+            {hydrated ? `Tính từ ${todayIso}` : ""}
           </span>
         </div>
 

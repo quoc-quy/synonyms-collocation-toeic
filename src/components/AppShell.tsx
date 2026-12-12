@@ -208,7 +208,7 @@ export function AppShell({ children }: { children: React.ReactNode }) {
                 </span>
                 <Link
                   href="/settings/"
-                  className="underline font-semibold"
+                  className="shrink-0 whitespace-nowrap font-semibold underline"
                 >
                   Đổi trong Cài đặt
                 </Link>

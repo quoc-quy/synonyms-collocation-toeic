@@ -8,6 +8,7 @@ const LIGHT = {
   marker: "#FFE14D",
   "marker-ink": "#151B33",
   stamp: "#C62F2A",
+  "stamp-ink": "#FFFFFF",
   approved: "#17795A",
 };
 
@@ -21,6 +22,7 @@ const DARK = {
   marker: "#FFE14D",
   "marker-ink": "#151B33",
   stamp: "#FF7A72",
+  "stamp-ink": "#0E1424",
   approved: "#4FD1A1",
 };
 
@@ -53,6 +55,7 @@ function checkTheme(name: string, palette: typeof LIGHT): boolean {
     ["stamp", palette.stamp, "sheet", palette.sheet],
     ["approved", palette.approved, "sheet", palette.sheet],
     ["biro-ink", palette["biro-ink"], "biro", palette.biro],
+    ["stamp-ink", palette["stamp-ink"], "stamp", palette.stamp],
     ["marker-ink", palette["marker-ink"], "marker", palette.marker],
   ];
 

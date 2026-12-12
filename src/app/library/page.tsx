@@ -146,7 +146,7 @@ export default function LibraryPage() {
             onChange={(e) =>
               setKindFilter(e.target.value as "all" | "group" | "collocation")
             }
-            className="min-h-11 rounded-[6px] border border-rule bg-sheet px-3 text-[14px] text-ink"
+            className="h-11 rounded-[6px] border border-rule bg-sheet px-3 text-[14px] text-ink"
           >
             <option value="all">Tất cả loại</option>
             <option value="group">Nhóm đồng nghĩa</option>
@@ -157,7 +157,7 @@ export default function LibraryPage() {
             aria-label="Lọc theo từ loại"
             value={posFilter}
             onChange={(e) => setPosFilter(e.target.value)}
-            className="min-h-11 rounded-[6px] border border-rule bg-sheet px-3 text-[14px] text-ink"
+            className="h-11 rounded-[6px] border border-rule bg-sheet px-3 text-[14px] text-ink"
           >
             <option value="all">Mọi từ loại</option>
             {ALL_POS.map((p) => (
@@ -171,7 +171,7 @@ export default function LibraryPage() {
             aria-label="Lọc theo ngày học"
             value={dayFilter}
             onChange={(e) => setDayFilter(e.target.value)}
-            className="min-h-11 rounded-[6px] border border-rule bg-sheet px-3 text-[14px] text-ink"
+            className="h-11 rounded-[6px] border border-rule bg-sheet px-3 text-[14px] text-ink"
           >
             <option value="all">Mọi ngày</option>
             {Array.from({ length: 10 }, (_, i) => i + 1).map((d) => (
@@ -185,7 +185,7 @@ export default function LibraryPage() {
             aria-label="Lọc theo trạng thái"
             value={statusFilter}
             onChange={(e) => setStatusFilter(e.target.value)}
-            className="min-h-11 rounded-[6px] border border-rule bg-sheet px-3 text-[14px] text-ink"
+            className="h-11 rounded-[6px] border border-rule bg-sheet px-3 text-[14px] text-ink"
           >
             <option value="all">Mọi trạng thái</option>
             {(Object.keys(STATUS_LABELS) as ItemVisualStatus[]).map((st) => (

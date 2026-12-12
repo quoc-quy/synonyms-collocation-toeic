@@ -235,7 +235,7 @@ export default function SettingsPage() {
                     settings: { ...prev.settings, speechVoice: e.target.value },
                   }))
                 }
-                className="min-h-11 w-full rounded-[6px] border border-rule bg-paper px-3 text-[14px] text-ink"
+                className="h-11 w-full rounded-[6px] border border-rule bg-paper px-3 text-[14px] text-ink"
               >
                 <option value="">Mặc định trình duyệt (en-US)</option>
                 {voices.map((v) => (
