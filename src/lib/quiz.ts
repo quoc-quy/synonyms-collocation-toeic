@@ -143,6 +143,7 @@ export type ReviewQuestion =
       correctAnswer: string;
       explanation: string;
       exampleEn?: string;
+      exampleVi?: string;
     }
   | {
       kind: "multi-select";
@@ -155,6 +156,7 @@ export type ReviewQuestion =
       correctAnswers: string[];
       explanation: string;
       exampleEn?: string;
+      exampleVi?: string;
     }
   | {
       kind: "fill-blank";
@@ -167,6 +169,7 @@ export type ReviewQuestion =
       displayAnswer: string;
       explanation: string;
       fullSentence: string;
+      exampleVi?: string;
     };
 
 export function buildReviewQuestion(
@@ -206,7 +209,7 @@ function buildGroupReviewQuestion(
         const ex = deck.examples[`${group.id}#${idx}`];
         return ex ? { term, ex } : null;
       })
-      .filter((x): x is { term: Term; ex: { en: string; surface: string } } =>
+      .filter((x): x is { term: Term; ex: { en: string; surface: string; vi?: string } } =>
         Boolean(x)
       );
 
@@ -228,6 +231,7 @@ function buildGroupReviewQuestion(
         displayAnswer: picked.ex.surface,
         explanation: `${group.terms[0].text} = ${bucket.map((t) => t.text).join(" = ")} (${meaning})`,
         fullSentence: picked.ex.en,
+        exampleVi: picked.ex.vi,
       };
     }
   }
@@ -258,6 +262,7 @@ function buildGroupReviewQuestion(
       correctAnswers: correctTerms,
       explanation: `${bucket.map((t) => t.text).join(" = ")}`,
       exampleEn: ex?.en,
+      exampleVi: ex?.vi,
     };
   }
 
@@ -279,6 +284,7 @@ function buildGroupReviewQuestion(
       correctAnswer: anchor.text,
       explanation: `${bucket.map((t) => t.text).join(" = ")}`,
       exampleEn: ex0?.en,
+      exampleVi: ex0?.vi,
     };
   }
 
@@ -300,6 +306,7 @@ function buildGroupReviewQuestion(
     correctAnswer: chosenSyn.text,
     explanation: `${anchor.text} = ${chosenSyn.text} (${meaning})`,
     exampleEn: exSyn?.en,
+    exampleVi: exSyn?.vi,
   };
 }
 
@@ -324,6 +331,7 @@ function buildCollocationReviewQuestion(
       displayAnswer: content.answer,
       explanation: `${col.phrase} — ${col.vi}`,
       fullSentence: content.sentence,
+      exampleVi: content.sentenceVi,
     };
   }
 
@@ -341,6 +349,7 @@ function buildCollocationReviewQuestion(
       correctAnswer: content.answer,
       explanation: `${col.phrase} — ${col.vi}`,
       exampleEn: content.sentence,
+      exampleVi: content.sentenceVi,
     };
   }
 
@@ -362,6 +371,7 @@ function buildCollocationReviewQuestion(
     correctAnswer: col.phrase,
     explanation: `${col.phrase} — ${col.vi}`,
     exampleEn: content?.sentence,
+    exampleVi: content?.sentenceVi,
   };
 }
 
@@ -586,6 +596,7 @@ export interface Part5ClozeRound {
   itemId: string;
   sentence: string;
   fullSentence: string;
+  fullSentenceVi?: string;
   options: string[];
   answer: string;
   phrase: string;
@@ -599,6 +610,7 @@ const GRAMMAR_CONTRAST_CLOZE: (Omit<Part5ClozeRound, "options"> & {
     itemId: "g28",
     sentence: "_____ the system upgrade is complete, staff can resume processing orders.",
     fullSentence: "Now that the system upgrade is complete, staff can resume processing orders.",
+    fullSentenceVi: "Vì việc nâng cấp hệ thống đã hoàn tất, nhân viên có thể tiếp tục xử lý đơn hàng.",
     answer: "Now that",
     distractors: ["Due to", "Because of", "Despite"],
     phrase: "now that + mệnh đề",
@@ -608,6 +620,7 @@ const GRAMMAR_CONTRAST_CLOZE: (Omit<Part5ClozeRound, "options"> & {
     itemId: "g29",
     sentence: "Flight departures were delayed _____ severe weather conditions at the hub.",
     fullSentence: "Flight departures were delayed due to severe weather conditions at the hub.",
+    fullSentenceVi: "Các chuyến bay khởi hành bị hoãn do điều kiện thời tiết khắc nghiệt tại trung tâm trung chuyển.",
     answer: "due to",
     distractors: ["because", "since", "although"],
     phrase: "due to + cụm danh từ",
@@ -617,6 +630,7 @@ const GRAMMAR_CONTRAST_CLOZE: (Omit<Part5ClozeRound, "options"> & {
     itemId: "g30",
     sentence: "_____ the budget was tightened, the marketing team exceeded its quarterly target.",
     fullSentence: "Although the budget was tightened, the marketing team exceeded its quarterly target.",
+    fullSentenceVi: "Mặc dù ngân sách bị thắt chặt, đội ngũ tiếp thị vẫn vượt chỉ tiêu quý.",
     answer: "Although",
     distractors: ["Despite", "In spite of", "Because of"],
     phrase: "although + mệnh đề",
@@ -626,6 +640,7 @@ const GRAMMAR_CONTRAST_CLOZE: (Omit<Part5ClozeRound, "options"> & {
     itemId: "g31",
     sentence: "_____ several shipping delays, the exhibition booth opened on schedule.",
     fullSentence: "Despite several shipping delays, the exhibition booth opened on schedule.",
+    fullSentenceVi: "Mặc dù có vài sự chậm trễ khi vận chuyển, gian hàng triển lãm vẫn khai trương đúng lịch.",
     answer: "Despite",
     distractors: ["Although", "Even though", "While"],
     phrase: "despite + cụm danh từ",
@@ -635,6 +650,7 @@ const GRAMMAR_CONTRAST_CLOZE: (Omit<Part5ClozeRound, "options"> & {
     itemId: "g32",
     sentence: "All regional branches are open on Saturday _____ the downtown flagship office.",
     fullSentence: "All regional branches are open on Saturday except for the downtown flagship office.",
+    fullSentenceVi: "Tất cả chi nhánh khu vực đều mở cửa vào thứ Bảy ngoại trừ văn phòng chính ở trung tâm.",
     answer: "except for",
     distractors: ["because", "although", "however"],
     phrase: "except for + cụm danh từ",
@@ -644,6 +660,7 @@ const GRAMMAR_CONTRAST_CLOZE: (Omit<Part5ClozeRound, "options"> & {
     itemId: "g139",
     sentence: "Initial prototypes passed safety testing; _____, manufacturing costs remained above forecast.",
     fullSentence: "Initial prototypes passed safety testing; however, manufacturing costs remained above forecast.",
+    fullSentenceVi: "Các nguyên mẫu ban đầu đã vượt qua kiểm định an toàn; tuy nhiên, chi phí sản xuất vẫn cao hơn dự báo.",
     answer: "however",
     distractors: ["moreover", "therefore", "despite"],
     phrase: "however (trạng từ nối)",
@@ -653,6 +670,7 @@ const GRAMMAR_CONTRAST_CLOZE: (Omit<Part5ClozeRound, "options"> & {
     itemId: "g140",
     sentence: "The new plan lowers monthly fees; _____, it includes free priority shipping.",
     fullSentence: "The new plan lowers monthly fees; moreover, it includes free priority shipping.",
+    fullSentenceVi: "Gói mới giảm phí hàng tháng; hơn nữa, gói còn bao gồm giao hàng ưu tiên miễn phí.",
     answer: "moreover",
     distractors: ["however", "nonetheless", "although"],
     phrase: "moreover (trạng từ nối)",
@@ -662,6 +680,7 @@ const GRAMMAR_CONTRAST_CLOZE: (Omit<Part5ClozeRound, "options"> & {
     itemId: "g141",
     sentence: "Several suppliers raised raw material prices; _____, we adjusted our retail pricing.",
     fullSentence: "Several suppliers raised raw material prices; therefore, we adjusted our retail pricing.",
+    fullSentenceVi: "Một số nhà cung cấp đã tăng giá nguyên liệu thô; do đó, chúng tôi điều chỉnh giá bán lẻ.",
     answer: "therefore",
     distractors: ["nevertheless", "despite", "although"],
     phrase: "therefore (trạng từ nối)",
@@ -687,6 +706,7 @@ export function generatePart5ClozeRounds(
       itemId: col.id,
       sentence: makeClozeSentence(content.sentence, content.answer),
       fullSentence: content.sentence,
+      fullSentenceVi: content.sentenceVi,
       options: shuffle([content.answer, ...content.distractors], rng),
       answer: content.answer,
       phrase: col.phrase,
@@ -700,6 +720,7 @@ export function generatePart5ClozeRounds(
         itemId: gItem.itemId,
         sentence: gItem.sentence,
         fullSentence: gItem.fullSentence,
+        fullSentenceVi: gItem.fullSentenceVi,
         options: shuffle([gItem.answer, ...gItem.distractors], rng),
         answer: gItem.answer,
         phrase: gItem.phrase,

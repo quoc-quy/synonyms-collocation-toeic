@@ -6,6 +6,7 @@ import { DECK, getCollocationById, getGroupById } from "@/lib/deck";
 import { getVisualStatus } from "@/lib/srs";
 import type { ItemProgress, ItemVisualStatus } from "@/types/progress";
 import { SpeakButton } from "./SpeakButton";
+import { TranslationReveal } from "./TranslationReveal";
 
 const STATUS_LABELS: Record<ItemVisualStatus, string> = {
   unseen: "Chưa học",
@@ -157,9 +158,12 @@ export function ItemDetailModal({
                             </p>
                           )}
                           {ex && (
-                            <p className="font-reading mt-1 max-w-[68ch] text-[17px] text-ink-2">
-                              {ex.en}
-                            </p>
+                            <>
+                              <p className="font-reading mt-1 max-w-[68ch] text-[17px] text-ink-2">
+                                {ex.en}
+                              </p>
+                              <TranslationReveal vi={ex.vi} />
+                            </>
                           )}
                         </div>
                         <SpeakButton text={term.text} size="sm" />
@@ -181,6 +185,9 @@ export function ItemDetailModal({
                   <p className="font-reading mt-1 max-w-[68ch] text-[19px] text-ink">
                     {DECK.collocationContent[col.id].sentence}
                   </p>
+                  <TranslationReveal
+                    vi={DECK.collocationContent[col.id].sentenceVi}
+                  />
                 </div>
               )}
             </div>
@@ -200,13 +207,14 @@ export function ItemDetailModal({
                 </p>
               )}
               {grammarNote.examples.length > 0 && (
-                <ul className="mt-2 space-y-1.5">
+                <ul className="mt-2 space-y-2.5">
                   {grammarNote.examples.map((ex, i) => (
                     <li
                       key={i}
                       className="font-reading text-[16px] text-ink"
                     >
-                      {ex}
+                      <p>{ex}</p>
+                      <TranslationReveal vi={grammarNote.examplesVi?.[i]} />
                     </li>
                   ))}
                 </ul>

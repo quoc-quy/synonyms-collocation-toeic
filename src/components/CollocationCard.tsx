@@ -7,6 +7,7 @@ import type { Collocation } from "@/types/deck";
 import { DECK } from "@/lib/deck";
 import { makeClozeSentence } from "@/lib/text";
 import { SpeakButton } from "./SpeakButton";
+import { TranslationReveal } from "./TranslationReveal";
 
 interface CollocationCardProps {
   collocation: Collocation;
@@ -92,6 +93,7 @@ export function CollocationCard({
               <p className="font-reading mt-1.5 max-w-[68ch] text-[19px] text-ink">
                 {content.sentence}
               </p>
+              <TranslationReveal vi={content.sentenceVi} />
               <div className="mt-5">
                 <button
                   type="button"
@@ -168,6 +170,7 @@ export function CollocationCard({
                 <strong className="text-ink">{collocation.phrase}</strong> —{" "}
                 {collocation.vi}
               </p>
+              <TranslationReveal vi={content.sentenceVi} />
             </div>
           )}
         </div>

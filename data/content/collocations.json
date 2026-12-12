@@ -1,109 +1,1052 @@
 {
-  "c1": { "sentence": "The operations committee voted to implement a change in our weekend shift rotation.", "answer": "implement", "distractors": ["invent", "imply", "impress"] },
-  "c2": { "sentence": "Management decided to institute a system for tracking visitor badges digitally.", "answer": "institute", "distractors": ["instruct", "insist", "inspect"] },
-  "c3": { "sentence": "Ms. Cho received a promotion in recognition of her exemplary performance this year.", "answer": "exemplary", "distractors": ["empty", "exempt", "excessive"] },
-  "c4": { "sentence": "Before opening the southern factory, engineers completed an exhaustive study of soil drainage.", "answer": "exhaustive", "distractors": ["exhausted", "exclusive", "exotic"] },
-  "c5": { "sentence": "Our software developers work closely with quality analysts to fix bugs rapidly.", "answer": "closely", "distractors": ["narrowly", "tightly", "nearly"] },
-  "c6": { "sentence": "The board members unanimously approve the revised sustainability budget every autumn.", "answer": "unanimously", "distractors": ["anonymously", "unusually", "unevenly"] },
-  "c7": { "sentence": "Every newsletter subscriber receives a redeemable coupon for twenty percent off stationery.", "answer": "redeemable", "distractors": ["readable", "reliable", "removable"] },
-  "c8": { "sentence": "The new training center is conveniently located two blocks from Central Station.", "answer": "conveniently", "distractors": ["commonly", "currently", "constantly"] },
-  "c9": { "sentence": "Sponsoring regional design workshops helped the studio build recognition among architects.", "answer": "recognition", "distractors": ["recollection", "recommendation", "recreation"] },
-  "c10": { "sentence": "All passenger elevators undergo routine maintenance on the first Sunday of each month.", "answer": "routine", "distractors": ["route", "casual", "random"] },
-  "c11": { "sentence": "The bank agreed to waive a fee for new business accounts opened in May.", "answer": "waive", "distractors": ["wave", "waste", "wait"] },
-  "c12": { "sentence": "All panel speakers are asked to arrive punctually for the sound check at nine.", "answer": "punctually", "distractors": ["partially", "plainly", "publicly"] },
-  "c13": { "sentence": "The north parking garage will remain closed for resurfacing until further notice.", "answer": "further", "distractors": ["farther", "future", "former"] },
-  "c14": { "sentence": "Please renew a subscription to our industry journal before your access expires Friday.", "answer": "renew", "distractors": ["repair", "return", "replace"] },
-  "c15": { "sentence": "A neutral mediator helped both contractors settle a disagreement over invoice dates.", "answer": "settle", "distractors": ["seat", "send", "sell"] },
-  "c16": { "sentence": "Heating bills were unusually high in February because of the prolonged cold snap.", "answer": "unusually", "distractors": ["unanimously", "urgently", "utterly"] },
-  "c17": { "sentence": "A higher retail price does not necessarily guarantee longer battery lifespan.", "answer": "necessarily", "distractors": ["needlessly", "naturally", "nearly"] },
-  "c18": { "sentence": "The cafeteria replaced plastic forks and disposable containers with compostable trays.", "answer": "disposable", "distractors": ["dependable", "durable", "divisible"] },
-  "c19": { "sentence": "Clear weekly checkpoints help remote teams achieve a goal ahead of schedule.", "answer": "achieve", "distractors": ["arrive", "approve", "advise"] },
-  "c20": { "sentence": "Our packaging plant switched to environmentally friendly inks made from soy oil.", "answer": "environmentally", "distractors": ["economically", "eventually", "equally"] },
-  "c21": { "sentence": "Annual online orders will nearly double once the mobile checkout launches.", "answer": "nearly", "distractors": ["closely", "hardly", "rarely"] },
-  "c22": { "sentence": "Following electrical testing, the expanded cold storage wing is now fully operational.", "answer": "operational", "distractors": ["optional", "occasional", "original"] },
-  "c23": { "sentence": "Launching the bilingual portal ahead of schedule was a true collaborative effort.", "answer": "collaborative", "distractors": ["collectible", "comparable", "comfortable"] },
-  "c24": { "sentence": "Regional warranty terms may slightly differ depending on local consumer statutes.", "answer": "slightly", "distractors": ["strictly", "sharply", "swiftly"] },
-  "c25": { "sentence": "Emergency evacuation maps must be prominently displayed beside every elevator bank.", "answer": "prominently", "distractors": ["promptly", "properly", "previously"] },
-  "c26": { "sentence": "Our budget espresso machine outperforms any comparable brand in durability tests.", "answer": "comparable", "distractors": ["compatible", "capable", "comfortable"] },
-  "c27": { "sentence": "Candidates need a finance degree or five years of equivalent experience in auditing.", "answer": "equivalent", "distractors": ["evident", "efficient", "eloquent"] },
-  "c28": { "sentence": "Municipal inspectors may impose a fine on shops that block fire exits.", "answer": "impose", "distractors": ["import", "improve", "impress"] },
-  "c29": { "sentence": "All conference sessions begin at nine o'clock unless otherwise stated on your badge.", "answer": "otherwise", "distractors": ["likewise", "elsewhere", "nonetheless"] },
-  "c30": { "sentence": "Our analysts conducted preliminary research before recommending the coastal retail site.", "answer": "preliminary", "distractors": ["primary", "permanent", "prominent"] },
-  "c31": { "sentence": "Laboratory technicians must follow guidelines strictly when handling chemical reagents.", "answer": "guidelines", "distractors": ["headlines", "deadlines", "outlines"] },
-  "c32": { "sentence": "Next month Mr. Patel will assume responsibility for overseeing regional warehouse audits.", "answer": "assume", "distractors": ["assure", "assign", "assist"] },
-  "c33": { "sentence": "Technicians calibrated the ventilation sensors so the cooling unit would operate properly.", "answer": "properly", "distractors": ["promptly", "proudly", "publicly"] },
-
-  "c34": { "sentence": "Our warehouse team worked overtime to fulfill a request for urgent spare valves.", "answer": "fulfill", "distractors": ["fill", "follow", "finish"] },
-  "c35": { "sentence": "The drop in commuter traffic was primarily due to the summer rail closure.", "answer": "primarily", "distractors": ["privately", "plainly", "prior"] },
-  "c36": { "sentence": "After three days of talks, both unions finally managed to reach an agreement.", "answer": "reach", "distractors": ["touch", "catch", "arrive"] },
-  "c37": { "sentence": "The executive board will announce officially the merger timetable during Friday's press briefing.", "answer": "officially", "distractors": ["efficiently", "offensively", "optionally"] },
-  "c38": { "sentence": "Updated remote expense caps are effective immediately across all domestic offices.", "answer": "effective", "distractors": ["efficient", "effortless", "elective"] },
-  "c39": { "sentence": "Automated sorters distribute evenly incoming parcels among six regional delivery belts.", "answer": "evenly", "distractors": ["eventually", "eagerly", "entirely"] },
-  "c40": { "sentence": "Before migrating customer databases, engineers always take a precaution by encrypting backups.", "answer": "precaution", "distractors": ["preface", "prediction", "preference"] },
-  "c41": { "sentence": "New members must click the confirmation link to activate an account online.", "answer": "activate", "distractors": ["actuate", "accumulate", "accelerate"] },
-  "c42": { "sentence": "Dental checkups are partially covered under our standard employee health plan.", "answer": "partially", "distractors": ["particularly", "patiently", "plainly"] },
-  "c43": { "sentence": "On behalf of the council, I extend our gratitude to every volunteer coordinator.", "answer": "gratitude", "distractors": ["altitude", "aptitude", "magnitude"] },
-  "c44": { "sentence": "A confirmation email will arrive shortly after your wire payment clears.", "answer": "shortly", "distractors": ["briefly", "narrowly", "lightly"] },
-  "c45": { "sentence": "Clients must clear any outstanding balance before requesting an expanded credit limit.", "answer": "outstanding", "distractors": ["outdated", "outgoing", "outspoken"] },
-  "c46": { "sentence": "Storage fees will increase incrementally over the next three fiscal quarters.", "answer": "incrementally", "distractors": ["incidentally", "immediately", "intensely"] },
-  "c47": { "sentence": "Our export desk aims to establish partnerships with regional cold-chain carriers.", "answer": "establish", "distractors": ["estimate", "entitle", "enforce"] },
-  "c48": { "sentence": "The spokesperson plans to issue a statement clarifying the revised warranty terms.", "answer": "issue", "distractors": ["insert", "inspect", "install"] },
-  "c49": { "sentence": "The plant director held an open forum to address a concern about shift lighting.", "answer": "address", "distractors": ["admit", "adjust", "adopt"] },
-  "c50": { "sentence": "Regular filter cleaning keeps industrial air compressors running at optimal performance.", "answer": "optimal", "distractors": ["optional", "optical", "optimistic"] },
-  "c51": { "sentence": "Retail partners eagerly await the launch of our lighter cordless scanner.", "answer": "eagerly", "distractors": ["easily", "evenly", "early"] },
-  "c52": { "sentence": "Forklift operators must exercise caution when turning near the refrigerated loading bay.", "answer": "exercise", "distractors": ["practice", "execute", "examine"] },
-  "c53": { "sentence": "The quiet reading alcove has proved a welcome addition to the staff lounge.", "answer": "welcome", "distractors": ["wealthy", "willing", "weekly"] },
-  "c54": { "sentence": "Several local foundations agreed to contribute financially toward the community coding lab.", "answer": "financially", "distractors": ["finally", "frankly", "formally"] },
-  "c55": { "sentence": "Passengers whose bags were damaged may file a complaint at Counter Four.", "answer": "file", "distractors": ["fill", "fold", "find"] },
-  "c56": { "sentence": "The quarterly budget briefing is tentatively scheduled for Wednesday afternoon in Room 2A.", "answer": "tentatively", "distractors": ["attentively", "marginally", "barely"] },
-  "c57": { "sentence": "Research interns spent two weeks helping analysts compile information on commuter habits.", "answer": "compile", "distractors": ["comply", "compete", "complain"] },
-  "c58": { "sentence": "Express bike couriers serve densely populated neighborhoods much faster than vans.", "answer": "densely", "distractors": ["deeply", "dearly", "dimly"] },
-  "c59": { "sentence": "Direct electronic transfer has become our preferred means of settling supplier bills.", "answer": "preferred", "distractors": ["prepared", "preserved", "prevented"] },
-  "c60": { "sentence": "Updated safety checklists are readily available on every warehouse tablet.", "answer": "readily", "distractors": ["rarely", "really", "rapidly"] },
-
-  "c76": { "sentence": "Dr. Sato is highly regarded across the industry for her battery recycling research.", "answer": "regarded", "distractors": ["rewarded", "recorded", "reminded"] },
-  "c77": { "sentence": "Event organizers reserve the right to relocate outdoor workshops during severe weather.", "answer": "reserve", "distractors": ["preserve", "deserve", "observe"] },
-  "c78": { "sentence": "Meeting the holiday shipping surge required a concentrated effort from every warehouse crew.", "answer": "concentrated", "distractors": ["concerned", "considered", "concluded"] },
-  "c79": { "sentence": "Interns who display initiative during routine audits are often invited back full time.", "answer": "initiative", "distractors": ["initial", "invitation", "invention"] },
-  "c80": { "sentence": "The architectural firm is best known for its critically acclaimed civic museum.", "answer": "acclaimed", "distractors": ["accused", "acquired", "accepted"] },
-  "c81": { "sentence": "Our medical supply division will deal exclusively with certified hospital clinics.", "answer": "exclusively", "distractors": ["excessively", "extensively", "explicitly"] },
-  "c82": { "sentence": "Raw aluminum prices could rise substantially if maritime freight bottlenecks persist.", "answer": "substantially", "distractors": ["subsequently", "sufficiently", "superficially"] },
-  "c83": { "sentence": "Using personal flash drives on accounting terminals is strictly prohibited by policy.", "answer": "strictly", "distractors": ["sharply", "swiftly", "stiffly"] },
-  "c84": { "sentence": "Admission to the weekend small-business seminar is absolutely free for local residents.", "answer": "absolutely", "distractors": ["abundantly", "accurately", "adequately"] },
-  "c85": { "sentence": "The simplified mobile invoice layout was well received by independent contractors.", "answer": "received", "distractors": ["recited", "reached", "recalled"] },
-  "c86": { "sentence": "Our regional rail hub continues to rate among the most punctual stations nationwide.", "answer": "rate", "distractors": ["race", "raise", "reach"] },
-  "c87": { "sentence": "Automated barcode labeling will enhance efficiency across all packaging stations.", "answer": "enhance", "distractors": ["enlarge", "enforce", "enclose"] },
-  "c88": { "sentence": "Shorter status meetings helped engineering squads increase productivity by fifteen percent.", "answer": "productivity", "distractors": ["probability", "proximity", "property"] },
-  "c89": { "sentence": "Human resources will conduct a survey next week to assess commuter shuttle routes.", "answer": "conduct", "distractors": ["construct", "connect", "consult"] },
-  "c90": { "sentence": "Compact electric vans have gained widespread popularity among urban delivery fleets.", "answer": "widespread", "distractors": ["wideband", "worldwide", "wholesale"] },
-  "c91": { "sentence": "Former clients consistently speak highly of our customs brokerage specialists.", "answer": "highly", "distractors": ["narrowly", "loudly", "heavily"] },
-  "c92": { "sentence": "Environmental engineers periodically monitor water filtration levels at the coastal plant.", "answer": "periodically", "distractors": ["personally", "permanently", "partially"] },
-  "c93": { "sentence": "Same-day spare parts delivery gives our distributor a decisive competitive edge.", "answer": "edge", "distractors": ["end", "side", "tip"] },
-  "c94": { "sentence": "Prolonged currency fluctuations may adversely influence profit margins on overseas exports.", "answer": "adversely", "distractors": ["actively", "adequately", "alternately"] },
-  "c95": { "sentence": "Film crews must obtain permission from building management before shooting in the atrium.", "answer": "obtain", "distractors": ["contain", "detain", "sustain"] },
-  "c96": { "sentence": "Shareholders should direct questions to the investor relations desk prior to noon.", "answer": "direct", "distractors": ["deliver", "divide", "derive"] },
-  "c97": { "sentence": "Because customs inspections take extra time in December, exporters should plan accordingly.", "answer": "accordingly", "distractors": ["accurately", "additionally", "apparently"] },
-  "c98": { "sentence": "Our legal team completed a thorough review of every subcontractor safety clause.", "answer": "thorough", "distractors": ["through", "thoughtful", "throughout"] },
-  "c99": { "sentence": "Hospital pharmacies choose suppliers with a long track record of reliable service.", "answer": "reliable", "distractors": ["reluctant", "relative", "readable"] },
-  "c100": { "sentence": "Tier-two technicians stayed late to resolve an issue affecting remote printer queues.", "answer": "resolve", "distractors": ["revolve", "reserve", "resign"] },
-  "c101": { "sentence": "Thanks to early rehearsals, the hybrid annual meeting continued to progress smoothly.", "answer": "smoothly", "distractors": ["softly", "slightly", "slowly"] },
-  "c102": { "sentence": "Every passenger aircraft cabin undergoes a rigorous inspection before returning to service.", "answer": "rigorous", "distractors": ["vigorous", "rigid", "risky"] },
-  "c103": { "sentence": "The successful candidate will manage vendor onboarding across four regional hubs.", "answer": "successful", "distractors": ["successive", "sufficient", "suitable"] },
-  "c104": { "sentence": "This acoustic headset was specifically designed for noisy open-plan call centers.", "answer": "specifically", "distractors": ["specially", "sparsely", "speedily"] },
-  "c105": { "sentence": "Our civil engineering unit hopes to win a bid for the harbor footbridge.", "answer": "bid", "distractors": ["bet", "bill", "badge"] },
-  "c106": { "sentence": "The outgoing CEO will deliver a speech honoring long-serving warehouse supervisors.", "answer": "deliver", "distractors": ["declare", "describe", "decide"] },
-  "c107": { "sentence": "The hospital wing was renovated following a generous donation from local alumni.", "answer": "generous", "distractors": ["general", "genuine", "gentle"] },
-  "c108": { "sentence": "Our commuter café offers reasonably priced lunches for neighboring office workers.", "answer": "reasonably", "distractors": ["recently", "readily", "regularly"] },
-  "c109": { "sentence": "Ms. Ortiz had to decline the panel seat because of a prior engagement.", "answer": "prior", "distractors": ["prime", "primary", "private"] },
-  "c110": { "sentence": "Shared warehouse capacity created a mutually beneficial arrangement for both retailers.", "answer": "mutually", "distractors": ["manually", "marginally", "mentally"] },
-  "c111": { "sentence": "Attendance at the autumn career fair grew beyond expectations on both days.", "answer": "beyond", "distractors": ["behind", "beside", "beneath"] },
-  "c112": { "sentence": "The lead auditor brings extensive knowledge of international maritime tax rules.", "answer": "extensive", "distractors": ["expensive", "excessive", "exclusive"] },
-  "c113": { "sentence": "Lower energy consumption was the anticipated outcome of replacing warehouse skylights.", "answer": "anticipated", "distractors": ["appointed", "applied", "approved"] },
-  "c114": { "sentence": "Post-workshop feedback for our new onboarding mentor has remained consistently positive.", "answer": "consistently", "distractors": ["considerably", "constantly", "conveniently"] },
-  "c115": { "sentence": "Please sign the courier tablet to acknowledge receipt of the confidential parcel.", "answer": "acknowledge", "distractors": ["acquire", "accompany", "achieve"] },
-  "c116": { "sentence": "Regrettably, our chief engineer must decline an invitation to the Brussels symposium.", "answer": "decline", "distractors": ["decide", "decrease", "declare"] },
-  "c117": { "sentence": "Automated expense templates are commonly used across mid-sized consulting practices.", "answer": "commonly", "distractors": ["calmly", "closely", "clearly"] },
-  "c118": { "sentence": "Our safety handbook will put emphasis on preventing repetitive wrist strain.", "answer": "emphasis", "distractors": ["energy", "effort", "effect"] },
-  "c119": { "sentence": "All commercial kitchen hoods must undergo an inspection every six months.", "answer": "undergo", "distractors": ["undertake", "understand", "underline"] },
-  "c120": { "sentence": "Airport officials had to take a measure to ease terminal security lines.", "answer": "measure", "distractors": ["manner", "method", "matter"] }
+  "c1": {
+    "sentence": "The operations committee voted to implement a change in our weekend shift rotation.",
+    "answer": "implement",
+    "distractors": [
+      "invent",
+      "imply",
+      "impress"
+    ],
+    "sentenceVi": "Ủy ban vận hành đã bỏ phiếu thực hiện một thay đổi trong lịch xoay ca cuối tuần của chúng ta."
+  },
+  "c2": {
+    "sentence": "Management decided to institute a system for tracking visitor badges digitally.",
+    "answer": "institute",
+    "distractors": [
+      "instruct",
+      "insist",
+      "inspect"
+    ],
+    "sentenceVi": "Ban quản lý đã quyết định thiết lập một hệ thống theo dõi thẻ khách bằng kỹ thuật số."
+  },
+  "c3": {
+    "sentence": "Ms. Cho received a promotion in recognition of her exemplary performance this year.",
+    "answer": "exemplary",
+    "distractors": [
+      "empty",
+      "exempt",
+      "excessive"
+    ],
+    "sentenceVi": "Cô Cho đã được thăng chức nhằm ghi nhận thành tích xuất sắc của cô trong năm nay."
+  },
+  "c4": {
+    "sentence": "Before opening the southern factory, engineers completed an exhaustive study of soil drainage.",
+    "answer": "exhaustive",
+    "distractors": [
+      "exhausted",
+      "exclusive",
+      "exotic"
+    ],
+    "sentenceVi": "Trước khi mở nhà máy phía nam, các kỹ sư đã hoàn thành một nghiên cứu toàn diện về khả năng thoát nước của đất."
+  },
+  "c5": {
+    "sentence": "Our software developers work closely with quality analysts to fix bugs rapidly.",
+    "answer": "closely",
+    "distractors": [
+      "narrowly",
+      "tightly",
+      "nearly"
+    ],
+    "sentenceVi": "Các lập trình viên phần mềm của chúng tôi phối hợp chặt chẽ với các chuyên viên phân tích chất lượng để nhanh chóng sửa lỗi."
+  },
+  "c6": {
+    "sentence": "The board members unanimously approve the revised sustainability budget every autumn.",
+    "answer": "unanimously",
+    "distractors": [
+      "anonymously",
+      "unusually",
+      "unevenly"
+    ],
+    "sentenceVi": "Các thành viên hội đồng quản trị nhất trí thông qua ngân sách phát triển bền vững đã điều chỉnh vào mỗi mùa thu."
+  },
+  "c7": {
+    "sentence": "Every newsletter subscriber receives a redeemable coupon for twenty percent off stationery.",
+    "answer": "redeemable",
+    "distractors": [
+      "readable",
+      "reliable",
+      "removable"
+    ],
+    "sentenceVi": "Mỗi người đăng ký nhận bản tin đều nhận được một phiếu giảm giá có thể quy đổi để được giảm 20% cho đồ văn phòng phẩm."
+  },
+  "c8": {
+    "sentence": "The new training center is conveniently located two blocks from Central Station.",
+    "answer": "conveniently",
+    "distractors": [
+      "commonly",
+      "currently",
+      "constantly"
+    ],
+    "sentenceVi": "Trung tâm đào tạo mới nằm ở vị trí thuận tiện, cách Ga Trung tâm hai dãy nhà."
+  },
+  "c9": {
+    "sentence": "Sponsoring regional design workshops helped the studio build recognition among architects.",
+    "answer": "recognition",
+    "distractors": [
+      "recollection",
+      "recommendation",
+      "recreation"
+    ],
+    "sentenceVi": "Việc tài trợ các hội thảo thiết kế khu vực đã giúp studio xây dựng uy tín trong giới kiến trúc sư."
+  },
+  "c10": {
+    "sentence": "All passenger elevators undergo routine maintenance on the first Sunday of each month.",
+    "answer": "routine",
+    "distractors": [
+      "route",
+      "casual",
+      "random"
+    ],
+    "sentenceVi": "Tất cả thang máy chở khách đều được bảo trì định kỳ vào Chủ nhật đầu tiên của mỗi tháng."
+  },
+  "c11": {
+    "sentence": "The bank agreed to waive a fee for new business accounts opened in May.",
+    "answer": "waive",
+    "distractors": [
+      "wave",
+      "waste",
+      "wait"
+    ],
+    "sentenceVi": "Ngân hàng đã đồng ý miễn một khoản phí cho các tài khoản doanh nghiệp mới mở trong tháng Năm."
+  },
+  "c12": {
+    "sentence": "All panel speakers are asked to arrive punctually for the sound check at nine.",
+    "answer": "punctually",
+    "distractors": [
+      "partially",
+      "plainly",
+      "publicly"
+    ],
+    "sentenceVi": "Tất cả các diễn giả tọa đàm được đề nghị đến đúng giờ để kiểm tra âm thanh lúc chín giờ."
+  },
+  "c13": {
+    "sentence": "The north parking garage will remain closed for resurfacing until further notice.",
+    "answer": "further",
+    "distractors": [
+      "farther",
+      "future",
+      "former"
+    ],
+    "sentenceVi": "Nhà để xe phía bắc sẽ tiếp tục đóng cửa để trải lại mặt đường cho đến khi có thông báo mới."
+  },
+  "c14": {
+    "sentence": "Please renew a subscription to our industry journal before your access expires Friday.",
+    "answer": "renew",
+    "distractors": [
+      "repair",
+      "return",
+      "replace"
+    ],
+    "sentenceVi": "Vui lòng gia hạn đăng ký tạp chí chuyên ngành của chúng tôi trước khi quyền truy cập của bạn hết hạn vào thứ Sáu."
+  },
+  "c15": {
+    "sentence": "A neutral mediator helped both contractors settle a disagreement over invoice dates.",
+    "answer": "settle",
+    "distractors": [
+      "seat",
+      "send",
+      "sell"
+    ],
+    "sentenceVi": "Một hòa giải viên trung lập đã giúp cả hai nhà thầu giải quyết bất đồng về ngày xuất hóa đơn."
+  },
+  "c16": {
+    "sentence": "Heating bills were unusually high in February because of the prolonged cold snap.",
+    "answer": "unusually",
+    "distractors": [
+      "unanimously",
+      "urgently",
+      "utterly"
+    ],
+    "sentenceVi": "Hóa đơn sưởi ấm cao bất thường trong tháng Hai do đợt rét kéo dài."
+  },
+  "c17": {
+    "sentence": "A higher retail price does not necessarily guarantee longer battery lifespan.",
+    "answer": "necessarily",
+    "distractors": [
+      "needlessly",
+      "naturally",
+      "nearly"
+    ],
+    "sentenceVi": "Giá bán lẻ cao hơn không nhất thiết đảm bảo tuổi thọ pin dài hơn."
+  },
+  "c18": {
+    "sentence": "The cafeteria replaced plastic forks and disposable containers with compostable trays.",
+    "answer": "disposable",
+    "distractors": [
+      "dependable",
+      "durable",
+      "divisible"
+    ],
+    "sentenceVi": "Nhà ăn đã thay thế nĩa nhựa và hộp đựng dùng một lần bằng các khay có thể phân hủy sinh học."
+  },
+  "c19": {
+    "sentence": "Clear weekly checkpoints help remote teams achieve a goal ahead of schedule.",
+    "answer": "achieve",
+    "distractors": [
+      "arrive",
+      "approve",
+      "advise"
+    ],
+    "sentenceVi": "Các mốc kiểm tra hàng tuần rõ ràng giúp các nhóm làm việc từ xa đạt được mục tiêu trước thời hạn."
+  },
+  "c20": {
+    "sentence": "Our packaging plant switched to environmentally friendly inks made from soy oil.",
+    "answer": "environmentally",
+    "distractors": [
+      "economically",
+      "eventually",
+      "equally"
+    ],
+    "sentenceVi": "Nhà máy đóng gói của chúng tôi đã chuyển sang sử dụng mực in thân thiện với môi trường làm từ dầu đậu nành."
+  },
+  "c21": {
+    "sentence": "Annual online orders will nearly double once the mobile checkout launches.",
+    "answer": "nearly",
+    "distractors": [
+      "closely",
+      "hardly",
+      "rarely"
+    ],
+    "sentenceVi": "Số đơn hàng trực tuyến hàng năm sẽ tăng gần gấp đôi sau khi tính năng thanh toán trên di động ra mắt."
+  },
+  "c22": {
+    "sentence": "Following electrical testing, the expanded cold storage wing is now fully operational.",
+    "answer": "operational",
+    "distractors": [
+      "optional",
+      "occasional",
+      "original"
+    ],
+    "sentenceVi": "Sau khi kiểm tra hệ thống điện, khu kho lạnh mở rộng hiện đã đi vào hoạt động hoàn toàn."
+  },
+  "c23": {
+    "sentence": "Launching the bilingual portal ahead of schedule was a true collaborative effort.",
+    "answer": "collaborative",
+    "distractors": [
+      "collectible",
+      "comparable",
+      "comfortable"
+    ],
+    "sentenceVi": "Việc ra mắt cổng thông tin song ngữ trước thời hạn là một nỗ lực hợp tác thực sự."
+  },
+  "c24": {
+    "sentence": "Regional warranty terms may slightly differ depending on local consumer statutes.",
+    "answer": "slightly",
+    "distractors": [
+      "strictly",
+      "sharply",
+      "swiftly"
+    ],
+    "sentenceVi": "Các điều khoản bảo hành theo khu vực có thể hơi khác nhau tùy thuộc vào quy định bảo vệ người tiêu dùng tại địa phương."
+  },
+  "c25": {
+    "sentence": "Emergency evacuation maps must be prominently displayed beside every elevator bank.",
+    "answer": "prominently",
+    "distractors": [
+      "promptly",
+      "properly",
+      "previously"
+    ],
+    "sentenceVi": "Sơ đồ thoát hiểm khẩn cấp phải được trưng bày ở vị trí dễ thấy bên cạnh mỗi cụm thang máy."
+  },
+  "c26": {
+    "sentence": "Our budget espresso machine outperforms any comparable brand in durability tests.",
+    "answer": "comparable",
+    "distractors": [
+      "compatible",
+      "capable",
+      "comfortable"
+    ],
+    "sentenceVi": "Máy pha cà phê espresso phân khúc phổ thông của chúng tôi vượt trội hơn bất kỳ thương hiệu tương đương nào trong các bài kiểm tra độ bền."
+  },
+  "c27": {
+    "sentence": "Candidates need a finance degree or five years of equivalent experience in auditing.",
+    "answer": "equivalent",
+    "distractors": [
+      "evident",
+      "efficient",
+      "eloquent"
+    ],
+    "sentenceVi": "Ứng viên cần có bằng cấp về tài chính hoặc năm năm kinh nghiệm tương đương trong lĩnh vực kiểm toán."
+  },
+  "c28": {
+    "sentence": "Municipal inspectors may impose a fine on shops that block fire exits.",
+    "answer": "impose",
+    "distractors": [
+      "import",
+      "improve",
+      "impress"
+    ],
+    "sentenceVi": "Thanh tra đô thị có thể áp dụng mức phạt đối với các cửa hàng chắn lối thoát hiểm."
+  },
+  "c29": {
+    "sentence": "All conference sessions begin at nine o'clock unless otherwise stated on your badge.",
+    "answer": "otherwise",
+    "distractors": [
+      "likewise",
+      "elsewhere",
+      "nonetheless"
+    ],
+    "sentenceVi": "Tất cả các phiên hội nghị bắt đầu lúc chín giờ, trừ khi có thông báo khác trên thẻ của bạn."
+  },
+  "c30": {
+    "sentence": "Our analysts conducted preliminary research before recommending the coastal retail site.",
+    "answer": "preliminary",
+    "distractors": [
+      "primary",
+      "permanent",
+      "prominent"
+    ],
+    "sentenceVi": "Các chuyên viên phân tích của chúng tôi đã tiến hành nghiên cứu sơ bộ trước khi đề xuất địa điểm bán lẻ ven biển."
+  },
+  "c31": {
+    "sentence": "Laboratory technicians must follow guidelines strictly when handling chemical reagents.",
+    "answer": "guidelines",
+    "distractors": [
+      "headlines",
+      "deadlines",
+      "outlines"
+    ],
+    "sentenceVi": "Kỹ thuật viên phòng thí nghiệm phải tuân thủ nghiêm ngặt các hướng dẫn khi xử lý hóa chất thuốc thử."
+  },
+  "c32": {
+    "sentence": "Next month Mr. Patel will assume responsibility for overseeing regional warehouse audits.",
+    "answer": "assume",
+    "distractors": [
+      "assure",
+      "assign",
+      "assist"
+    ],
+    "sentenceVi": "Tháng tới, ông Patel sẽ đảm nhận trách nhiệm giám sát các đợt kiểm toán kho hàng khu vực."
+  },
+  "c33": {
+    "sentence": "Technicians calibrated the ventilation sensors so the cooling unit would operate properly.",
+    "answer": "properly",
+    "distractors": [
+      "promptly",
+      "proudly",
+      "publicly"
+    ],
+    "sentenceVi": "Các kỹ thuật viên đã hiệu chỉnh cảm biến thông gió để bộ phận làm mát hoạt động đúng cách."
+  },
+  "c34": {
+    "sentence": "Our warehouse team worked overtime to fulfill a request for urgent spare valves.",
+    "answer": "fulfill",
+    "distractors": [
+      "fill",
+      "follow",
+      "finish"
+    ],
+    "sentenceVi": "Đội ngũ kho hàng của chúng tôi đã làm thêm giờ để đáp ứng yêu cầu cung cấp van dự phòng khẩn cấp."
+  },
+  "c35": {
+    "sentence": "The drop in commuter traffic was primarily due to the summer rail closure.",
+    "answer": "primarily",
+    "distractors": [
+      "privately",
+      "plainly",
+      "prior"
+    ],
+    "sentenceVi": "Sự sụt giảm lưu lượng người đi làm chủ yếu là do tuyến đường sắt đóng cửa vào mùa hè."
+  },
+  "c36": {
+    "sentence": "After three days of talks, both unions finally managed to reach an agreement.",
+    "answer": "reach",
+    "distractors": [
+      "touch",
+      "catch",
+      "arrive"
+    ],
+    "sentenceVi": "Sau ba ngày đàm phán, cả hai công đoàn cuối cùng cũng đã đạt được thỏa thuận."
+  },
+  "c37": {
+    "sentence": "The executive board will announce officially the merger timetable during Friday's press briefing.",
+    "answer": "officially",
+    "distractors": [
+      "efficiently",
+      "offensively",
+      "optionally"
+    ],
+    "sentenceVi": "Ban điều hành sẽ chính thức công bố lộ trình sáp nhập trong buổi họp báo vào thứ Sáu."
+  },
+  "c38": {
+    "sentence": "Updated remote expense caps are effective immediately across all domestic offices.",
+    "answer": "effective",
+    "distractors": [
+      "efficient",
+      "effortless",
+      "elective"
+    ],
+    "sentenceVi": "Hạn mức chi phí làm việc từ xa mới cập nhật có hiệu lực ngay lập tức tại tất cả các văn phòng trong nước."
+  },
+  "c39": {
+    "sentence": "Automated sorters distribute evenly incoming parcels among six regional delivery belts.",
+    "answer": "evenly",
+    "distractors": [
+      "eventually",
+      "eagerly",
+      "entirely"
+    ],
+    "sentenceVi": "Máy phân loại tự động phân bổ đều các bưu kiện đến cho sáu băng chuyền giao hàng khu vực."
+  },
+  "c40": {
+    "sentence": "Before migrating customer databases, engineers always take a precaution by encrypting backups.",
+    "answer": "precaution",
+    "distractors": [
+      "preface",
+      "prediction",
+      "preference"
+    ],
+    "sentenceVi": "Trước khi di chuyển cơ sở dữ liệu khách hàng, các kỹ sư luôn thực hiện biện pháp phòng ngừa bằng cách mã hóa bản sao lưu."
+  },
+  "c41": {
+    "sentence": "New members must click the confirmation link to activate an account online.",
+    "answer": "activate",
+    "distractors": [
+      "actuate",
+      "accumulate",
+      "accelerate"
+    ],
+    "sentenceVi": "Thành viên mới phải nhấp vào liên kết xác nhận để kích hoạt tài khoản trực tuyến."
+  },
+  "c42": {
+    "sentence": "Dental checkups are partially covered under our standard employee health plan.",
+    "answer": "partially",
+    "distractors": [
+      "particularly",
+      "patiently",
+      "plainly"
+    ],
+    "sentenceVi": "Khám nha khoa được bảo hiểm chi trả một phần theo gói bảo hiểm sức khỏe tiêu chuẩn dành cho nhân viên của chúng tôi."
+  },
+  "c43": {
+    "sentence": "On behalf of the council, I extend our gratitude to every volunteer coordinator.",
+    "answer": "gratitude",
+    "distractors": [
+      "altitude",
+      "aptitude",
+      "magnitude"
+    ],
+    "sentenceVi": "Thay mặt hội đồng, tôi xin gửi lời cảm ơn chân thành đến từng điều phối viên tình nguyện."
+  },
+  "c44": {
+    "sentence": "A confirmation email will arrive shortly after your wire payment clears.",
+    "answer": "shortly",
+    "distractors": [
+      "briefly",
+      "narrowly",
+      "lightly"
+    ],
+    "sentenceVi": "Một email xác nhận sẽ được gửi đến ngay sau khi khoản thanh toán chuyển khoản của bạn được xử lý hoàn tất."
+  },
+  "c45": {
+    "sentence": "Clients must clear any outstanding balance before requesting an expanded credit limit.",
+    "answer": "outstanding",
+    "distractors": [
+      "outdated",
+      "outgoing",
+      "outspoken"
+    ],
+    "sentenceVi": "Khách hàng phải thanh toán hết mọi khoản dư nợ còn tồn đọng trước khi yêu cầu tăng hạn mức tín dụng."
+  },
+  "c46": {
+    "sentence": "Storage fees will increase incrementally over the next three fiscal quarters.",
+    "answer": "incrementally",
+    "distractors": [
+      "incidentally",
+      "immediately",
+      "intensely"
+    ],
+    "sentenceVi": "Phí lưu kho sẽ tăng dần từng bước trong ba quý tài chính tiếp theo."
+  },
+  "c47": {
+    "sentence": "Our export desk aims to establish partnerships with regional cold-chain carriers.",
+    "answer": "establish",
+    "distractors": [
+      "estimate",
+      "entitle",
+      "enforce"
+    ],
+    "sentenceVi": "Bộ phận xuất khẩu của chúng tôi hướng tới việc thiết lập quan hệ đối tác với các đơn vị vận tải chuỗi cung ứng lạnh khu vực."
+  },
+  "c48": {
+    "sentence": "The spokesperson plans to issue a statement clarifying the revised warranty terms.",
+    "answer": "issue",
+    "distractors": [
+      "insert",
+      "inspect",
+      "install"
+    ],
+    "sentenceVi": "Người phát ngôn dự kiến sẽ đưa ra một tuyên bố làm rõ các điều khoản bảo hành đã sửa đổi."
+  },
+  "c49": {
+    "sentence": "The plant director held an open forum to address a concern about shift lighting.",
+    "answer": "address",
+    "distractors": [
+      "admit",
+      "adjust",
+      "adopt"
+    ],
+    "sentenceVi": "Giám đốc nhà máy đã tổ chức một diễn đàn mở để giải quyết mối lo ngại về hệ thống chiếu sáng theo ca."
+  },
+  "c50": {
+    "sentence": "Regular filter cleaning keeps industrial air compressors running at optimal performance.",
+    "answer": "optimal",
+    "distractors": [
+      "optional",
+      "optical",
+      "optimistic"
+    ],
+    "sentenceVi": "Việc vệ sinh bộ lọc thường xuyên giúp các máy nén khí công nghiệp vận hành ở hiệu suất tối ưu."
+  },
+  "c51": {
+    "sentence": "Retail partners eagerly await the launch of our lighter cordless scanner.",
+    "answer": "eagerly",
+    "distractors": [
+      "easily",
+      "evenly",
+      "early"
+    ],
+    "sentenceVi": "Các đối tác bán lẻ đang háo hức chờ đợi sự ra mắt của máy quét không dây nhẹ hơn của chúng tôi."
+  },
+  "c52": {
+    "sentence": "Forklift operators must exercise caution when turning near the refrigerated loading bay.",
+    "answer": "exercise",
+    "distractors": [
+      "practice",
+      "execute",
+      "examine"
+    ],
+    "sentenceVi": "Người vận hành xe nâng phải hết sức thận trọng khi rẽ gần khu vực bốc dỡ hàng có làm lạnh."
+  },
+  "c53": {
+    "sentence": "The quiet reading alcove has proved a welcome addition to the staff lounge.",
+    "answer": "welcome",
+    "distractors": [
+      "wealthy",
+      "willing",
+      "weekly"
+    ],
+    "sentenceVi": "Góc đọc sách yên tĩnh đã trở thành một bổ sung được đón nhận nồng nhiệt cho phòng nghỉ nhân viên."
+  },
+  "c54": {
+    "sentence": "Several local foundations agreed to contribute financially toward the community coding lab.",
+    "answer": "financially",
+    "distractors": [
+      "finally",
+      "frankly",
+      "formally"
+    ],
+    "sentenceVi": "Một số quỹ địa phương đã đồng ý đóng góp tài chính cho phòng thí nghiệm lập trình cộng đồng."
+  },
+  "c55": {
+    "sentence": "Passengers whose bags were damaged may file a complaint at Counter Four.",
+    "answer": "file",
+    "distractors": [
+      "fill",
+      "fold",
+      "find"
+    ],
+    "sentenceVi": "Hành khách có hành lý bị hư hỏng có thể nộp đơn khiếu nại tại Quầy số Bốn."
+  },
+  "c56": {
+    "sentence": "The quarterly budget briefing is tentatively scheduled for Wednesday afternoon in Room 2A.",
+    "answer": "tentatively",
+    "distractors": [
+      "attentively",
+      "marginally",
+      "barely"
+    ],
+    "sentenceVi": "Buổi báo cáo ngân sách hàng quý dự kiến tạm thời diễn ra vào chiều thứ Tư tại Phòng 2A."
+  },
+  "c57": {
+    "sentence": "Research interns spent two weeks helping analysts compile information on commuter habits.",
+    "answer": "compile",
+    "distractors": [
+      "comply",
+      "compete",
+      "complain"
+    ],
+    "sentenceVi": "Các thực tập sinh nghiên cứu đã dành hai tuần để hỗ trợ các chuyên viên phân tích tổng hợp thông tin về thói quen đi lại."
+  },
+  "c58": {
+    "sentence": "Express bike couriers serve densely populated neighborhoods much faster than vans.",
+    "answer": "densely",
+    "distractors": [
+      "deeply",
+      "dearly",
+      "dimly"
+    ],
+    "sentenceVi": "Nhân viên giao hàng bằng xe đạp hỏa tốc phục vụ các khu dân cư đông đúc nhanh hơn nhiều so với xe tải nhỏ."
+  },
+  "c59": {
+    "sentence": "Direct electronic transfer has become our preferred means of settling supplier bills.",
+    "answer": "preferred",
+    "distractors": [
+      "prepared",
+      "preserved",
+      "prevented"
+    ],
+    "sentenceVi": "Chuyển khoản điện tử trực tiếp đã trở thành phương thức ưu tiên của chúng tôi để thanh toán hóa đơn nhà cung cấp."
+  },
+  "c60": {
+    "sentence": "Updated safety checklists are readily available on every warehouse tablet.",
+    "answer": "readily",
+    "distractors": [
+      "rarely",
+      "really",
+      "rapidly"
+    ],
+    "sentenceVi": "Danh mục kiểm tra an toàn cập nhật luôn sẵn có trên mọi máy tính bảng tại kho."
+  },
+  "c76": {
+    "sentence": "Dr. Sato is highly regarded across the industry for her battery recycling research.",
+    "answer": "regarded",
+    "distractors": [
+      "rewarded",
+      "recorded",
+      "reminded"
+    ],
+    "sentenceVi": "Tiến sĩ Sato được đánh giá rất cao trong toàn ngành nhờ nghiên cứu về tái chế pin của bà."
+  },
+  "c77": {
+    "sentence": "Event organizers reserve the right to relocate outdoor workshops during severe weather.",
+    "answer": "reserve",
+    "distractors": [
+      "preserve",
+      "deserve",
+      "observe"
+    ],
+    "sentenceVi": "Ban tổ chức sự kiện bảo lưu quyền chuyển địa điểm các hội thảo ngoài trời khi thời tiết xấu."
+  },
+  "c78": {
+    "sentence": "Meeting the holiday shipping surge required a concentrated effort from every warehouse crew.",
+    "answer": "concentrated",
+    "distractors": [
+      "concerned",
+      "considered",
+      "concluded"
+    ],
+    "sentenceVi": "Việc đáp ứng lượng giao hàng tăng vọt dịp lễ đòi hỏi nỗ lực tập trung của mọi đội ngũ kho hàng."
+  },
+  "c79": {
+    "sentence": "Interns who display initiative during routine audits are often invited back full time.",
+    "answer": "initiative",
+    "distractors": [
+      "initial",
+      "invitation",
+      "invention"
+    ],
+    "sentenceVi": "Những thực tập sinh thể hiện tính chủ động trong các đợt kiểm toán định kỳ thường được mời quay lại làm việc toàn thời gian."
+  },
+  "c80": {
+    "sentence": "The architectural firm is best known for its critically acclaimed civic museum.",
+    "answer": "acclaimed",
+    "distractors": [
+      "accused",
+      "acquired",
+      "accepted"
+    ],
+    "sentenceVi": "Công ty kiến trúc này nổi tiếng nhất với bảo tàng công dân được giới phê bình đánh giá cao."
+  },
+  "c81": {
+    "sentence": "Our medical supply division will deal exclusively with certified hospital clinics.",
+    "answer": "exclusively",
+    "distractors": [
+      "excessively",
+      "extensively",
+      "explicitly"
+    ],
+    "sentenceVi": "Bộ phận vật tư y tế của chúng tôi sẽ chỉ giao dịch độc quyền với các phòng khám bệnh viện được chứng nhận."
+  },
+  "c82": {
+    "sentence": "Raw aluminum prices could rise substantially if maritime freight bottlenecks persist.",
+    "answer": "substantially",
+    "distractors": [
+      "subsequently",
+      "sufficiently",
+      "superficially"
+    ],
+    "sentenceVi": "Giá nhôm thô có thể tăng đáng kể nếu tình trạng tắc nghẽn vận tải đường biển kéo dài."
+  },
+  "c83": {
+    "sentence": "Using personal flash drives on accounting terminals is strictly prohibited by policy.",
+    "answer": "strictly",
+    "distractors": [
+      "sharply",
+      "swiftly",
+      "stiffly"
+    ],
+    "sentenceVi": "Chính sách nghiêm cấm tuyệt đối việc sử dụng ổ USB cá nhân trên các thiết bị đầu cuối kế toán."
+  },
+  "c84": {
+    "sentence": "Admission to the weekend small-business seminar is absolutely free for local residents.",
+    "answer": "absolutely",
+    "distractors": [
+      "abundantly",
+      "accurately",
+      "adequately"
+    ],
+    "sentenceVi": "Vé tham dự hội thảo doanh nghiệp nhỏ cuối tuần hoàn toàn miễn phí cho cư dân địa phương."
+  },
+  "c85": {
+    "sentence": "The simplified mobile invoice layout was well received by independent contractors.",
+    "answer": "received",
+    "distractors": [
+      "recited",
+      "reached",
+      "recalled"
+    ],
+    "sentenceVi": "Bố cục hóa đơn di động đơn giản hóa đã được các nhà thầu độc lập đón nhận tích cực."
+  },
+  "c86": {
+    "sentence": "Our regional rail hub continues to rate among the most punctual stations nationwide.",
+    "answer": "rate",
+    "distractors": [
+      "race",
+      "raise",
+      "reach"
+    ],
+    "sentenceVi": "Trung tâm đường sắt khu vực của chúng tôi tiếp tục được xếp vào nhóm các nhà ga đúng giờ nhất cả nước."
+  },
+  "c87": {
+    "sentence": "Automated barcode labeling will enhance efficiency across all packaging stations.",
+    "answer": "enhance",
+    "distractors": [
+      "enlarge",
+      "enforce",
+      "enclose"
+    ],
+    "sentenceVi": "Việc dán nhãn mã vạch tự động sẽ nâng cao hiệu quả tại tất cả các trạm đóng gói."
+  },
+  "c88": {
+    "sentence": "Shorter status meetings helped engineering squads increase productivity by fifteen percent.",
+    "answer": "productivity",
+    "distractors": [
+      "probability",
+      "proximity",
+      "property"
+    ],
+    "sentenceVi": "Các cuộc họp cập nhật tiến độ ngắn hơn đã giúp các nhóm kỹ thuật tăng năng suất lên 15 phần trăm."
+  },
+  "c89": {
+    "sentence": "Human resources will conduct a survey next week to assess commuter shuttle routes.",
+    "answer": "conduct",
+    "distractors": [
+      "construct",
+      "connect",
+      "consult"
+    ],
+    "sentenceVi": "Phòng nhân sự sẽ tiến hành một cuộc khảo sát vào tuần tới để đánh giá các tuyến xe đưa đón nhân viên."
+  },
+  "c90": {
+    "sentence": "Compact electric vans have gained widespread popularity among urban delivery fleets.",
+    "answer": "widespread",
+    "distractors": [
+      "wideband",
+      "worldwide",
+      "wholesale"
+    ],
+    "sentenceVi": "Xe tải điện cỡ nhỏ đã trở nên phổ biến rộng rãi trong các đội xe giao hàng đô thị."
+  },
+  "c91": {
+    "sentence": "Former clients consistently speak highly of our customs brokerage specialists.",
+    "answer": "highly",
+    "distractors": [
+      "narrowly",
+      "loudly",
+      "heavily"
+    ],
+    "sentenceVi": "Các khách hàng cũ luôn đánh giá cao các chuyên gia môi giới hải quan của chúng tôi."
+  },
+  "c92": {
+    "sentence": "Environmental engineers periodically monitor water filtration levels at the coastal plant.",
+    "answer": "periodically",
+    "distractors": [
+      "personally",
+      "permanently",
+      "partially"
+    ],
+    "sentenceVi": "Các kỹ sư môi trường định kỳ giám sát mức độ lọc nước tại nhà máy ven biển."
+  },
+  "c93": {
+    "sentence": "Same-day spare parts delivery gives our distributor a decisive competitive edge.",
+    "answer": "edge",
+    "distractors": [
+      "end",
+      "side",
+      "tip"
+    ],
+    "sentenceVi": "Dịch vụ giao phụ tùng trong ngày mang lại cho nhà phân phối của chúng tôi lợi thế cạnh tranh mang tính quyết định."
+  },
+  "c94": {
+    "sentence": "Prolonged currency fluctuations may adversely influence profit margins on overseas exports.",
+    "answer": "adversely",
+    "distractors": [
+      "actively",
+      "adequately",
+      "alternately"
+    ],
+    "sentenceVi": "Biến động tiền tệ kéo dài có thể ảnh hưởng bất lợi đến biên lợi nhuận đối với hàng xuất khẩu ra nước ngoài."
+  },
+  "c95": {
+    "sentence": "Film crews must obtain permission from building management before shooting in the atrium.",
+    "answer": "obtain",
+    "distractors": [
+      "contain",
+      "detain",
+      "sustain"
+    ],
+    "sentenceVi": "Các đoàn làm phim phải xin phép ban quản lý tòa nhà trước khi quay phim tại sảnh thông tầng."
+  },
+  "c96": {
+    "sentence": "Shareholders should direct questions to the investor relations desk prior to noon.",
+    "answer": "direct",
+    "distractors": [
+      "deliver",
+      "divide",
+      "derive"
+    ],
+    "sentenceVi": "Các cổ đông nên gửi câu hỏi trực tiếp đến bộ phận quan hệ nhà đầu tư trước buổi trưa."
+  },
+  "c97": {
+    "sentence": "Because customs inspections take extra time in December, exporters should plan accordingly.",
+    "answer": "accordingly",
+    "distractors": [
+      "accurately",
+      "additionally",
+      "apparently"
+    ],
+    "sentenceVi": "Vì việc kiểm tra hải quan mất nhiều thời gian hơn vào tháng Mười Hai, các nhà xuất khẩu nên lên kế hoạch phù hợp."
+  },
+  "c98": {
+    "sentence": "Our legal team completed a thorough review of every subcontractor safety clause.",
+    "answer": "thorough",
+    "distractors": [
+      "through",
+      "thoughtful",
+      "throughout"
+    ],
+    "sentenceVi": "Đội ngũ pháp lý của chúng tôi đã hoàn tất việc rà soát kỹ lưỡng mọi điều khoản an toàn của nhà thầu phụ."
+  },
+  "c99": {
+    "sentence": "Hospital pharmacies choose suppliers with a long track record of reliable service.",
+    "answer": "reliable",
+    "distractors": [
+      "reluctant",
+      "relative",
+      "readable"
+    ],
+    "sentenceVi": "Các nhà thuốc bệnh viện lựa chọn những nhà cung cấp có bề dày kinh nghiệm về dịch vụ đáng tin cậy."
+  },
+  "c100": {
+    "sentence": "Tier-two technicians stayed late to resolve an issue affecting remote printer queues.",
+    "answer": "resolve",
+    "distractors": [
+      "revolve",
+      "reserve",
+      "resign"
+    ],
+    "sentenceVi": "Các kỹ thuật viên cấp hai đã ở lại muộn để giải quyết sự cố ảnh hưởng đến hàng đợi máy in từ xa."
+  },
+  "c101": {
+    "sentence": "Thanks to early rehearsals, the hybrid annual meeting continued to progress smoothly.",
+    "answer": "smoothly",
+    "distractors": [
+      "softly",
+      "slightly",
+      "slowly"
+    ],
+    "sentenceVi": "Nhờ các buổi tổng duyệt sớm, cuộc họp thường niên kết hợp trực tuyến và trực tiếp đã tiếp tục diễn ra suôn sẻ."
+  },
+  "c102": {
+    "sentence": "Every passenger aircraft cabin undergoes a rigorous inspection before returning to service.",
+    "answer": "rigorous",
+    "distractors": [
+      "vigorous",
+      "rigid",
+      "risky"
+    ],
+    "sentenceVi": "Mỗi khoang hành khách của máy bay đều trải qua cuộc kiểm tra nghiêm ngặt trước khi quay lại phục vụ."
+  },
+  "c103": {
+    "sentence": "The successful candidate will manage vendor onboarding across four regional hubs.",
+    "answer": "successful",
+    "distractors": [
+      "successive",
+      "sufficient",
+      "suitable"
+    ],
+    "sentenceVi": "Ứng viên trúng tuyển sẽ quản lý quy trình tiếp nhận nhà cung cấp mới trên bốn trung tâm khu vực."
+  },
+  "c104": {
+    "sentence": "This acoustic headset was specifically designed for noisy open-plan call centers.",
+    "answer": "specifically",
+    "distractors": [
+      "specially",
+      "sparsely",
+      "speedily"
+    ],
+    "sentenceVi": "Tai nghe cách âm này được thiết kế chuyên biệt cho các tổng đài không gian mở ồn ào."
+  },
+  "c105": {
+    "sentence": "Our civil engineering unit hopes to win a bid for the harbor footbridge.",
+    "answer": "bid",
+    "distractors": [
+      "bet",
+      "bill",
+      "badge"
+    ],
+    "sentenceVi": "Đơn vị kỹ thuật dân dụng của chúng tôi hy vọng sẽ trúng thầu dự án cầu đi bộ cảng biển."
+  },
+  "c106": {
+    "sentence": "The outgoing CEO will deliver a speech honoring long-serving warehouse supervisors.",
+    "answer": "deliver",
+    "distractors": [
+      "declare",
+      "describe",
+      "decide"
+    ],
+    "sentenceVi": "Tổng giám đốc sắp mãn nhiệm sẽ có bài phát biểu vinh danh các giám sát viên kho hàng có thâm niên công tác lâu năm."
+  },
+  "c107": {
+    "sentence": "The hospital wing was renovated following a generous donation from local alumni.",
+    "answer": "generous",
+    "distractors": [
+      "general",
+      "genuine",
+      "gentle"
+    ],
+    "sentenceVi": "Khu nhà bệnh viện đã được cải tạo sau khoản quyên góp hào phóng từ các cựu sinh viên địa phương."
+  },
+  "c108": {
+    "sentence": "Our commuter café offers reasonably priced lunches for neighboring office workers.",
+    "answer": "reasonably",
+    "distractors": [
+      "recently",
+      "readily",
+      "regularly"
+    ],
+    "sentenceVi": "Quán cà phê dành cho người đi làm của chúng tôi phục vụ các bữa trưa với mức giá hợp lý cho nhân viên văn phòng lân cận."
+  },
+  "c109": {
+    "sentence": "Ms. Ortiz had to decline the panel seat because of a prior engagement.",
+    "answer": "prior",
+    "distractors": [
+      "prime",
+      "primary",
+      "private"
+    ],
+    "sentenceVi": "Cô Ortiz đã phải từ chối vị trí trong ban tọa đàm vì có lịch hẹn từ trước."
+  },
+  "c110": {
+    "sentence": "Shared warehouse capacity created a mutually beneficial arrangement for both retailers.",
+    "answer": "mutually",
+    "distractors": [
+      "manually",
+      "marginally",
+      "mentally"
+    ],
+    "sentenceVi": "Việc chia sẻ sức chứa kho hàng đã tạo ra một thỏa thuận đôi bên cùng có lợi cho cả hai nhà bán lẻ."
+  },
+  "c111": {
+    "sentence": "Attendance at the autumn career fair grew beyond expectations on both days.",
+    "answer": "beyond",
+    "distractors": [
+      "behind",
+      "beside",
+      "beneath"
+    ],
+    "sentenceVi": "Số lượng người tham dự ngày hội việc làm mùa thu đã tăng vượt kỳ vọng trong cả hai ngày."
+  },
+  "c112": {
+    "sentence": "The lead auditor brings extensive knowledge of international maritime tax rules.",
+    "answer": "extensive",
+    "distractors": [
+      "expensive",
+      "excessive",
+      "exclusive"
+    ],
+    "sentenceVi": "Kiểm toán viên trưởng mang đến kiến thức sâu rộng về các quy định thuế hàng hải quốc tế."
+  },
+  "c113": {
+    "sentence": "Lower energy consumption was the anticipated outcome of replacing warehouse skylights.",
+    "answer": "anticipated",
+    "distractors": [
+      "appointed",
+      "applied",
+      "approved"
+    ],
+    "sentenceVi": "Mức tiêu thụ năng lượng thấp hơn là kết quả đã được dự kiến khi thay thế các giếng trời của nhà kho."
+  },
+  "c114": {
+    "sentence": "Post-workshop feedback for our new onboarding mentor has remained consistently positive.",
+    "answer": "consistently",
+    "distractors": [
+      "considerably",
+      "constantly",
+      "conveniently"
+    ],
+    "sentenceVi": "Phản hồi sau hội thảo dành cho người hướng dẫn hội nhập mới của chúng tôi luôn giữ mức tích cực ổn định."
+  },
+  "c115": {
+    "sentence": "Please sign the courier tablet to acknowledge receipt of the confidential parcel.",
+    "answer": "acknowledge",
+    "distractors": [
+      "acquire",
+      "accompany",
+      "achieve"
+    ],
+    "sentenceVi": "Vui lòng ký vào máy tính bảng của nhân viên giao hàng để xác nhận đã nhận bưu kiện mật."
+  },
+  "c116": {
+    "sentence": "Regrettably, our chief engineer must decline an invitation to the Brussels symposium.",
+    "answer": "decline",
+    "distractors": [
+      "decide",
+      "decrease",
+      "declare"
+    ],
+    "sentenceVi": "Thật đáng tiếc, kỹ sư trưởng của chúng tôi phải từ chối lời mời tham dự hội nghị chuyên đề tại Brussels."
+  },
+  "c117": {
+    "sentence": "Automated expense templates are commonly used across mid-sized consulting practices.",
+    "answer": "commonly",
+    "distractors": [
+      "calmly",
+      "closely",
+      "clearly"
+    ],
+    "sentenceVi": "Các mẫu báo cáo chi phí tự động thường được sử dụng phổ biến tại các công ty tư vấn quy mô vừa."
+  },
+  "c118": {
+    "sentence": "Our safety handbook will put emphasis on preventing repetitive wrist strain.",
+    "answer": "emphasis",
+    "distractors": [
+      "energy",
+      "effort",
+      "effect"
+    ],
+    "sentenceVi": "Sổ tay an toàn của chúng tôi sẽ chú trọng vào việc phòng ngừa căng cơ cổ tay do thao tác lặp đi lặp lại."
+  },
+  "c119": {
+    "sentence": "All commercial kitchen hoods must undergo an inspection every six months.",
+    "answer": "undergo",
+    "distractors": [
+      "undertake",
+      "understand",
+      "underline"
+    ],
+    "sentenceVi": "Tất cả chụp hút mùi bếp thương mại phải trải qua kiểm tra định kỳ sáu tháng một lần."
+  },
+  "c120": {
+    "sentence": "Airport officials had to take a measure to ease terminal security lines.",
+    "answer": "measure",
+    "distractors": [
+      "manner",
+      "method",
+      "matter"
+    ],
+    "sentenceVi": "Các quan chức sân bay đã phải thực hiện một biện pháp để giảm ùn tắc tại các hàng kiểm tra an ninh nhà ga."
+  }
 }

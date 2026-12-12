@@ -1,6 +1,7 @@
 "use client";
 
 import type { GrammarNote } from "@/types/deck";
+import { TranslationReveal } from "./TranslationReveal";
 
 interface ContrastCardProps {
   note: GrammarNote;
@@ -30,14 +31,14 @@ export function ContrastCard({ note }: ContrastCardProps) {
       )}
 
       {note.examples.length > 0 && (
-        <div className="mt-3 space-y-2 border-t border-rule pt-3">
+        <div className="mt-3 space-y-3 border-t border-rule pt-3">
           {note.examples.map((ex, i) => (
-            <p
-              key={i}
-              className="font-reading max-w-[68ch] text-[17px] text-ink"
-            >
-              {ex}
-            </p>
+            <div key={i}>
+              <p className="font-reading max-w-[68ch] text-[17px] text-ink">
+                {ex}
+              </p>
+              <TranslationReveal vi={note.examplesVi?.[i]} />
+            </div>
           ))}
         </div>
       )}

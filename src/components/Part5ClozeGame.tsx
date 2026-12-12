@@ -4,6 +4,7 @@ import { useState } from "react";
 import { Check, X } from "lucide-react";
 import clsx from "clsx";
 import type { Part5ClozeRound } from "@/lib/quiz";
+import { TranslationReveal } from "./TranslationReveal";
 
 interface Part5ClozeGameProps {
   round: Part5ClozeRound;
@@ -87,6 +88,7 @@ export function Part5ClozeGame({
             <span className="font-bold text-biro">+</span>{" "}
             <strong className="text-ink">{round.phrase}</strong> — {round.vi}
           </p>
+          <TranslationReveal vi={round.fullSentenceVi} />
         </div>
       )}
 

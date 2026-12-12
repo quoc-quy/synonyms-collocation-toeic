@@ -1,10 +1,11 @@
 "use client";
 
 import { useState } from "react";
-import { Eye } from "lucide-react";
+import { Eye, Languages } from "lucide-react";
 import type { Group, Term } from "@/types/deck";
 import { DECK } from "@/lib/deck";
 import { SpeakButton } from "./SpeakButton";
+import { TranslationReveal } from "./TranslationReveal";
 
 interface GroupCardProps {
   group: Group;
@@ -33,6 +34,7 @@ export function GroupCard({
   const [revealedCount, setRevealedCount] = useState(
     revealStepByStep ? 0 : rest.length
   );
+  const [showAllTranslations, setShowAllTranslations] = useState(false);
 
   const allRevealed = revealedCount >= rest.length;
 
@@ -86,9 +88,16 @@ export function GroupCard({
             </p>
           )}
           {ex && (
-            <p className="font-reading mt-1.5 max-w-[68ch] pl-7 text-[18px] text-ink-2">
-              {ex.en}
-            </p>
+            <>
+              <p className="font-reading mt-1.5 max-w-[68ch] pl-7 text-[18px] text-ink-2">
+                {ex.en}
+              </p>
+              <TranslationReveal
+                vi={ex.vi}
+                forceOpen={showAllTranslations}
+                className="pl-7"
+              />
+            </>
           )}
         </div>
         <SpeakButton text={term.text} size="sm" />
@@ -146,14 +155,31 @@ export function GroupCard({
           </p>
         </div>
 
-        <SpeakButton text={anchor.text} label="Nghe" />
+        <div className="flex shrink-0 items-center gap-2">
+          <button
+            type="button"
+            onClick={() => setShowAllTranslations((v) => !v)}
+            aria-pressed={showAllTranslations}
+            className="inline-flex min-h-11 items-center gap-1.5 rounded-[6px] border border-rule bg-sheet px-3 text-[14px] font-medium text-ink-2 transition-colors hover:border-biro hover:text-biro"
+          >
+            <Languages className="h-4 w-4 shrink-0" strokeWidth={1.75} />
+            <span>{showAllTranslations ? "Ẩn tất cả dịch" : "Dịch cả thẻ"}</span>
+          </button>
+          <SpeakButton text={anchor.text} label="Nghe" />
+        </div>
       </div>
 
       {/* Anchor example */}
       {anchorExample && (
-        <p className="font-reading mt-4 max-w-[68ch] text-[19px] text-ink">
-          {anchorExample.en}
-        </p>
+        <div className="mt-4">
+          <p className="font-reading max-w-[68ch] text-[19px] text-ink">
+            {anchorExample.en}
+          </p>
+          <TranslationReveal
+            vi={anchorExample.vi}
+            forceOpen={showAllTranslations}
+          />
+        </div>
       )}
 
       {group.note && (

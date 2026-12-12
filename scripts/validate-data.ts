@@ -58,6 +58,7 @@ function main() {
   // 2. Validate group examples
   let totalTerms = 0;
   let termsWithExample = 0;
+  let termsWithVi = 0;
   let anchorsWithExample = 0;
 
   for (const g of deck.groups) {
@@ -68,6 +69,7 @@ function main() {
       const ex = deck.examples[key];
       if (!ex) continue;
       termsWithExample++;
+      if (ex.vi && ex.vi.trim().length > 0) termsWithVi++;
       if (!ex.en.toLowerCase().includes(ex.surface.toLowerCase())) {
         errors.push(
           `Ví dụ ${key}: surface "${ex.surface}" không nằm trong câu "${ex.en}"`
@@ -87,10 +89,12 @@ function main() {
 
   // 3. Validate collocation cloze content
   let colsWithContent = 0;
+  let colsWithVi = 0;
   for (const c of deck.collocations) {
     const entry = deck.collocationContent[c.id];
     if (!entry) continue;
     colsWithContent++;
+    if (entry.sentenceVi && entry.sentenceVi.trim().length > 0) colsWithVi++;
     const occ = countOccurrences(entry.sentence, entry.answer);
     if (occ !== 1) {
       errors.push(
@@ -202,9 +206,9 @@ function main() {
   console.log(
     `Ví dụ từ chính  : ${anchorsWithExample}/${deck.groups.length} nhóm`
   );
-  console.log(`Ví dụ toàn bộ từ: ${termsWithExample}/${totalTerms} từ`);
+  console.log(`Ví dụ toàn bộ từ: ${termsWithExample}/${totalTerms} từ (dịch Việt: ${termsWithVi}/${totalTerms})`);
   console.log(
-    `Cloze collocation: ${colsWithContent}/${deck.collocations.length} cụm`
+    `Cloze collocation: ${colsWithContent}/${deck.collocations.length} cụm (dịch Việt: ${colsWithVi}/${deck.collocations.length})`
   );
   console.log(
     `Ghi chú ngữ pháp: ${Object.keys(deck.grammarNotes).length} mục`

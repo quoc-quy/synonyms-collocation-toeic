@@ -5,6 +5,10 @@
     "examples": [
       "Safety codes compel contractors to wear helmets on site. (Động từ + tân ngữ + to V)",
       "Wearing a safety helmet is mandatory on every construction site. (Tính từ sau be)"
+    ],
+    "examplesVi": [
+      "Các quy định an toàn bắt buộc nhà thầu phải đội mũ bảo hiểm tại công trường.",
+      "Đội mũ bảo hiểm là bắt buộc tại mọi công trường xây dựng."
     ]
   },
   "g16": {
@@ -13,6 +17,10 @@
     "examples": [
       "Annual data-privacy training is compulsory for all branch staff.",
       "The lease obligates tenants to maintain exterior signage."
+    ],
+    "examplesVi": [
+      "Khóa đào tạo bảo mật dữ liệu hàng năm là bắt buộc đối với toàn bộ nhân viên chi nhánh.",
+      "Hợp đồng thuê ràng buộc người thuê phải bảo trì biển hiệu bên ngoài."
     ]
   },
   "g28": {
@@ -21,6 +29,10 @@
     "examples": [
       "We delayed the shipment because the port was closed. (Liên từ + mệnh đề)",
       "We delayed the shipment due to the port closure. (Giới từ + cụm danh từ)"
+    ],
+    "examplesVi": [
+      "Chúng tôi đã hoãn lô hàng vì cảng bị đóng cửa.",
+      "Chúng tôi đã hoãn lô hàng do việc đóng cửa cảng."
     ]
   },
   "g29": {
@@ -29,6 +41,10 @@
     "examples": [
       "Store hours changed on account of electrical repairs. (Giới từ + cụm danh từ)",
       "Store hours changed since crews were repairing wiring. (Liên từ + mệnh đề)"
+    ],
+    "examplesVi": [
+      "Giờ mở cửa hàng đã thay đổi do việc sửa chữa điện.",
+      "Giờ mở cửa hàng đã thay đổi vì đội kỹ thuật đang sửa chữa hệ thống dây điện."
     ]
   },
   "g30": {
@@ -37,6 +53,10 @@
     "examples": [
       "Although freight costs rose, retail prices remained steady. (Liên từ + mệnh đề)",
       "Despite rising freight costs, retail prices remained steady. (Giới từ + cụm danh từ)"
+    ],
+    "examplesVi": [
+      "Mặc dù chi phí vận tải tăng, giá bán lẻ vẫn giữ nguyên ổn định.",
+      "Bất chấp chi phí vận tải tăng cao, giá bán lẻ vẫn giữ nguyên ổn định."
     ]
   },
   "g31": {
@@ -45,6 +65,10 @@
     "examples": [
       "In spite of the storm, all regional branches opened on time. (Giới từ + cụm danh từ)",
       "Even though a storm hit overnight, all branches opened on time. (Liên từ + mệnh đề)"
+    ],
+    "examplesVi": [
+      "Bất chấp cơn bão, tất cả các chi nhánh khu vực đều mở cửa đúng giờ.",
+      "Mặc dù một cơn bão đã ập đến qua đêm, tất cả các chi nhánh vẫn mở cửa đúng giờ."
     ]
   },
   "g32": {
@@ -53,6 +77,10 @@
     "examples": [
       "All rooms have video conferencing except for the lobby lounge.",
       "Barring unexpected weather, the courier will arrive before noon."
+    ],
+    "examplesVi": [
+      "Tất cả các phòng đều có thiết bị hội nghị truyền hình ngoại trừ khu vực sảnh chờ.",
+      "Nếu không có thời tiết bất ngờ, nhân viên giao hàng sẽ đến trước buổi trưa."
     ]
   },
   "g50": {
@@ -62,6 +90,10 @@
     "examples": [
       "The compact charger is our most popular travel accessory. (được nhiều người mua)",
       "A renowned surgeon will deliver the opening keynote. (danh tiếng học thuật/chuyên môn)"
+    ],
+    "examplesVi": [
+      "Bộ sạc nhỏ gọn là phụ kiện du lịch được ưa chuộng nhất của chúng tôi.",
+      "Một bác sĩ phẫu thuật danh tiếng sẽ trình bày bài phát biểu khai mạc."
     ]
   },
   "g67": {
@@ -71,6 +103,10 @@
     "examples": [
       "The third-floor copier is out of order until tomorrow morning. (be + out of order)",
       "The payment server went down briefly during peak checkout hours. (động từ)"
+    ],
+    "examplesVi": [
+      "Máy photocopy ở tầng ba bị hỏng cho đến sáng mai.",
+      "Máy chủ thanh toán đã ngừng hoạt động trong thời gian ngắn vào giờ cao điểm thanh toán."
     ]
   },
   "g71": {
@@ -80,6 +116,10 @@
     "examples": [
       "We rescheduled the vendor briefing from Tuesday to Thursday afternoon.",
       "The airline temporarily suspended direct flights during runway repairs."
+    ],
+    "examplesVi": [
+      "Chúng tôi đã dời lịch buổi họp báo nhà cung cấp từ thứ Ba sang chiều thứ Năm.",
+      "Hãng hàng không đã tạm ngừng các chuyến bay thẳng trong thời gian sửa chữa đường băng."
     ]
   },
   "g110": {
@@ -88,6 +128,10 @@
     "examples": [
       "Our engineers will collaborate with local universities on battery testing.",
       "The launch succeeded through a collaborative effort across three offices."
+    ],
+    "examplesVi": [
+      "Các kỹ sư của chúng tôi sẽ hợp tác với các trường đại học địa phương trong việc thử nghiệm pin.",
+      "Buổi ra mắt đã thành công nhờ nỗ lực hợp tác giữa ba văn phòng."
     ]
   },
   "g111": {
@@ -96,6 +140,10 @@
     "examples": [
       "She fostered a cooperative workplace where teams share feedback openly.",
       "Both divisions cooperated with inspectors throughout the safety audit."
+    ],
+    "examplesVi": [
+      "Cô ấy đã xây dựng một môi trường làm việc hợp tác, nơi các nhóm chia sẻ phản hồi một cách cởi mở.",
+      "Cả hai bộ phận đều hợp tác với các thanh tra viên trong suốt quá trình kiểm tra an toàn."
     ]
   },
   "g139": {
@@ -104,6 +152,10 @@
     "examples": [
       "Shipping rates increased; however, our retail catalog prices stayed fixed.",
       "Although shipping rates increased, our retail catalog prices stayed fixed."
+    ],
+    "examplesVi": [
+      "Cước vận chuyển đã tăng; tuy nhiên, giá trong danh mục bán lẻ của chúng tôi vẫn giữ nguyên.",
+      "Mặc dù cước vận chuyển đã tăng, giá trong danh mục bán lẻ của chúng tôi vẫn giữ nguyên."
     ]
   },
   "g140": {
@@ -112,6 +164,10 @@
     "examples": [
       "The venue sits near the subway; moreover, it offers free underground parking.",
       "In addition to its low cost, the printer uses recyclable toner cartridges."
+    ],
+    "examplesVi": [
+      "Địa điểm này nằm gần ga tàu điện ngầm; hơn nữa, nơi đây còn có bãi đỗ xe ngầm miễn phí.",
+      "Ngoài chi phí thấp, máy in còn sử dụng hộp mực có thể tái chế."
     ]
   },
   "g141": {
@@ -120,6 +176,10 @@
     "examples": [
       "Raw steel prices doubled; therefore, we revised our quarterly quotation.",
       "Inventory fell below target; consequently, the plant added a Saturday shift."
+    ],
+    "examplesVi": [
+      "Giá thép thô đã tăng gấp đôi; do đó, chúng tôi đã điều chỉnh bảng báo giá hàng quý.",
+      "Lượng hàng tồn kho giảm xuống dưới mục tiêu; kết quả là nhà máy đã bổ sung thêm một ca làm việc vào thứ Bảy."
     ]
   },
   "g166": {
@@ -129,6 +189,10 @@
     "examples": [
       "All seminar attendees are asked to wear formal business attire.",
       "Each waterproof garment is inspected before leaving the textile plant."
+    ],
+    "examplesVi": [
+      "Tất cả người tham dự hội thảo được yêu cầu mặc trang phục công sở trang trọng.",
+      "Mỗi sản phẩm may mặc chống thấm nước đều được kiểm tra trước khi rời nhà máy dệt may."
     ]
   },
   "g173": {
@@ -137,6 +201,10 @@
     "examples": [
       "Every attendee received a printed agenda at the registration table.",
       "A parking attendant directed arriving guests toward the lower deck."
+    ],
+    "examplesVi": [
+      "Mỗi người tham dự đều nhận được một chương trình nghị sự bản in tại bàn đăng ký.",
+      "Một nhân viên trông xe đã hướng dẫn khách đến xuống tầng dưới."
     ]
   },
   "g174": {
@@ -145,6 +213,10 @@
     "examples": [
       "The flight attendant assisted passengers with stowing carry-on bags.",
       "Over two hundred attendees joined the morning logistics keynote."
+    ],
+    "examplesVi": [
+      "Tiếp viên hàng không đã hỗ trợ hành khách cất giữ hành lý xách tay.",
+      "Hơn hai trăm người tham dự đã góp mặt tại bài phát biểu chính về logistics vào buổi sáng."
     ]
   },
   "g175": {
@@ -153,6 +225,10 @@
     "examples": [
       "Strong attendance at the autumn trade show led us to book a larger hall.",
       "All participants must wear name badges inside the workshop rooms."
+    ],
+    "examplesVi": [
+      "Lượng người tham dự đông đảo tại hội chợ thương mại mùa thu đã khiến chúng tôi phải đặt một hội trường lớn hơn.",
+      "Tất cả người tham gia phải đeo thẻ tên bên trong các phòng hội thảo."
     ]
   },
   "g178": {
@@ -161,6 +237,10 @@
     "examples": [
       "Visitors should check in at the reception area upon entering the tower.",
       "The receptionist issued temporary badges to all visiting auditors."
+    ],
+    "examplesVi": [
+      "Khách tham quan nên làm thủ tục đăng ký tại khu vực lễ tân khi bước vào tòa tháp.",
+      "Nhân viên lễ tân đã cấp thẻ tạm thời cho tất cả các kiểm toán viên đến làm việc."
     ]
   },
   "g179": {
@@ -169,6 +249,10 @@
     "examples": [
       "Our front desk staff can arrange airport taxis on short notice.",
       "Complimentary coffee is available in the ground-floor reception area."
+    ],
+    "examplesVi": [
+      "Nhân viên lễ tân của chúng tôi có thể sắp xếp taxi sân bay ngay cả khi được báo gấp.",
+      "Cà phê miễn phí luôn sẵn có tại khu vực lễ tân tầng trệt."
     ]
   }
 }

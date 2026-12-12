@@ -40,12 +40,14 @@ export interface Collocation {
 export interface ExampleEntry {
   en: string;
   surface: string;
+  vi?: string;
 }
 
 export type ExampleMap = Record<string, ExampleEntry>;
 
 export interface CollocationContentEntry {
   sentence: string;
+  sentenceVi?: string;
   answer: string;
   distractors: [string, string, string];
 }
@@ -56,6 +58,7 @@ export interface GrammarNote {
   title: string;
   pattern: string;
   examples: string[];
+  examplesVi?: string[];
   nuance?: string;
 }
 

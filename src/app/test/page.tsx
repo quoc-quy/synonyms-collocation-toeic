@@ -16,6 +16,7 @@ import { applyFinalExamResult, createLearnedItem } from "@/lib/srs";
 import { appendSession, updateStore } from "@/lib/storage";
 import { useAppState } from "@/components/useAppState";
 import { Stamp } from "@/components/Stamp";
+import { TranslationReveal } from "@/components/TranslationReveal";
 
 type TestLength = 20 | 50 | 100;
 
@@ -628,6 +629,23 @@ export default function TestPage() {
               {submitted ? "Chính xác." : "Chưa đúng."}
             </p>
             <p className="text-[14px] text-ink-2">{q.explanation}</p>
+            {q.kind === "fill-blank" ? (
+              <div>
+                <p className="font-reading text-[16px] text-ink">
+                  {q.fullSentence}
+                </p>
+                <TranslationReveal vi={q.exampleVi} />
+              </div>
+            ) : (
+              q.exampleEn && (
+                <div>
+                  <p className="font-reading text-[16px] text-ink">
+                    {q.exampleEn}
+                  </p>
+                  <TranslationReveal vi={q.exampleVi} />
+                </div>
+              )
+            )}
           </div>
         )}
 

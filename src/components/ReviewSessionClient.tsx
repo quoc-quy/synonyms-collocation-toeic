@@ -20,6 +20,7 @@ import {
 import { appendSession, updateStore } from "@/lib/storage";
 import { useAppState } from "./useAppState";
 import { SpeakButton } from "./SpeakButton";
+import { TranslationReveal } from "./TranslationReveal";
 
 export function ReviewSessionClient() {
   const { state, hydrated, todayIso } = useAppState();
@@ -300,9 +301,12 @@ export function ReviewSessionClient() {
                         </span>
                       </div>
                       {ex && (
-                        <p className="font-reading mt-1 max-w-[68ch] pl-6 text-[17px] text-ink-2">
-                          {ex.en}
-                        </p>
+                        <>
+                          <p className="font-reading mt-1 max-w-[68ch] pl-6 text-[17px] text-ink-2">
+                            {ex.en}
+                          </p>
+                          <TranslationReveal vi={ex.vi} className="pl-6" />
+                        </>
                       )}
                     </div>
                     <SpeakButton text={term.text} size="sm" />
@@ -631,14 +635,20 @@ export function ReviewSessionClient() {
               {currentQuestion.explanation}
             </p>
             {currentQuestion.kind === "fill-blank" ? (
-              <p className="font-reading text-[17px] text-ink">
-                {currentQuestion.fullSentence}
-              </p>
+              <div>
+                <p className="font-reading text-[17px] text-ink">
+                  {currentQuestion.fullSentence}
+                </p>
+                <TranslationReveal vi={currentQuestion.exampleVi} />
+              </div>
             ) : (
               currentQuestion.exampleEn && (
-                <p className="font-reading text-[17px] text-ink">
-                  {currentQuestion.exampleEn}
-                </p>
+                <div>
+                  <p className="font-reading text-[17px] text-ink">
+                    {currentQuestion.exampleEn}
+                  </p>
+                  <TranslationReveal vi={currentQuestion.exampleVi} />
+                </div>
               )
             )}
           </div>
