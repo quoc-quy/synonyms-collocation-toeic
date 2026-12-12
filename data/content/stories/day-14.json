@@ -1,0 +1,44 @@
+{
+  "day": 14,
+  "title": "Tổng ôn Ngày 14: Những bẫy ngữ nghĩa hay gặp trong TOEIC",
+  "body": "Final Readiness Brief: [[Although|g30#0]] preparing for an international trade audit feels demanding, teams that [[take advantage of|g171#0]] structured checklists rarely stumble. Remember to separate clauses from noun phrases: inspections were delayed [[on account of|g29#4]] missing customs codes, [[regardless of|g31#3]] earlier assurances; [[nonetheless|g139#1]], our freight brokers resolved every hold before noon. Watch for tricky pairs in office memos. When marketing plans to [[release|g129#1]] a new catalog, staff still must never [[divulge|g129#6]] confidential supplier margins. Likewise, an [[outstanding balance|c45]] means unpaid debt, whereas an [[exceptional|g40#0]] review praises quality. At our conference, every [[attendee|g173#0]] checks in at the [[reception area|g178#0]], a floor [[attendant|g174#0]] assists with seating, and strong [[attendance|g175#0]] reflects high interest. Before finalizing vendor files, auditors will [[inspect|g94#0]] invoices, [[waive a fee|c11]] only with signed approval, [[obtain permission|c95]] for archive access, and [[acknowledge receipt|c115]] of each certified [[permit|g182#1]]—ensuring our audit ends with the [[anticipated outcome|c113]].",
+  "summaryVi": "Bài đọc tổng ôn Ngày 14 hệ thống lại các cặp từ dễ nhầm nhất trong TOEIC: liên từ vs giới từ, hai nghĩa của #129, outstanding balance, bộ từ attend và reception.",
+  "questions": [
+    {
+      "type": "vocab",
+      "prompt": "Vì sao không thể dùng 'use up' thay cho 'take advantage of' (#171)?",
+      "options": [
+        "Vì 'use up' nghĩa là dùng hết/dùng cạn, không mang nghĩa tận dụng",
+        "Vì 'use up' là danh từ chỉ tiền lương",
+        "Vì 'take advantage of' chỉ dùng trong câu phủ định",
+        "Vì cả hai đều là giới từ"
+      ],
+      "answerIndex": 0,
+      "explanationVi": "Ghi chú của nhóm #171: 'use up' mang nghĩa dùng hết, khác với 'take advantage of / make the most of' (tận dụng)."
+    },
+    {
+      "type": "vocab",
+      "prompt": "Trong bài, cụm 'on account of' (#29) và 'regardless of' (#31) giống nhau ở điểm ngữ pháp nào?",
+      "options": [
+        "Cả hai đều là liên từ nối hai mệnh đề hoàn chỉnh",
+        "Cả hai đều là giới từ đi trước cụm danh từ hoặc V-ing",
+        "Cả hai đều là trạng từ nối đứng sau dấu chấm phẩy",
+        "Cả hai đều là động từ chỉ sự trì hoãn"
+      ],
+      "answerIndex": 1,
+      "explanationVi": "Nhóm #29 (do, vì) và #31 (bất kể, mặc dù) đều là giới từ theo sau bởi cụm danh từ."
+    },
+    {
+      "type": "comprehension",
+      "prompt": "Theo bài tổng ôn, cụm 'outstanding balance' khác gì với từ 'exceptional'?",
+      "options": [
+        "Outstanding balance chỉ số dư chưa thanh toán, còn exceptional dùng để khen chất lượng xuất sắc",
+        "Cả hai đều dùng để khen ngợi nhân viên xuất sắc",
+        "Outstanding balance chỉ nhân viên phục vụ, còn exceptional chỉ khách tham dự",
+        "Cả hai đều có nghĩa là miễn phí hoàn toàn"
+      ],
+      "answerIndex": 0,
+      "explanationVi": "Bài nhắc rõ bẫy TOEIC quen thuộc: 'an outstanding balance means unpaid debt, whereas an exceptional review praises quality.'"
+    }
+  ]
+}

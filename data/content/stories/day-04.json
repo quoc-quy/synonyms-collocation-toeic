@@ -1,0 +1,39 @@
+{
+  "day": 4,
+  "title": "Xử lý sự cố máy chủ và cập nhật điều khoản",
+  "body": "Client Advisory: Yesterday afternoon our automated billing portal experienced a brief outage [[primarily due to|c35]] a cooling unit [[malfunction|g67#0]]. Although the incident temporarily [[disrupted|g66#1]] online orders, engineers worked tirelessly to [[fulfill a request|c34]] from every affected [[client|g70#1]]. We are pleased to [[announce officially|c37]] that both sides managed to [[reach an agreement|c36]] with our backup data provider, and the upgraded redundancy rules are [[effective immediately|c38]]. Before migrating records tonight, technicians will [[take a precaution|c40]] by verifying all encrypted archives. Please check the [[draft|g68#1]] [[quotation|g79#2]] emailed earlier; any [[oversight|g75#5]] or pricing [[complaint|g72#0]] will be reviewed [[shortly after|c44]] you reply. Remember that existing promotional credits [[expire|g76#0]] on June thirtieth, and new accounts must click the link to [[activate an account|c41]]. We [[extend our gratitude|c43]] for your helpful [[feedback|g73#0]] and apologize that we had to [[postpone|g71#1]] Tuesday's training webinar.",
+  "summaryVi": "Thông báo gửi khách hàng giải thích nguyên nhân gián đoạn cổng thanh toán, biện pháp dự phòng có hiệu lực ngay và lời cảm ơn phản hồi.",
+  "questions": [
+    {
+      "type": "vocab",
+      "prompt": "Từ 'oversight' trong nhóm #75 mang nghĩa nào sau đây?",
+      "options": ["sự thiếu sót, sơ suất", "bảng báo giá", "tiền đặt cọc", "lối đi vào"],
+      "answerIndex": 0,
+      "explanationVi": "Oversight thuộc nhóm #75 (Error = mistake = fault = flaw = defect = oversight)."
+    },
+    {
+      "type": "vocab",
+      "prompt": "Cụm 'effective immediately' (c38) diễn đạt ý gì?",
+      "options": [
+        "hoạt động hết công suất",
+        "có hiệu lực ngay lập tức",
+        "được chi trả một phần",
+        "phân phối đồng đều"
+      ],
+      "answerIndex": 1,
+      "explanationVi": "Effective immediately (c38) có nghĩa là có hiệu lực ngay lập tức."
+    },
+    {
+      "type": "comprehension",
+      "prompt": "Kỹ thuật viên làm gì trước khi di chuyển dữ liệu vào tối nay?",
+      "options": [
+        "Gửi lại bảng báo giá mới",
+        "Hủy toàn bộ mã ưu đãi cũ",
+        "Kiểm tra các bản sao lưu mã hóa để phòng ngừa rủi ro",
+        "Dời lịch bảo trì sang tháng Sáu"
+      ],
+      "answerIndex": 2,
+      "explanationVi": "Bài ghi rõ: 'technicians will take a precaution by verifying all encrypted archives'."
+    }
+  ]
+}

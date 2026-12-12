@@ -1,0 +1,44 @@
+{
+  "day": 5,
+  "title": "Di dời kho hàng về gần trụ sở chính",
+  "body": "Quarterly Operations Update: After a careful audit of our [[former|g95#0]] lease, management will [[relocate|g82#1]] our regional shipping hub closer to corporate [[headquarters|g96#0]]. Contractors plan to [[demolish|g88#1]] the aging storage annex next month and [[construct|g87#0]] a solar-ready dock designed for [[optimal performance|c50]]. To [[address a concern|c49]] raised by neighborhood businesses, our spokesperson will [[issue a statement|c48]] outlining noise limits and truck routes. Delivery crews must [[exercise caution|c52]] around crane barriers and [[refrain from|g90#3]] parking along the east lane. Once inspectors [[examine|g94#1]] the exact [[dimensions|g92#2]] of each pallet bay, our team will [[eliminate|g83#1]] obsolete paper forms so shipments move [[promptly|g89#4]]. Meanwhile, procurement is working to [[establish partnerships|c47]] with local carriers while asking vendors to settle any [[outstanding balance|c45]] before July. Regional buyers [[eagerly await|c51]] our faster delivery [[strategy|g91#2]], and the upgraded hub will be a [[welcome addition|c53]] to our network.",
+  "summaryVi": "Cập nhật vận hành quý về việc di dời trung tâm giao hàng về gần trụ sở chính, xây mới bến xếp dỡ và thiết lập đối tác vận chuyển địa phương.",
+  "questions": [
+    {
+      "type": "vocab",
+      "prompt": "Trong bài, cụm 'outstanding balance' (c45) có nghĩa là gì?",
+      "options": [
+        "hiệu suất xuất sắc",
+        "số dư chưa thanh toán",
+        "khoản đóng góp tài chính",
+        "mối quan hệ đối tác"
+      ],
+      "answerIndex": 1,
+      "explanationVi": "Outstanding balance (c45) nghĩa là số dư còn nợ/chưa thanh toán (khác nghĩa 'xuất sắc' của outstanding ở nhóm #40)."
+    },
+    {
+      "type": "vocab",
+      "prompt": "Từ 'refrain from' thuộc nhóm từ đồng nghĩa nào?",
+      "options": [
+        "tránh, kiềm chế không làm (#90)",
+        "thực hiện (#85)",
+        "thông báo (#84)",
+        "phá hủy (#88)"
+      ],
+      "answerIndex": 0,
+      "explanationVi": "Refrain from thuộc nhóm #90 (Avoid = keep away from = stay away from = refrain from)."
+    },
+    {
+      "type": "comprehension",
+      "prompt": "Người phát ngôn sẽ ra thông cáo nhằm mục đích gì?",
+      "options": [
+        "Thông báo tăng phí lưu kho theo từng quý",
+        "Giải quyết lo ngại của các doanh nghiệp lân cận về tiếng ồn và tuyến xe tải",
+        "Tìm nhà thầu mới để tháo dỡ tòa nhà cũ",
+        "Yêu cầu khách hàng nộp đơn khiếu nại trực tuyến"
+      ],
+      "answerIndex": 1,
+      "explanationVi": "Bài nêu: 'To address a concern raised by neighborhood businesses, our spokesperson will issue a statement outlining noise limits and truck routes.'"
+    }
+  ]
+}

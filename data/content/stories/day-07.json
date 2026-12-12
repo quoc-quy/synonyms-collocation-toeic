@@ -1,0 +1,44 @@
+{
+  "day": 7,
+  "title": "Ra mắt máy in di động và chiến dịch truyền thông",
+  "body": "Marketing Digest: Last Thursday our [[corporation|g114#4]] decided to [[launch|g129#0]] its featherweight barcode printer after months of testing. Early trade press reviews were [[well received|c85]], and a prominent business [[journalist|g120#2]] published a glowing [[feature|g119#0]] in a national trade [[journal|g130#0]]. Because the compact model will [[enhance efficiency|c87]] and [[increase productivity|c88]] on warehouse floors, pre-orders [[surpassed|g125#0]] projections and gained [[widespread popularity|c90]]. Our retail team will [[advertise|g115#0]] the spring [[promotion|g116#1]] online while regional reps [[distribute|g117#0]] demo kits to hospital clinics—a sector we [[deal exclusively with|c81]] under our medical division. Although raw battery prices could [[rise substantially|c82]], management expects demand to stay strong because ergonomic tools are [[essential|g126#4]] for [[colleagues|g127#0]] working long shifts. Next week research staff will [[conduct a survey|c89]] with early adopters; note that sharing internal pricing sheets outside the firm remains [[strictly prohibited|c83]], so employees must never [[disclose|g129#5]] unpublished rates.",
+  "summaryVi": "Bản tin tiếp thị tổng kết lễ ra mắt máy in mã vạch gọn nhẹ, phản hồi tích cực từ báo chí chuyên ngành và kế hoạch khảo sát khách hàng.",
+  "questions": [
+    {
+      "type": "vocab",
+      "prompt": "Trong nhóm #129, từ 'launch' và từ 'disclose' khác nhau về sắc thái nghĩa thế nào?",
+      "options": [
+        "Launch là ra mắt/phát hành; disclose là tiết lộ thông tin",
+        "Cả hai đều có nghĩa là quảng cáo sản phẩm",
+        "Launch là đóng gói; disclose là phân phối",
+        "Launch là tăng năng suất; disclose là khảo sát"
+      ],
+      "answerIndex": 0,
+      "explanationVi": "Nhóm #129 gồm hai khối nghĩa: 'ra mắt, phát hành' (launch, release, introduce, make available) và 'tiết lộ' (reveal, disclose, divulge)."
+    },
+    {
+      "type": "vocab",
+      "prompt": "Cụm 'strictly prohibited' (c83) có nghĩa là gì?",
+      "options": [
+        "hoàn toàn miễn phí",
+        "nghiêm cấm tuyệt đối",
+        "tăng lên đáng kể",
+        "được xếp vào hàng ngũ"
+      ],
+      "answerIndex": 1,
+      "explanationVi": "Strictly prohibited (c83) nghĩa là nghiêm cấm tuyệt đối."
+    },
+    {
+      "type": "comprehension",
+      "prompt": "Bộ phận y tế của tập đoàn làm việc theo hình thức nào với các phòng khám bệnh viện?",
+      "options": [
+        "Chỉ tặng miễn phí mẫu thử",
+        "Giao dịch độc quyền với các phòng khám bệnh viện",
+        "Chỉ khảo sát qua tạp chí in",
+        "Tạm dừng cung cấp do giá pin tăng"
+      ],
+      "answerIndex": 1,
+      "explanationVi": "Bài viết ghi: 'a sector we deal exclusively with under our medical division'."
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "day": 11,
+  "title": "Tổng hợp Ngày 1–4: Chuyển đổi hợp đồng nhà cung cấp",
+  "body": "Procurement Summary: [[Since|g28#1]] our current freight lease will [[expire|g76#0]] in December, the committee completed an [[exhaustive study|c4]] of regional carriers. [[In spite of|g31#1]] rising diesel rates, we managed to [[reach an agreement|c36]] with a [[dependable|g55#1]] maritime partner whose depot is [[conveniently located|c8]] near Pier Six. The new vendor agreed to [[waive a fee|c11]] on weekend customs filings and to [[reimburse|g35#2]] clients for any verified shipping [[defect|g75#4]]. To prevent transition hiccups, Ms. Vega will [[assume responsibility|c32]] for training dispatch clerks so every hub remains [[fully operational|c22]] from day one. All drivers must [[follow guidelines|c31]] strictly; warehouse managers may [[impose a fine|c28]] for unlogged pallet transfers. Because accurate paperwork is [[compulsory|g16#2]], please [[enclose|g27#2]] signed customs forms with every [[quotation|g79#2]] and [[submit|g39#0]] monthly summaries [[without delay|g36#5]]. We [[extend our gratitude|c43]] to the legal advisors who reviewed each clause under a tight deadline.",
+  "summaryVi": "Bản tổng hợp ôn tập Ngày 1–4 về quá trình chuyển đổi đối tác vận tải biển, miễn phí thủ tục cuối tuần và quy trình chứng từ mới.",
+  "questions": [
+    {
+      "type": "vocab",
+      "prompt": "Cụm 'waive a fee' (c11) mang nghĩa nào sau đây?",
+      "options": ["tăng mức phí", "miễn lệ phí", "đặt cọc trước", "nộp tiền phạt"],
+      "answerIndex": 1,
+      "explanationVi": "Waive a fee (c11) nghĩa là miễn lệ phí."
+    },
+    {
+      "type": "vocab",
+      "prompt": "Từ 'compulsory' (#16) đồng nghĩa với từ nào sau đây?",
+      "options": ["mandatory", "reluctant", "hesitant", "complimentary"],
+      "answerIndex": 0,
+      "explanationVi": "Compulsory thuộc nhóm #16 (Obligatory = mandatory = compulsory = required: bắt buộc)."
+    },
+    {
+      "type": "comprehension",
+      "prompt": "Đối tác vận tải mới đồng ý ưu đãi gì cho công ty?",
+      "options": [
+        "Giảm một nửa giá nhiên liệu mùa đông",
+        "Miễn lệ phí khai báo hải quan cuối tuần và bồi hoàn cho hàng lỗi có xác nhận",
+        "Cung cấp miễn phí kho bãi trong hai năm",
+        "Bỏ yêu cầu nộp chứng từ hàng tháng"
+      ],
+      "answerIndex": 1,
+      "explanationVi": "Bài nêu: 'The new vendor agreed to waive a fee on weekend customs filings and to reimburse clients for any verified shipping defect.'"
+    }
+  ]
+}

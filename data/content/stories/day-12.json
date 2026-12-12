@@ -1,0 +1,34 @@
+{
+  "day": 12,
+  "title": "Tổng hợp Ngày 5–8: Kiểm toán chất lượng và ra mắt sản phẩm",
+  "body": "Regional Review: Last quarter our branch worked hard to [[enhance efficiency|c87]] while preparing to [[relocate|g82#1]] final assembly into the newly [[refurbished|g113#4]] east wing. [[Initially|g138#1]], equipment calibration ran slowly; [[nevertheless|g139#2]], engineers completed a [[thorough review|c98]] and managed to [[resolve an issue|c100]] in the conveyor motor before launch. [[Consequently|g141#2]], monthly output [[surpassed|g125#0]] targets and kept our warehouse running at [[optimal performance|c50]]. To [[address a concern|c49]] from retail distributors regarding spare stock, supervisors now [[periodically monitor|c92]] shelf counts and keep replacement filters [[readily available|c60]]. Our latest wireless scanner was [[well received|c85]] at the trade summit, where a senior [[correspondent|g120#3]] praised its [[innovative|g112#1]] grip. [[Moreover|g140#0]], direct buyers [[speak highly of|c91]] our overnight courier team. Before shipping new promotional crates, staff must [[obtain permission|c95]] from logistics and clear any [[outstanding balance|c45]] on vendor ledgers.",
+  "summaryVi": "Báo cáo tổng hợp ôn tập Ngày 5–8 về việc di dời dây chuyền lắp ráp, khắc phục sự cố băng chuyền và phản hồi tích cực cho máy quét mới.",
+  "questions": [
+    {
+      "type": "vocab",
+      "prompt": "Trạng từ nối 'consequently' (#141) có thể thay thế bằng từ nào cùng nghĩa?",
+      "options": ["however", "therefore", "moreover", "initially"],
+      "answerIndex": 1,
+      "explanationVi": "Consequently thuộc nhóm #141 (Therefore = as a result = consequently = hence = thus: do đó, vì thế)."
+    },
+    {
+      "type": "vocab",
+      "prompt": "Từ 'refurbished' (#113) trong bài mang nghĩa nào?",
+      "options": ["bị phá hủy", "được cải tạo, tân trang", "bị từ chối", "được phát miễn phí"],
+      "answerIndex": 1,
+      "explanationVi": "Refurbish thuộc nhóm #113 (Renovate = remodel = restore = upgrade = refurbish: nâng cấp, cải tạo)."
+    },
+    {
+      "type": "comprehension",
+      "prompt": "Giám sát kho đã làm gì để giải quyết lo ngại của nhà phân phối về linh kiện dự phòng?",
+      "options": [
+        "Giảm giá bán bộ lọc xuống một nửa",
+        "Theo dõi định kỳ tồn kho và giữ sẵn bộ lọc thay thế",
+        "Đóng cửa cánh đông của nhà máy",
+        "Dừng bán máy quét không dây cho khách bán lẻ"
+      ],
+      "answerIndex": 1,
+      "explanationVi": "Bài nêu: 'supervisors now periodically monitor shelf counts and keep replacement filters readily available.'"
+    }
+  ]
+}

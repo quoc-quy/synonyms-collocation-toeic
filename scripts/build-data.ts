@@ -353,7 +353,7 @@ async function main() {
   fs.mkdirSync(outDir, { recursive: true });
   fs.writeFileSync(
     path.join(outDir, "deck.json"),
-    JSON.stringify(deck, null, 2) + "\n",
+    JSON.stringify(deck),
     "utf-8"
   );
   fs.writeFileSync(

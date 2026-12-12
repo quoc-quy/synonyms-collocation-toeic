@@ -1,0 +1,39 @@
+{
+  "day": 8,
+  "title": "Mở rộng nhà máy và đảm bảo chất lượng sản phẩm",
+  "body": "Plant Director's Report: [[Initially|g138#1]], our inland facility operated just two assembly belts; [[however|g139#0]], surging export demand persuaded the board to [[expand|g136#0]] the wing. We [[manufacture|g142#0]] precision glass sensors and [[customize|g133#0]] fittings for hospital labs that [[speak highly of|c91]] our [[reliable service|c99]]. [[Moreover|g140#0]], same-day warranty dispatch gives our [[goods|g143#0]] a lasting [[competitive edge|c93]]. Last month two suppliers missed rubber seal deliveries, which could [[adversely influence|c94]] lead times; [[therefore|g141#0]], procurement urged every shift manager to [[plan accordingly|c97]]. Before restarting line three, engineers must [[obtain permission|c95]] from safety inspectors and complete a [[thorough review|c98]] of the updated wiring [[manual|g131#0]]. Quality crews also [[periodically monitor|c92]] kiln gauges to [[resolve an issue|c100]] before defects reach packaging. Although two union reps briefly [[objected to|g147#2]] weekend overtime, constructive talks ended the [[dispute|g146#0]]. Please [[direct questions to|c96]] operations support, who will gladly [[assist|g135#0]] your team.",
+  "summaryVi": "Báo cáo giám đốc nhà máy về việc mở rộng dây chuyền sản xuất cảm biến, quản lý rủi ro nhà cung cấp và quy trình rà soát an toàn.",
+  "questions": [
+    {
+      "type": "vocab",
+      "prompt": "Trạng từ nối 'therefore' (#141) trong bài biểu thị quan hệ ý nghĩa nào?",
+      "options": ["đối lập (tuy nhiên)", "bổ sung (hơn nữa)", "kết quả (do đó, vì thế)", "thời gian (ban đầu)"],
+      "answerIndex": 2,
+      "explanationVi": "Therefore thuộc nhóm #141 (Therefore = consequently = hence = thus = accordingly: do đó, vì thế)."
+    },
+    {
+      "type": "vocab",
+      "prompt": "Cụm 'obtain permission' (c95) mang nghĩa gì?",
+      "options": [
+        "chuyển câu hỏi tới ai",
+        "xin được sự cho phép",
+        "theo dõi định kỳ",
+        "giải quyết vấn đề"
+      ],
+      "answerIndex": 1,
+      "explanationVi": "Obtain permission (c95) nghĩa là xin được sự cho phép, liên kết trực tiếp với nhóm #65 và #182."
+    },
+    {
+      "type": "comprehension",
+      "prompt": "Lợi thế cạnh tranh lâu dài của nhà máy đến từ yếu tố nào?",
+      "options": [
+        "Giao hàng bảo hành trong ngày",
+        "Cắt giảm hoàn toàn ca làm cuối tuần",
+        "Chỉ dùng một nhà cung cấp gioăng cao su duy nhất",
+        "Bỏ bước kiểm tra an toàn trước khi khởi động dây chuyền"
+      ],
+      "answerIndex": 0,
+      "explanationVi": "Bài nêu: 'same-day warranty dispatch gives our goods a lasting competitive edge.'"
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "day": 6,
+  "title": "Nâng cấp showroom và tiệc tri ân đối tác",
+  "body": "Internal Briefing: Our main downtown showroom is [[tentatively scheduled|c56]] to close for two weeks in August so architects can [[renovate|g113#0]] the display gallery and modernize lighting fixtures. The primary [[objective|g98#3]] is to [[boost|g97#5]] weekday [[revenue|g105#1]] and [[attract|g109#0]] buyers from [[densely populated|c58]] neighborhoods nearby. Before construction starts, analysts will [[compile information|c57]] from store clerks to make sure [[sufficient|g102#2]] [[office supplies|g107#1]] and spare samples are [[readily available|c60]] at our temporary kiosk. Mr. Okafor will [[oversee|g99#2]] the [[warehouse|g108#0]] inventory transfer while junior leads who [[display initiative|c79]] coordinate vendor schedules. Because our studio is [[highly regarded|c76]] for [[innovative|g112#1]] retail spaces, we will host a networking [[luncheon|g100#3]] once the remodel wraps. Note that organizers [[reserve the right|c77]] to shift guest seating if [[customary|g106#5]] safety caps are reached. Completing this overhaul ahead of autumn requires a [[concentrated effort|c78]] from every division, and we will [[collaborate with|g110#0]] local contractors throughout.",
+  "summaryVi": "Thông tin nội bộ về kế hoạch đóng cửa 2 tuần để cải tạo showroom trung tâm, phân công điều phối kho và tổ chức tiệc trưa tri ân đối tác.",
+  "questions": [
+    {
+      "type": "vocab",
+      "prompt": "Trong bài, 'tentatively scheduled' (c56) mang nghĩa gì?",
+      "options": [
+        "được lên lịch dự kiến",
+        "được đón nhận nồng nhiệt",
+        "luôn có sẵn",
+        "nghiêm cấm tuyệt đối"
+      ],
+      "answerIndex": 0,
+      "explanationVi": "Tentatively scheduled (c56) nghĩa là được lên lịch dự kiến (có thể điều chỉnh)."
+    },
+    {
+      "type": "vocab",
+      "prompt": "Từ 'luncheon' trong nhóm #100 chỉ loại sự kiện nào?",
+      "options": ["hội thảo trực tuyến", "tiệc trưa", "buổi đào tạo nhân viên", "cuộc họp cổ đông"],
+      "answerIndex": 1,
+      "explanationVi": "Luncheon thuộc nhóm #100 (Banquet = dinner = reception = luncheon (tiệc trưa) = party)."
+    },
+    {
+      "type": "comprehension",
+      "prompt": "Mục tiêu chính của đợt cải tạo showroom lần này là gì?",
+      "options": [
+        "Đóng cửa hẳn showroom để chuyển sang bán trực tuyến",
+        "Tăng doanh thu các ngày trong tuần và thu hút khách từ khu dân cư đông đúc",
+        "Chuyển toàn bộ nhà kho sang thành phố khác",
+        "Cắt giảm số lượng nhân viên lễ tân"
+      ],
+      "answerIndex": 1,
+      "explanationVi": "Bài nêu rõ: 'The primary objective is to boost weekday revenue and attract buyers from densely populated neighborhoods nearby.'"
+    }
+  ]
+}

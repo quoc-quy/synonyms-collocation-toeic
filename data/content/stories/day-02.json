@@ -1,0 +1,39 @@
+{
+  "day": 2,
+  "title": "Thay đổi lịch giao hàng và bao bì xanh",
+  "body": "Memo from Operations: [[Although|g30#0]] winter storms slowed coastal highways last week, our northern warehouse is now [[fully operational|c22]]. Delivery times were briefly affected [[due to|g29#1]] icy bridge approaches, yet [[despite|g31#0]] those delays, ninety-six percent of orders arrived intact. All couriers are reminded to [[arrive punctually|c12]] at Dock Three and to [[submit|g39#0]] signed manifests [[immediately|g36#0]] after unloading. Effective Monday, the cafeteria and catering unit will switch from plastic foam to [[environmentally friendly|c20]] trays and [[disposable containers|c18]] made from plant fiber. While unit packaging fees were [[unusually high|c16]] in January, our supplier agreed to [[reimburse|g35#2]] excess freight charges. Every team lead is [[accountable for|g34#1]] ensuring new clerks become [[familiar with|g41#0]] updated safety rules [[except for|g32#0]] seasonal drivers who complete separate [[orientation|g43#0]]. Finally, please check the intranet for a new logistics [[vacancy|g45#1]] posted [[until further notice|c13]].",
+  "summaryVi": "Thông báo vận hành xác nhận kho phía bắc hoạt động trở lại bình thường, chuyển sang bao bì thân thiện môi trường và cập nhật quy định đào tạo.",
+  "questions": [
+    {
+      "type": "vocab",
+      "prompt": "Trong bài, vì sao dùng 'due to' thay vì 'because' trước 'icy bridge approaches'?",
+      "options": [
+        "Vì theo sau là cụm danh từ, không phải mệnh đề",
+        "Vì câu mang nghĩa nhượng bộ",
+        "Vì cần một liên từ nối hai câu",
+        "Vì đứng ở cuối câu"
+      ],
+      "answerIndex": 0,
+      "explanationVi": "Due to (nhóm #29) là giới từ đi với cụm danh từ; because (nhóm #28) là liên từ đi với mệnh đề."
+    },
+    {
+      "type": "vocab",
+      "prompt": "Từ 'reimburse' trong bài có nghĩa là gì?",
+      "options": ["nộp đơn", "bồi hoàn chi phí", "tạo ra sản phẩm", "đăng ký đào tạo"],
+      "answerIndex": 1,
+      "explanationVi": "Reimburse thuộc nhóm #35 (Compensate = refund = reimburse = đền bù, bồi hoàn)."
+    },
+    {
+      "type": "comprehension",
+      "prompt": "Nhóm nhân sự nào KHÔNG học chung quy định an toàn mới mà học buổi riêng?",
+      "options": [
+        "Nhân viên nhà ăn",
+        "Trưởng nhóm vận hành",
+        "Tài xế thời vụ",
+        "Nhân viên kho phía bắc"
+      ],
+      "answerIndex": 2,
+      "explanationVi": "Bài viết: 'except for seasonal drivers who complete separate orientation'."
+    }
+  ]
+}

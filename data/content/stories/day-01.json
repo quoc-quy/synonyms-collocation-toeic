@@ -1,0 +1,34 @@
+{
+  "day": 1,
+  "title": "Kế hoạch tổ chức hội thảo mùa thu",
+  "body": "To all regional coordinators: our annual trade [[conference|g23#0]] opens next month at the Harbor Center, which is [[conveniently located|c8]] two blocks from Central Station. Because attendance has grown sharply, the steering committee voted to [[implement a change|c1]] in our check-in workflow and [[institute a system|c2]] for digital badge scanning. Every [[applicant|g24#1]] seeking a workshop seat must register online, as early sign-ups are [[mandatory|g16#1]] for catering counts. Please note that registered guests receive [[complimentary|g21#1]] lunch vouchers and [[supply|g13#1]] kits at the main desk. Several department heads were initially [[reluctant|g17#0]] to shift away from paper folders, yet projected [[overheads|g20#2]] dropped by eighteen percent once printing ended. Our design engineers will [[work closely|c5]] with venue technicians during [[routine maintenance|c10]] checks on Sunday. Finally, please [[attach|g27#1]] every vendor [[invoice|g12#0]] to your expense packet so finance can [[evaluate|g22#0]] final [[earnings|g18#1]] before the month closes.",
+  "summaryVi": "Thông báo nội bộ cập nhật quy trình check-in số hóa, phân bổ chi phí và lịch phối hợp kỹ thuật cho hội thảo thương mại mùa thu.",
+  "questions": [
+    {
+      "type": "vocab",
+      "prompt": "Trong bài, cụm từ nào đồng nghĩa với 'free' (miễn phí)?",
+      "options": ["mandatory", "complimentary", "reluctant", "conveniently"],
+      "answerIndex": 1,
+      "explanationVi": "Complimentary thuộc nhóm #21 (Free = complimentary = miễn phí)."
+    },
+    {
+      "type": "vocab",
+      "prompt": "Cụm 'routine maintenance' trong câu cuối mang nghĩa nào sau đây?",
+      "options": ["bảo trì định kỳ", "hiệu suất gương mẫu", "miễn lệ phí", "nghiên cứu toàn diện"],
+      "answerIndex": 0,
+      "explanationVi": "Routine maintenance (c10) nghĩa là bảo trì định kỳ."
+    },
+    {
+      "type": "comprehension",
+      "prompt": "Vì sao chi phí chung (overheads) giảm 18% trong sự kiện lần này?",
+      "options": [
+        "Vì hội thảo chuyển sang địa điểm nhỏ hơn",
+        "Vì bỏ việc in ấn tài liệu giấy sang quy trình số",
+        "Vì cắt giảm số lượng suất ăn trưa",
+        "Vì hủy phần kiểm tra kỹ thuật cuối tuần"
+      ],
+      "answerIndex": 1,
+      "explanationVi": "Bài nêu rõ chi phí chung giảm 18% khi dừng in ấn hồ sơ giấy ('once printing ended')."
+    }
+  ]
+}

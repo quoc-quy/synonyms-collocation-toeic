@@ -1,0 +1,34 @@
+{
+  "day": 3,
+  "title": "Tuyển dụng và khởi động giai đoạn hai",
+  "body": "Dear Team: Reaching the second [[phase|g48#0]] of our regional portal upgrade was a genuine [[collaborative effort|c23]]. After months of [[preliminary research|c30]], our [[personnel|g47#0]] team is ready to [[recruit|g52#0]] five [[proficient|g51#5]] systems engineers who have five years of [[equivalent experience|c27]]. We [[rely on|g56#0]] [[dependable|g55#1]] specialists to ensure every server continues to [[operate properly|c33]] as customer traffic climbs. Next week, Ms. Tan will [[assume responsibility|c32]] for onboarding our expanding [[workforce|g46#4]] and ensuring all contractors [[follow guidelines|c31]] during site audits. Our [[renowned|g50#3]] lead architect will [[commence|g53#2]] live workshops on Thursday, and employees may [[enroll in|g59#1]] afternoon labs online. Please note that safety notices must remain [[prominently displayed|c25]] near all server racks; inspectors may [[impose a fine|c28]] if walkways are blocked. Once legal signs the final vendor [[contract|g62#1]], we will [[reserve|g61#0]] the auditorium for a celebration to [[commend|g54#0]] our core builders.",
+  "summaryVi": "Thư nội bộ thông báo bước sang giai đoạn hai nâng cấp cổng thông tin, kế hoạch tuyển thêm kỹ sư có kinh nghiệm và mở lớp đào tạo.",
+  "questions": [
+    {
+      "type": "vocab",
+      "prompt": "Trong câu 'our renowned lead architect', từ 'renowned' đồng nghĩa với từ nào?",
+      "options": ["well-known", "dependable", "mandatory", "hesitant"],
+      "answerIndex": 0,
+      "explanationVi": "Renowned thuộc nhóm #50 (Famous = popular = well-known = renowned = nổi tiếng)."
+    },
+    {
+      "type": "vocab",
+      "prompt": "Cụm 'impose a fine' trong bài mang nghĩa gì?",
+      "options": ["miễn lệ phí", "áp dụng mức phạt tiền", "đạt được thỏa thuận", "lên lịch đào tạo"],
+      "answerIndex": 1,
+      "explanationVi": "Impose a fine (c28) nghĩa là áp dụng mức phạt tiền."
+    },
+    {
+      "type": "comprehension",
+      "prompt": "Khi nào công ty sẽ đặt hội trường để tổ chức buổi tuyên dương đội ngũ?",
+      "options": [
+        "Ngay sau khi nghiên cứu sơ bộ hoàn tất",
+        "Vào thứ Năm tuần tới",
+        "Sau khi bộ phận pháp chế ký hợp đồng nhà cung cấp cuối cùng",
+        "Trước khi tuyển đủ 5 kỹ sư hệ thống"
+      ],
+      "answerIndex": 2,
+      "explanationVi": "Bài nêu: 'Once legal signs the final vendor contract, we will reserve the auditorium...'."
+    }
+  ]
+}

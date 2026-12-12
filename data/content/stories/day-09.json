@@ -1,0 +1,39 @@
+{
+  "day": 9,
+  "title": "Thắng thầu cầu đi bộ và bổ nhiệm giám đốc chi nhánh",
+  "body": "Executive Bulletin: We are thrilled to share that our civil division managed to [[win a bid|c105]] to rebuild the Harbor Footbridge. The project is [[specifically designed|c104]] to serve downtown [[residents|g148#0]] and ease peak commuter bottlenecks. Because the terrain is [[challenging|g156#0]], every steel beam will pass a [[rigorous inspection|c102]] before installation so site work continues to [[progress smoothly|c101]]. To address a temporary [[shortage of|g149#0]] structural draftsmen, the board voted to [[appoint|g153#0]] Ms. Rivera to lead our new port [[branch|g155#0]]. The [[successful candidate|c103]] brings a [[dedicated|g157#0]] crew and streamlined [[procedure|g159#1]] templates that simplify [[complicated|g161#0]] safety filings. Next Thursday our chair will [[deliver a speech|c106]] thanking alumni for a [[generous donation|c107]] funding an [[additional|g160#0]] public bike ramp. Although Ms. Kim must skip the ceremony due to a [[prior engagement|c109]], both city planners and contractors agree this [[mutually beneficial|c110]] venture will [[encourage|g164#0]] green commuting [[annually|g152#0]].",
+  "summaryVi": "Thông báo điều hành về việc thắng thầu dự án cầu đi bộ bến cảng, bổ nhiệm lãnh đạo chi nhánh mới và lễ cảm ơn tài trợ.",
+  "questions": [
+    {
+      "type": "vocab",
+      "prompt": "Trong bài, 'rigorous inspection' (c102) có nghĩa là gì?",
+      "options": [
+        "lịch hẹn từ trước",
+        "cuộc kiểm tra nghiêm ngặt",
+        "khoản quyên góp hào phóng",
+        "ứng viên trúng tuyển"
+      ],
+      "answerIndex": 1,
+      "explanationVi": "Rigorous inspection (c102) nghĩa là cuộc kiểm tra nghiêm ngặt."
+    },
+    {
+      "type": "vocab",
+      "prompt": "Từ 'appoint' (#153) trong câu 'voted to appoint Ms. Rivera' đồng nghĩa với từ nào?",
+      "options": ["nominate / select", "oppose / disagree", "fill out / finish", "motivate / urge"],
+      "answerIndex": 0,
+      "explanationVi": "Appoint thuộc nhóm #153 (Appoint = select = elect = choose = name = nominate: bổ nhiệm, đề cử)."
+    },
+    {
+      "type": "comprehension",
+      "prompt": "Vì sao bà Kim không thể tham dự buổi lễ vào thứ Năm tới?",
+      "options": [
+        "Vì dự án đang thiếu kỹ sư bản vẽ",
+        "Vì bà có lịch hẹn/cam kết từ trước",
+        "Vì buổi lễ bị hủy do thời tiết",
+        "Vì bà đang đi thanh tra dầm thép"
+      ],
+      "answerIndex": 1,
+      "explanationVi": "Bài nêu rõ: 'Ms. Kim must skip the ceremony due to a prior engagement'."
+    }
+  ]
+}

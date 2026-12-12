@@ -1,0 +1,39 @@
+{
+  "day": 13,
+  "title": "Tổng hợp Ngày 9–10: Mở chi nhánh nước ngoài và đào tạo",
+  "body": "Global Expansion Note: Opening our first branch [[abroad|g176#0]] required navigating [[complicated|g161#0]] customs rules, yet operations have grown [[beyond expectations|c111]]. Because the new office is [[situated|g170#1]] beside an express train terminal, client visits [[progress smoothly|c101]] throughout the week. Our [[dedicated|g157#0]] [[front desk staff|g179#1]] greet every visiting [[participant|g173#1]] in the remodeled [[reception area|g178#0]] and coordinate hotel transfers according to each guest's [[itinerary|g167#1]]. To overcome a brief [[shortfall|g149#3]] of bilingual trainers, headquarters decided to [[appoint|g153#0]] two mentors with [[extensive knowledge|c112]] of international tax [[procedures|g159#1]]. All safety manuals [[put emphasis on|c118]] clear signage before branches [[undergo an inspection|c119]] [[annually|g152#0]]. Feedback from overseas partners remains [[consistently positive|c114]], and our [[mutually beneficial|c110]] leasing pact helped restrain [[additional|g160#0]] office costs. Please sign the delivery sheet to [[acknowledge receipt|c115]] of your updated regional [[license|g182#0]] and [[make the most of|g171#1]] next month's networking forum.",
+  "summaryVi": "Thông tin mở rộng chi nhánh nước ngoài tổng hợp từ vựng Ngày 9–10: lễ tân, lịch trình khách, bổ nhiệm chuyên gia và thanh tra định kỳ.",
+  "questions": [
+    {
+      "type": "vocab",
+      "prompt": "Từ 'shortfall' (#149) đồng nghĩa với từ nào sau đây?",
+      "options": ["shortage", "schedule", "subsidiary", "suitcase"],
+      "answerIndex": 0,
+      "explanationVi": "Shortfall thuộc nhóm #149 (Shortage (of) = lack (of) = deficit = shortfall: sự thiếu hụt)."
+    },
+    {
+      "type": "vocab",
+      "prompt": "Cụm 'mutually beneficial' (c110) mang nghĩa gì?",
+      "options": [
+        "được thiết kế đặc biệt",
+        "cùng có lợi cho đôi bên",
+        "có giá cả phải chăng",
+        "được sử dụng phổ biến"
+      ],
+      "answerIndex": 1,
+      "explanationVi": "Mutually beneficial (c110) nghĩa là cùng có lợi cho đôi bên."
+    },
+    {
+      "type": "comprehension",
+      "prompt": "Trụ sở chính xử lý tình trạng thiếu giảng viên song ngữ bằng cách nào?",
+      "options": [
+        "Hủy toàn bộ lớp đào tạo thuế quốc tế",
+        "Bổ nhiệm hai cố vấn có kiến thức sâu rộng về quy trình thuế quốc tế",
+        "Dời chi nhánh sang gần sân bay",
+        "Thuê thêm nhân viên lễ tân làm giảng viên"
+      ],
+      "answerIndex": 1,
+      "explanationVi": "Bài nêu: 'headquarters decided to appoint two mentors with extensive knowledge of international tax procedures.'"
+    }
+  ]
+}

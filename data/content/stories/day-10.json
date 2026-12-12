@@ -1,0 +1,44 @@
+{
+  "day": 10,
+  "title": "Hội chợ xuất khẩu và công tác đón tiếp khách quốc tế",
+  "body": "Event Recap: This year's Export Showcase grew [[beyond expectations|c111]], drawing record [[turnout|g175#1]] from buyers traveling [[overseas|g176#1]]. The venue, [[situated|g170#1]] beside the rail hub, featured forty exhibition [[booths|g177#0]] displaying [[various|g172#0]] eco-friendly textiles and breathable office [[attire|g166#2]]. Every [[attendee|g173#0]] checked in at the [[front desk|g178#1]], where our bilingual [[receptionist|g179#0]] helped store carry-on [[luggage|g180#0]] and confirmed each guest's [[itinerary|g167#1]]. Floor [[attendants|g174#0]] kept aisle [[waste|g181#4]] sorted so the hall could [[undergo an inspection|c119]] smoothly each morning. Organizers chose to [[put emphasis on|c118]] practical workshops led by speakers with [[extensive knowledge|c112]] of customs [[permits|g182#1]]. Post-event scores remained [[consistently positive|c114]], confirming that an [[efficient|g165#1]] check-in desk yields the [[anticipated outcome|c113]]. While two speakers had to [[decline an invitation|c116]] late, guests could still [[take advantage of|g171#0]] live factory tours. Please sign the courier log to [[acknowledge receipt|c115]] of your printed certificate, as our team must [[take a measure|c120]] to track all international mailings.",
+  "summaryVi": "Tổng kết hội chợ xuất khẩu vượt kỳ vọng, công tác lễ tân và hậu cần cho khách quốc tế, cùng phản hồi tích cực sau sự kiện.",
+  "questions": [
+    {
+      "type": "vocab",
+      "prompt": "Phân biệt đúng ba từ 'attendee' (#173), 'attendant' (#174) và 'turnout/attendance' (#175) trong bài:",
+      "options": [
+        "Attendee: người tham dự; Attendant: nhân viên phục vụ; Turnout: số người tham dự",
+        "Attendee: nhân viên phục vụ; Attendant: số người tham dự; Turnout: quầy triển lãm",
+        "Cả ba từ đều có nghĩa là người tham dự hội thảo",
+        "Attendee: lịch trình; Attendant: hành lý; Turnout: giấy phép"
+      ],
+      "answerIndex": 0,
+      "explanationVi": "Bộ họ từ #173–#175: attendee = participant (người tham dự), attendant = server/waiter (người phục vụ), attendance = turnout (số người tham dự)."
+    },
+    {
+      "type": "vocab",
+      "prompt": "Cụm 'acknowledge receipt' (c115) trong câu cuối mang nghĩa gì?",
+      "options": [
+        "từ chối lời mời",
+        "xác nhận đã nhận được",
+        "vượt ngoài mong đợi",
+        "chú trọng vào"
+      ],
+      "answerIndex": 1,
+      "explanationVi": "Acknowledge receipt (c115) nghĩa là xác nhận đã nhận được (thư, bưu kiện, chứng chỉ)."
+    },
+    {
+      "type": "comprehension",
+      "prompt": "Khách tham dự nhận được hỗ trợ gì tại quầy lễ tân (front desk)?",
+      "options": [
+        "Mua vé tàu đường dài giá ưu đãi",
+        "Gửi hành lý xách tay và xác nhận lịch trình cá nhân",
+        "Đăng ký xin giấy phép hải quan",
+        "Phân loại rác thải khu vực triển lãm"
+      ],
+      "answerIndex": 1,
+      "explanationVi": "Bài nêu: 'our bilingual receptionist helped store carry-on luggage and confirmed each guest's itinerary.'"
+    }
+  ]
+}
