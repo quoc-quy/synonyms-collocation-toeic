@@ -13,6 +13,7 @@
   --marker: #FFE14D;
   --marker-ink: #151B33;
   --stamp: #C62F2A;
+  --stamp-ink: #FFFFFF;
   --stamp-soft: rgba(198, 47, 42, 0.12);
   --approved: #17795A;
   --approved-soft: rgba(23, 121, 90, 0.12);
@@ -32,6 +33,7 @@
     --marker: #FFE14D;
     --marker-ink: #151B33;
     --stamp: #FF7A72;
+    --stamp-ink: #0E1424;
     --stamp-soft: rgba(255, 122, 114, 0.16);
     --approved: #4FD1A1;
     --approved-soft: rgba(79, 209, 161, 0.16);
@@ -51,6 +53,7 @@
   --marker: #FFE14D;
   --marker-ink: #151B33;
   --stamp: #FF7A72;
+  --stamp-ink: #0E1424;
   --stamp-soft: rgba(255, 122, 114, 0.16);
   --approved: #4FD1A1;
   --approved-soft: rgba(79, 209, 161, 0.16);
