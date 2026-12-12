@@ -1,0 +1,214 @@
+{
+  "groups": {
+    "g19": {
+      "splitSlashTerms": {
+        "pay/ payment": ["pay", "payment"]
+      }
+    },
+    "g21": {
+      "termOverrides": {
+        "free of cost/ charge": {
+          "text": "free of cost",
+          "variants": ["free of cost", "free of charge"]
+        },
+        "without cost/ charge": {
+          "text": "without cost",
+          "variants": ["without cost", "without charge"]
+        }
+      }
+    },
+    "g45": {
+      "termOverrides": {
+        "vacant job/ position": {
+          "text": "vacant job",
+          "variants": ["vacant job", "vacant position"]
+        }
+      }
+    },
+    "g47": {
+      "termOverrides": {
+        "HR/ Human Resources": {
+          "text": "HR",
+          "variants": ["HR", "Human Resources"]
+        }
+      }
+    },
+    "g51": {
+      "termOverrides": {
+        "skilled/skillful": {
+          "text": "skilled",
+          "variants": ["skilled", "skillful"]
+        }
+      }
+    },
+    "g56": {
+      "termOverrides": {
+        "Rely on/ upon": {
+          "text": "rely on",
+          "variants": ["rely on", "rely upon"]
+        },
+        "depend on/ upon": {
+          "text": "depend on",
+          "variants": ["depend on", "depend upon"]
+        }
+      }
+    },
+    "g64": {
+      "termOverrides": {
+        "entryway/ entry": {
+          "text": "entryway",
+          "variants": ["entryway", "entry"]
+        }
+      }
+    },
+    "g71": {
+      "termOverrides": {
+        "put off/over": {
+          "text": "put off",
+          "variants": ["put off", "put over"]
+        }
+      }
+    },
+    "g77": {
+      "termOverrides": {
+        "Become valid/ effective": {
+          "text": "become valid",
+          "variants": ["become valid", "become effective"]
+        }
+      }
+    },
+    "g78": {
+      "termOverrides": {
+        "strive": {
+          "note": "động từ (cố gắng, phấn đấu); các từ còn lại dùng như danh từ"
+        }
+      }
+    },
+    "g83": {
+      "termOverrides": {
+        "throw away/out": {
+          "text": "throw away",
+          "variants": ["throw away", "throw out"]
+        }
+      }
+    },
+    "g88": {
+      "termOverrides": {
+        "put down": {
+          "note": "trong ngữ cảnh phá dỡ thường gặp 'pull down'; giữ theo tài liệu gốc"
+        }
+      }
+    },
+    "g94": {
+      "termOverrides": {
+        "investigation": {
+          "note": "danh từ (cuộc điều tra); động từ tương ứng là 'investigate'"
+        }
+      }
+    },
+    "g101": {
+      "termOverrides": {
+        "fitting/ fit": {
+          "text": "fitting",
+          "variants": ["fitting", "fit"]
+        }
+      }
+    },
+    "g103": {
+      "termOverrides": {
+        "stand/step down": {
+          "text": "stand down",
+          "variants": ["stand down", "step down"]
+        }
+      }
+    },
+    "g118": {
+      "termOverrides": {
+        "replacement": {
+          "note": "thường là danh từ dùng bổ nghĩa trước danh từ khác (replacement part)"
+        }
+      }
+    },
+    "g129": {
+      "termOverrides": {
+        "make available/ public": {
+          "text": "make available",
+          "variants": ["make available", "make public"]
+        }
+      },
+      "subLabels": {
+        "Launch": "ra mắt, phát hành",
+        "release": "ra mắt, phát hành",
+        "introduce": "ra mắt, phát hành",
+        "make available/ public": "ra mắt, phát hành",
+        "make available": "ra mắt, phát hành",
+        "reveal": "tiết lộ",
+        "disclose": "tiết lộ",
+        "divulge": "tiết lộ"
+      }
+    },
+    "g135": {
+      "termOverrides": {
+        "give/ lend a hand": {
+          "text": "give a hand",
+          "variants": ["give a hand", "lend a hand"]
+        }
+      }
+    },
+    "g166": {
+      "termOverrides": {
+        "Clothes/ clothing": {
+          "text": "clothes",
+          "variants": ["clothes", "clothing"]
+        }
+      }
+    },
+    "g171": {
+      "removeTerms": ["use up"],
+      "termOverrides": {
+        "make the most/ best of": {
+          "text": "make the most of",
+          "variants": ["make the most of", "make the best of"]
+        }
+      },
+      "groupNote": "Lưu ý: 'use up' (từ tệp gốc) có nghĩa là 'dùng hết, dùng cạn', không đồng nghĩa với 'tận dụng' nên đã tách khỏi danh sách."
+    },
+    "g172": {
+      "termOverrides": {
+        "a variety of": {
+          "note": "cụm định lượng đứng trước danh từ số nhiều"
+        }
+      }
+    }
+  },
+  "collocations": {
+    "c5": { "excludeGroups": ["g110"] },
+    "c9": { "excludeGroups": ["g87"] },
+    "c13": { "excludeGroups": ["g97"] },
+    "c18": { "addGroups": ["g83"] },
+    "c25": { "addGroups": ["g50"] },
+    "c33": { "addGroups": ["g101"] },
+    "c35": { "addGroups": ["g29"] },
+    "c36": { "excludeGroups": ["g25"] },
+    "c38": { "excludeGroups": ["g165"] },
+    "c40": { "excludeGroups": ["g77", "g171"] },
+    "c41": { "excludeGroups": ["g29"] },
+    "c42": { "excludeGroups": ["g26"] },
+    "c43": { "excludeGroups": ["g137"] },
+    "c44": { "excludeGroups": ["g122"] },
+    "c45": { "excludeGroups": ["g40"] },
+    "c53": { "excludeGroups": ["g140"] },
+    "c54": { "addGroups": ["g134"] },
+    "c56": { "addGroups": ["g167"] },
+    "c77": { "excludeGroups": ["g61", "g36"] },
+    "c85": { "excludeGroups": ["g50", "g51"] },
+    "c87": { "addGroups": ["g165"] },
+    "c90": { "addGroups": ["g50"] },
+    "c97": { "excludeGroups": ["g167"] },
+    "c102": { "addGroups": ["g94"] },
+    "c106": { "excludeGroups": ["g117"] },
+    "c115": { "excludeGroups": ["g12"] },
+    "c119": { "addGroups": ["g94"] },
+    "c120": { "excludeGroups": ["g77", "g171"] }
+  }
+}

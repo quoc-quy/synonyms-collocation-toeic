@@ -1,0 +1,6603 @@
+{
+  "meta": {
+    "generatedAt": "2026-12-12T06:23:06.640Z",
+    "groupCount": 171,
+    "collocationCount": 105,
+    "totalItems": 276,
+    "aiUnreviewed": true
+  },
+  "groups": [
+    {
+      "id": "g12",
+      "no": 12,
+      "raw": "Invoice = receipt = check = bill = proof of purchase",
+      "pos": "n",
+      "vi": "hóa đơn",
+      "terms": [
+        {
+          "text": "invoice"
+        },
+        {
+          "text": "receipt"
+        },
+        {
+          "text": "check"
+        },
+        {
+          "text": "bill"
+        },
+        {
+          "text": "proof of purchase"
+        }
+      ],
+      "coreCount": 5,
+      "day": 1,
+      "relatedCollocationIds": []
+    },
+    {
+      "id": "g13",
+      "no": 13,
+      "raw": "Provide = supply = offer = stock",
+      "pos": "v",
+      "vi": "cung cấp",
+      "terms": [
+        {
+          "text": "provide"
+        },
+        {
+          "text": "supply"
+        },
+        {
+          "text": "offer"
+        },
+        {
+          "text": "stock"
+        }
+      ],
+      "coreCount": 4,
+      "day": 1,
+      "relatedCollocationIds": []
+    },
+    {
+      "id": "g14",
+      "no": 14,
+      "raw": "Terminate = stop = conclude = cease = end",
+      "pos": "v",
+      "vi": "chấm dứt, kết thúc",
+      "terms": [
+        {
+          "text": "terminate"
+        },
+        {
+          "text": "stop"
+        },
+        {
+          "text": "conclude"
+        },
+        {
+          "text": "cease"
+        },
+        {
+          "text": "end"
+        }
+      ],
+      "coreCount": 5,
+      "day": 1,
+      "relatedCollocationIds": []
+    },
+    {
+      "id": "g15",
+      "no": 15,
+      "raw": "Obligate = oblige = force = compel",
+      "pos": "v",
+      "vi": "bắt buộc",
+      "terms": [
+        {
+          "text": "obligate"
+        },
+        {
+          "text": "oblige"
+        },
+        {
+          "text": "force"
+        },
+        {
+          "text": "compel"
+        }
+      ],
+      "coreCount": 4,
+      "day": 1,
+      "relatedCollocationIds": []
+    },
+    {
+      "id": "g16",
+      "no": 16,
+      "raw": "Obligatory = mandatory = compulsory = required",
+      "pos": "adj",
+      "vi": "bắt buộc",
+      "terms": [
+        {
+          "text": "obligatory"
+        },
+        {
+          "text": "mandatory"
+        },
+        {
+          "text": "compulsory"
+        },
+        {
+          "text": "required"
+        }
+      ],
+      "coreCount": 4,
+      "day": 1,
+      "relatedCollocationIds": []
+    },
+    {
+      "id": "g17",
+      "no": 17,
+      "raw": "Reluctant = hesitant = unwilling",
+      "pos": "adj",
+      "vi": "miễn cưỡng, không sẵn lòng",
+      "terms": [
+        {
+          "text": "reluctant"
+        },
+        {
+          "text": "hesitant"
+        },
+        {
+          "text": "unwilling"
+        }
+      ],
+      "coreCount": 3,
+      "day": 1,
+      "relatedCollocationIds": []
+    },
+    {
+      "id": "g18",
+      "no": 18,
+      "raw": "Profit = earnings = proceeds = receipts = returns",
+      "pos": "n",
+      "vi": "lợi nhuận",
+      "terms": [
+        {
+          "text": "profit"
+        },
+        {
+          "text": "earnings"
+        },
+        {
+          "text": "proceeds"
+        },
+        {
+          "text": "receipts"
+        },
+        {
+          "text": "returns"
+        }
+      ],
+      "coreCount": 5,
+      "day": 1,
+      "relatedCollocationIds": []
+    },
+    {
+      "id": "g19",
+      "no": 19,
+      "raw": "Salary = wage(s) = pay/ payment = stipend",
+      "pos": "n",
+      "vi": "tiền lương",
+      "terms": [
+        {
+          "text": "salary"
+        },
+        {
+          "text": "wage(s)",
+          "variants": [
+            "wage",
+            "wages"
+          ]
+        },
+        {
+          "text": "pay"
+        },
+        {
+          "text": "payment"
+        },
+        {
+          "text": "stipend"
+        }
+      ],
+      "coreCount": 5,
+      "day": 1,
+      "relatedCollocationIds": []
+    },
+    {
+      "id": "g20",
+      "no": 20,
+      "raw": "Cost = expense = overheads = outlay = expenditure",
+      "pos": "n",
+      "vi": "chi phí, phí tổn",
+      "terms": [
+        {
+          "text": "cost"
+        },
+        {
+          "text": "expense"
+        },
+        {
+          "text": "overheads"
+        },
+        {
+          "text": "outlay"
+        },
+        {
+          "text": "expenditure"
+        }
+      ],
+      "coreCount": 5,
+      "day": 1,
+      "relatedCollocationIds": []
+    },
+    {
+      "id": "g21",
+      "no": 21,
+      "raw": "Free = complimentary = free of cost/ charge = without cost/ charge = at no cost = for nothing",
+      "pos": "adj/adv",
+      "vi": "Miễn phí",
+      "terms": [
+        {
+          "text": "free"
+        },
+        {
+          "text": "complimentary"
+        },
+        {
+          "text": "free of cost",
+          "variants": [
+            "free of cost",
+            "free of charge"
+          ]
+        },
+        {
+          "text": "without cost",
+          "variants": [
+            "without cost",
+            "without charge"
+          ]
+        },
+        {
+          "text": "at no cost"
+        },
+        {
+          "text": "for nothing"
+        }
+      ],
+      "coreCount": 6,
+      "day": 1,
+      "relatedCollocationIds": [
+        "c84"
+      ]
+    },
+    {
+      "id": "g22",
+      "no": 22,
+      "raw": "Evaluate = assess = rate = appraise = estimate",
+      "pos": "v",
+      "vi": "đánh giá",
+      "terms": [
+        {
+          "text": "evaluate"
+        },
+        {
+          "text": "assess"
+        },
+        {
+          "text": "rate"
+        },
+        {
+          "text": "appraise"
+        },
+        {
+          "text": "estimate"
+        }
+      ],
+      "coreCount": 5,
+      "day": 1,
+      "relatedCollocationIds": [
+        "c86"
+      ]
+    },
+    {
+      "id": "g23",
+      "no": 23,
+      "raw": "Conference = meeting = convention = seminar = workshop = assembly = gathering",
+      "pos": "n",
+      "vi": "hội thảo/ cuộc họp",
+      "terms": [
+        {
+          "text": "conference"
+        },
+        {
+          "text": "meeting"
+        },
+        {
+          "text": "convention"
+        },
+        {
+          "text": "seminar"
+        },
+        {
+          "text": "workshop"
+        },
+        {
+          "text": "assembly"
+        },
+        {
+          "text": "gathering"
+        }
+      ],
+      "coreCount": 5,
+      "day": 1,
+      "relatedCollocationIds": []
+    },
+    {
+      "id": "g24",
+      "no": 24,
+      "raw": "Candidate = applicant = job-seeker = interviewee",
+      "pos": "n",
+      "vi": "ứng viên xin việc",
+      "terms": [
+        {
+          "text": "candidate"
+        },
+        {
+          "text": "applicant"
+        },
+        {
+          "text": "job-seeker"
+        },
+        {
+          "text": "interviewee"
+        }
+      ],
+      "coreCount": 4,
+      "day": 1,
+      "relatedCollocationIds": [
+        "c103"
+      ]
+    },
+    {
+      "id": "g25",
+      "no": 25,
+      "raw": "Contact = reach = get in touch with",
+      "pos": "v",
+      "vi": "liên lạc",
+      "terms": [
+        {
+          "text": "contact"
+        },
+        {
+          "text": "reach"
+        },
+        {
+          "text": "get in touch with"
+        }
+      ],
+      "coreCount": 3,
+      "day": 1,
+      "relatedCollocationIds": []
+    },
+    {
+      "id": "g26",
+      "no": 26,
+      "raw": "Cover = contain = include = consist of = feature",
+      "pos": "v",
+      "vi": "bao gồm",
+      "terms": [
+        {
+          "text": "cover"
+        },
+        {
+          "text": "contain"
+        },
+        {
+          "text": "include"
+        },
+        {
+          "text": "consist of"
+        },
+        {
+          "text": "feature"
+        }
+      ],
+      "coreCount": 5,
+      "day": 1,
+      "relatedCollocationIds": []
+    },
+    {
+      "id": "g27",
+      "no": 27,
+      "raw": "Include = attach = enclose = accompany",
+      "pos": "v",
+      "vi": "đính kèm",
+      "terms": [
+        {
+          "text": "include"
+        },
+        {
+          "text": "attach"
+        },
+        {
+          "text": "enclose"
+        },
+        {
+          "text": "accompany"
+        }
+      ],
+      "coreCount": 4,
+      "day": 1,
+      "relatedCollocationIds": []
+    },
+    {
+      "id": "g28",
+      "no": 28,
+      "raw": "Because = since = as = for = now that = seeing that = in that",
+      "pos": "conj",
+      "vi": "bởi vì",
+      "terms": [
+        {
+          "text": "because"
+        },
+        {
+          "text": "since"
+        },
+        {
+          "text": "as"
+        },
+        {
+          "text": "for"
+        },
+        {
+          "text": "now that"
+        },
+        {
+          "text": "seeing that"
+        },
+        {
+          "text": "in that"
+        }
+      ],
+      "coreCount": 5,
+      "day": 1,
+      "relatedCollocationIds": []
+    },
+    {
+      "id": "g29",
+      "no": 29,
+      "raw": "Because of = due to = owing to = thanks to = on account of = in view of = as a result of",
+      "pos": "prep",
+      "vi": "do, vì",
+      "terms": [
+        {
+          "text": "because of"
+        },
+        {
+          "text": "due to"
+        },
+        {
+          "text": "owing to"
+        },
+        {
+          "text": "thanks to"
+        },
+        {
+          "text": "on account of"
+        },
+        {
+          "text": "in view of"
+        },
+        {
+          "text": "as a result of"
+        }
+      ],
+      "coreCount": 5,
+      "day": 2,
+      "relatedCollocationIds": [
+        "c35"
+      ]
+    },
+    {
+      "id": "g30",
+      "no": 30,
+      "raw": "Although = even though = though = notwithstanding that = while",
+      "pos": "conj",
+      "vi": "mặc dù",
+      "terms": [
+        {
+          "text": "although"
+        },
+        {
+          "text": "even though"
+        },
+        {
+          "text": "though"
+        },
+        {
+          "text": "notwithstanding that"
+        },
+        {
+          "text": "while"
+        }
+      ],
+      "coreCount": 5,
+      "day": 2,
+      "relatedCollocationIds": []
+    },
+    {
+      "id": "g31",
+      "no": 31,
+      "raw": "Despite = in spite of = notwithstanding = regardless of",
+      "pos": "prep",
+      "vi": "mặc dù, bất kể",
+      "terms": [
+        {
+          "text": "despite"
+        },
+        {
+          "text": "in spite of"
+        },
+        {
+          "text": "notwithstanding"
+        },
+        {
+          "text": "regardless of"
+        }
+      ],
+      "coreCount": 4,
+      "day": 2,
+      "relatedCollocationIds": []
+    },
+    {
+      "id": "g32",
+      "no": 32,
+      "raw": "Except (for) = other than = apart from = aside from = barring = excluding = not including",
+      "pos": "prep",
+      "vi": "ngoại trừ",
+      "terms": [
+        {
+          "text": "except (for)",
+          "variants": [
+            "except",
+            "except for"
+          ]
+        },
+        {
+          "text": "other than"
+        },
+        {
+          "text": "apart from"
+        },
+        {
+          "text": "aside from"
+        },
+        {
+          "text": "barring"
+        },
+        {
+          "text": "excluding"
+        },
+        {
+          "text": "not including"
+        }
+      ],
+      "coreCount": 5,
+      "day": 2,
+      "relatedCollocationIds": []
+    },
+    {
+      "id": "g33",
+      "no": 33,
+      "raw": "Duty = assignment = task = responsibility",
+      "pos": "n",
+      "vi": "nhiệm vụ, trách nhiệm",
+      "terms": [
+        {
+          "text": "duty"
+        },
+        {
+          "text": "assignment"
+        },
+        {
+          "text": "task"
+        },
+        {
+          "text": "responsibility"
+        }
+      ],
+      "coreCount": 4,
+      "day": 2,
+      "relatedCollocationIds": [
+        "c32"
+      ]
+    },
+    {
+      "id": "g34",
+      "no": 34,
+      "raw": "Responsible for = accountable for = in charge of",
+      "pos": "adj",
+      "vi": "chịu trách nhiệm",
+      "terms": [
+        {
+          "text": "responsible for"
+        },
+        {
+          "text": "accountable for"
+        },
+        {
+          "text": "in charge of"
+        }
+      ],
+      "coreCount": 3,
+      "day": 2,
+      "relatedCollocationIds": []
+    },
+    {
+      "id": "g35",
+      "no": 35,
+      "raw": "Compensate = refund = reimburse = recompense",
+      "pos": "v",
+      "vi": "đền bù, bồi thường",
+      "terms": [
+        {
+          "text": "compensate"
+        },
+        {
+          "text": "refund"
+        },
+        {
+          "text": "reimburse"
+        },
+        {
+          "text": "recompense"
+        }
+      ],
+      "coreCount": 4,
+      "day": 2,
+      "relatedCollocationIds": []
+    },
+    {
+      "id": "g36",
+      "no": 36,
+      "raw": "Immediately = directly = at once = instantly = right away = without delay",
+      "pos": "adv",
+      "vi": "ngay lập tức",
+      "terms": [
+        {
+          "text": "immediately"
+        },
+        {
+          "text": "directly"
+        },
+        {
+          "text": "at once"
+        },
+        {
+          "text": "instantly"
+        },
+        {
+          "text": "right away"
+        },
+        {
+          "text": "without delay"
+        }
+      ],
+      "coreCount": 6,
+      "day": 2,
+      "relatedCollocationIds": [
+        "c38"
+      ]
+    },
+    {
+      "id": "g37",
+      "no": 37,
+      "raw": "Significantly = considerably = substantially = noticeably = remarkably",
+      "pos": "adv",
+      "vi": "một cách đáng kể",
+      "terms": [
+        {
+          "text": "significantly"
+        },
+        {
+          "text": "considerably"
+        },
+        {
+          "text": "substantially"
+        },
+        {
+          "text": "noticeably"
+        },
+        {
+          "text": "remarkably"
+        }
+      ],
+      "coreCount": 5,
+      "day": 2,
+      "relatedCollocationIds": [
+        "c82"
+      ]
+    },
+    {
+      "id": "g38",
+      "no": 38,
+      "raw": "Impact = affect = influence",
+      "pos": "v",
+      "vi": "ảnh hưởng, tác động",
+      "terms": [
+        {
+          "text": "impact"
+        },
+        {
+          "text": "affect"
+        },
+        {
+          "text": "influence"
+        }
+      ],
+      "coreCount": 3,
+      "day": 2,
+      "relatedCollocationIds": [
+        "c94"
+      ]
+    },
+    {
+      "id": "g39",
+      "no": 39,
+      "raw": "Submit = turn in = hand in = file",
+      "pos": "v",
+      "vi": "nộp",
+      "terms": [
+        {
+          "text": "submit"
+        },
+        {
+          "text": "turn in"
+        },
+        {
+          "text": "hand in"
+        },
+        {
+          "text": "file"
+        }
+      ],
+      "coreCount": 4,
+      "day": 2,
+      "relatedCollocationIds": [
+        "c55"
+      ]
+    },
+    {
+      "id": "g40",
+      "no": 40,
+      "raw": "Exceptional = excellent = outstanding = special",
+      "pos": "adj",
+      "vi": "đặc biệt, xuất sắc",
+      "terms": [
+        {
+          "text": "exceptional"
+        },
+        {
+          "text": "excellent"
+        },
+        {
+          "text": "outstanding"
+        },
+        {
+          "text": "special"
+        }
+      ],
+      "coreCount": 4,
+      "day": 2,
+      "relatedCollocationIds": []
+    },
+    {
+      "id": "g41",
+      "no": 41,
+      "raw": "Familiar with = accustomed to = acquainted with",
+      "pos": "adj",
+      "vi": "quen với",
+      "terms": [
+        {
+          "text": "familiar with"
+        },
+        {
+          "text": "accustomed to"
+        },
+        {
+          "text": "acquainted with"
+        }
+      ],
+      "coreCount": 3,
+      "day": 2,
+      "relatedCollocationIds": []
+    },
+    {
+      "id": "g42",
+      "no": 42,
+      "raw": "Create = make = generate = produce",
+      "pos": "v",
+      "vi": "tạo ra",
+      "terms": [
+        {
+          "text": "create"
+        },
+        {
+          "text": "make"
+        },
+        {
+          "text": "generate"
+        },
+        {
+          "text": "produce"
+        }
+      ],
+      "coreCount": 4,
+      "day": 2,
+      "relatedCollocationIds": []
+    },
+    {
+      "id": "g43",
+      "no": 43,
+      "raw": "Orientation = training",
+      "pos": "n",
+      "vi": "buổi đào tạo",
+      "terms": [
+        {
+          "text": "orientation"
+        },
+        {
+          "text": "training"
+        }
+      ],
+      "coreCount": 2,
+      "day": 2,
+      "relatedCollocationIds": []
+    },
+    {
+      "id": "g44",
+      "no": 44,
+      "raw": "Opportunity = chance",
+      "pos": "n",
+      "vi": "cơ hội",
+      "terms": [
+        {
+          "text": "opportunity"
+        },
+        {
+          "text": "chance"
+        }
+      ],
+      "coreCount": 2,
+      "day": 2,
+      "relatedCollocationIds": []
+    },
+    {
+      "id": "g45",
+      "no": 45,
+      "raw": "Opening = vacancy = open position = vacant job/ position",
+      "pos": "n",
+      "vi": "vị trí công việc trống",
+      "terms": [
+        {
+          "text": "opening"
+        },
+        {
+          "text": "vacancy"
+        },
+        {
+          "text": "open position"
+        },
+        {
+          "text": "vacant job",
+          "variants": [
+            "vacant job",
+            "vacant position"
+          ]
+        }
+      ],
+      "coreCount": 4,
+      "day": 2,
+      "relatedCollocationIds": []
+    },
+    {
+      "id": "g46",
+      "no": 46,
+      "raw": "Employees = staff = workers = personnel = workforce",
+      "pos": "n",
+      "vi": "nhân viên",
+      "terms": [
+        {
+          "text": "employees"
+        },
+        {
+          "text": "staff"
+        },
+        {
+          "text": "workers"
+        },
+        {
+          "text": "personnel"
+        },
+        {
+          "text": "workforce"
+        }
+      ],
+      "coreCount": 5,
+      "day": 3,
+      "relatedCollocationIds": []
+    },
+    {
+      "id": "g47",
+      "no": 47,
+      "raw": "Personnel = HR/ Human Resources",
+      "pos": "n",
+      "vi": "Bộ phận Nhân sự",
+      "terms": [
+        {
+          "text": "personnel"
+        },
+        {
+          "text": "HR",
+          "variants": [
+            "HR",
+            "Human Resources"
+          ]
+        }
+      ],
+      "coreCount": 2,
+      "day": 3,
+      "relatedCollocationIds": []
+    },
+    {
+      "id": "g48",
+      "no": 48,
+      "raw": "Phase = stage = step = period",
+      "pos": "n",
+      "vi": "giai đoạn",
+      "terms": [
+        {
+          "text": "phase"
+        },
+        {
+          "text": "stage"
+        },
+        {
+          "text": "step"
+        },
+        {
+          "text": "period"
+        }
+      ],
+      "coreCount": 4,
+      "day": 3,
+      "relatedCollocationIds": []
+    },
+    {
+      "id": "g49",
+      "no": 49,
+      "raw": "Exactly = correctly = accurately = precisely",
+      "pos": "adv",
+      "vi": "một cách chính xác",
+      "terms": [
+        {
+          "text": "exactly"
+        },
+        {
+          "text": "correctly"
+        },
+        {
+          "text": "accurately"
+        },
+        {
+          "text": "precisely"
+        }
+      ],
+      "coreCount": 4,
+      "day": 3,
+      "relatedCollocationIds": []
+    },
+    {
+      "id": "g50",
+      "no": 50,
+      "raw": "Famous = popular = well-known = renowned = prominent = noted = celebrated = distinguished = respected",
+      "pos": "adj",
+      "vi": "nổi tiếng",
+      "terms": [
+        {
+          "text": "famous"
+        },
+        {
+          "text": "popular"
+        },
+        {
+          "text": "well-known"
+        },
+        {
+          "text": "renowned"
+        },
+        {
+          "text": "prominent"
+        },
+        {
+          "text": "noted"
+        },
+        {
+          "text": "celebrated"
+        },
+        {
+          "text": "distinguished"
+        },
+        {
+          "text": "respected"
+        }
+      ],
+      "coreCount": 5,
+      "day": 3,
+      "relatedCollocationIds": [
+        "c25",
+        "c90"
+      ]
+    },
+    {
+      "id": "g51",
+      "no": 51,
+      "raw": "Experienced = skilled/skillful = well trained = accomplished = practiced = proficient = seasoned",
+      "pos": "adj",
+      "vi": "có kinh nghiệm/ giỏi",
+      "terms": [
+        {
+          "text": "experienced"
+        },
+        {
+          "text": "skilled",
+          "variants": [
+            "skilled",
+            "skillful"
+          ]
+        },
+        {
+          "text": "well trained"
+        },
+        {
+          "text": "accomplished"
+        },
+        {
+          "text": "practiced"
+        },
+        {
+          "text": "proficient"
+        },
+        {
+          "text": "seasoned"
+        }
+      ],
+      "coreCount": 5,
+      "day": 3,
+      "relatedCollocationIds": []
+    },
+    {
+      "id": "g52",
+      "no": 52,
+      "raw": "Recruit = hire = employ = engage",
+      "pos": "v",
+      "vi": "thuê, tuyển dụng",
+      "terms": [
+        {
+          "text": "recruit"
+        },
+        {
+          "text": "hire"
+        },
+        {
+          "text": "employ"
+        },
+        {
+          "text": "engage"
+        }
+      ],
+      "coreCount": 4,
+      "day": 3,
+      "relatedCollocationIds": []
+    },
+    {
+      "id": "g53",
+      "no": 53,
+      "raw": "Start = begin = commence = institute = initiate",
+      "pos": "v",
+      "vi": "bắt đầu, khởi đầu",
+      "terms": [
+        {
+          "text": "start"
+        },
+        {
+          "text": "begin"
+        },
+        {
+          "text": "commence"
+        },
+        {
+          "text": "institute"
+        },
+        {
+          "text": "initiate"
+        }
+      ],
+      "coreCount": 5,
+      "day": 3,
+      "relatedCollocationIds": [
+        "c2"
+      ]
+    },
+    {
+      "id": "g54",
+      "no": 54,
+      "raw": "Commend = praise = compliment = honor",
+      "pos": "v",
+      "vi": "khen ngợi",
+      "terms": [
+        {
+          "text": "commend"
+        },
+        {
+          "text": "praise"
+        },
+        {
+          "text": "compliment"
+        },
+        {
+          "text": "honor"
+        }
+      ],
+      "coreCount": 4,
+      "day": 3,
+      "relatedCollocationIds": []
+    },
+    {
+      "id": "g55",
+      "no": 55,
+      "raw": "Reliable = dependable = trustworthy",
+      "pos": "adj",
+      "vi": "đáng tin cậy",
+      "terms": [
+        {
+          "text": "reliable"
+        },
+        {
+          "text": "dependable"
+        },
+        {
+          "text": "trustworthy"
+        }
+      ],
+      "coreCount": 3,
+      "day": 3,
+      "relatedCollocationIds": [
+        "c99"
+      ]
+    },
+    {
+      "id": "g56",
+      "no": 56,
+      "raw": "Rely on/ upon = depend on/ upon = count on",
+      "pos": "v",
+      "vi": "dựa vào, phụ thuộc vào",
+      "terms": [
+        {
+          "text": "rely on",
+          "variants": [
+            "rely on",
+            "rely upon"
+          ]
+        },
+        {
+          "text": "depend on",
+          "variants": [
+            "depend on",
+            "depend upon"
+          ]
+        },
+        {
+          "text": "count on"
+        }
+      ],
+      "coreCount": 3,
+      "day": 3,
+      "relatedCollocationIds": []
+    },
+    {
+      "id": "g57",
+      "no": 57,
+      "raw": "Contest = tournament = competition = race = match",
+      "pos": "n",
+      "vi": "cuộc thi, trận đấu",
+      "terms": [
+        {
+          "text": "contest"
+        },
+        {
+          "text": "tournament"
+        },
+        {
+          "text": "competition"
+        },
+        {
+          "text": "race"
+        },
+        {
+          "text": "match"
+        }
+      ],
+      "coreCount": 5,
+      "day": 3,
+      "relatedCollocationIds": []
+    },
+    {
+      "id": "g58",
+      "no": 58,
+      "raw": "Competitor = rival = opponent = adversary",
+      "pos": "n",
+      "vi": "đối thủ cạnh tranh",
+      "terms": [
+        {
+          "text": "competitor"
+        },
+        {
+          "text": "rival"
+        },
+        {
+          "text": "opponent"
+        },
+        {
+          "text": "adversary"
+        }
+      ],
+      "coreCount": 4,
+      "day": 3,
+      "relatedCollocationIds": []
+    },
+    {
+      "id": "g59",
+      "no": 59,
+      "raw": "Register = enroll in = sign up",
+      "pos": "v",
+      "vi": "đăng ký",
+      "terms": [
+        {
+          "text": "register"
+        },
+        {
+          "text": "enroll in"
+        },
+        {
+          "text": "sign up"
+        }
+      ],
+      "coreCount": 3,
+      "day": 3,
+      "relatedCollocationIds": []
+    },
+    {
+      "id": "g60",
+      "no": 60,
+      "raw": "Allow = permit = enable = authorize = entitle",
+      "pos": "v",
+      "vi": "cho phép",
+      "terms": [
+        {
+          "text": "allow"
+        },
+        {
+          "text": "permit"
+        },
+        {
+          "text": "enable"
+        },
+        {
+          "text": "authorize"
+        },
+        {
+          "text": "entitle"
+        }
+      ],
+      "coreCount": 5,
+      "day": 3,
+      "relatedCollocationIds": []
+    },
+    {
+      "id": "g61",
+      "no": 61,
+      "raw": "Reserve = book = make a reservation",
+      "pos": "v",
+      "vi": "đặt trước",
+      "terms": [
+        {
+          "text": "reserve"
+        },
+        {
+          "text": "book"
+        },
+        {
+          "text": "make a reservation"
+        }
+      ],
+      "coreCount": 3,
+      "day": 3,
+      "relatedCollocationIds": []
+    },
+    {
+      "id": "g62",
+      "no": 62,
+      "raw": "Agreement = contract",
+      "pos": "n",
+      "vi": "hợp đồng",
+      "terms": [
+        {
+          "text": "agreement"
+        },
+        {
+          "text": "contract"
+        }
+      ],
+      "coreCount": 2,
+      "day": 3,
+      "relatedCollocationIds": [
+        "c36"
+      ]
+    },
+    {
+      "id": "g63",
+      "no": 63,
+      "raw": "Change = modify = adjust = revise = alter = correct",
+      "pos": "v",
+      "vi": "thay đổi, chỉnh sửa",
+      "terms": [
+        {
+          "text": "change"
+        },
+        {
+          "text": "modify"
+        },
+        {
+          "text": "adjust"
+        },
+        {
+          "text": "revise"
+        },
+        {
+          "text": "alter"
+        },
+        {
+          "text": "correct"
+        }
+      ],
+      "coreCount": 6,
+      "day": 4,
+      "relatedCollocationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "g64",
+      "no": 64,
+      "raw": "Access = entrance = entryway/ entry = gate = way in",
+      "pos": "n",
+      "vi": "lối đi vào",
+      "terms": [
+        {
+          "text": "access"
+        },
+        {
+          "text": "entrance"
+        },
+        {
+          "text": "entryway",
+          "variants": [
+            "entryway",
+            "entry"
+          ]
+        },
+        {
+          "text": "gate"
+        },
+        {
+          "text": "way in"
+        }
+      ],
+      "coreCount": 5,
+      "day": 4,
+      "relatedCollocationIds": []
+    },
+    {
+      "id": "g65",
+      "no": 65,
+      "raw": "Obtain = get = acquire = gain = earn",
+      "pos": "v",
+      "vi": "lấy, có được",
+      "terms": [
+        {
+          "text": "obtain"
+        },
+        {
+          "text": "get"
+        },
+        {
+          "text": "acquire"
+        },
+        {
+          "text": "gain"
+        },
+        {
+          "text": "earn"
+        }
+      ],
+      "coreCount": 5,
+      "day": 4,
+      "relatedCollocationIds": [
+        "c95"
+      ]
+    },
+    {
+      "id": "g66",
+      "no": 66,
+      "raw": "Interrupt = disrupt = disturb = interfere with = break",
+      "pos": "v",
+      "vi": "làm gián đoạn",
+      "terms": [
+        {
+          "text": "interrupt"
+        },
+        {
+          "text": "disrupt"
+        },
+        {
+          "text": "disturb"
+        },
+        {
+          "text": "interfere with"
+        },
+        {
+          "text": "break"
+        }
+      ],
+      "coreCount": 5,
+      "day": 4,
+      "relatedCollocationIds": []
+    },
+    {
+      "id": "g67",
+      "no": 67,
+      "raw": "Malfunction = not function = out of order = go down = stop working = fail = go wrong = break down",
+      "pos": "v/adj",
+      "vi": "bị hỏng",
+      "terms": [
+        {
+          "text": "malfunction"
+        },
+        {
+          "text": "not function"
+        },
+        {
+          "text": "out of order"
+        },
+        {
+          "text": "go down"
+        },
+        {
+          "text": "stop working"
+        },
+        {
+          "text": "fail"
+        },
+        {
+          "text": "go wrong"
+        },
+        {
+          "text": "break down"
+        }
+      ],
+      "coreCount": 5,
+      "day": 4,
+      "relatedCollocationIds": []
+    },
+    {
+      "id": "g68",
+      "no": 68,
+      "raw": "Outline = draft = summary = sketch",
+      "pos": "n",
+      "vi": "bản phác thảo, bản tóm tắt",
+      "terms": [
+        {
+          "text": "outline"
+        },
+        {
+          "text": "draft"
+        },
+        {
+          "text": "summary"
+        },
+        {
+          "text": "sketch"
+        }
+      ],
+      "coreCount": 4,
+      "day": 4,
+      "relatedCollocationIds": []
+    },
+    {
+      "id": "g69",
+      "no": 69,
+      "raw": "Convince = persuade = induce",
+      "pos": "v",
+      "vi": "thuyết phục",
+      "terms": [
+        {
+          "text": "convince"
+        },
+        {
+          "text": "persuade"
+        },
+        {
+          "text": "induce"
+        }
+      ],
+      "coreCount": 3,
+      "day": 4,
+      "relatedCollocationIds": []
+    },
+    {
+      "id": "g70",
+      "no": 70,
+      "raw": "Customer = client = consumer = patron = buyer = purchaser",
+      "pos": "n",
+      "vi": "khách hàng",
+      "terms": [
+        {
+          "text": "customer"
+        },
+        {
+          "text": "client"
+        },
+        {
+          "text": "consumer"
+        },
+        {
+          "text": "patron"
+        },
+        {
+          "text": "buyer"
+        },
+        {
+          "text": "purchaser"
+        }
+      ],
+      "coreCount": 6,
+      "day": 4,
+      "relatedCollocationIds": []
+    },
+    {
+      "id": "g71",
+      "no": 71,
+      "raw": "Delay = postpone = reschedule = put off/over = defer = suspend = hold over = push back",
+      "pos": "v",
+      "vi": "trì hoãn",
+      "terms": [
+        {
+          "text": "delay"
+        },
+        {
+          "text": "postpone"
+        },
+        {
+          "text": "reschedule"
+        },
+        {
+          "text": "put off",
+          "variants": [
+            "put off",
+            "put over"
+          ]
+        },
+        {
+          "text": "defer"
+        },
+        {
+          "text": "suspend"
+        },
+        {
+          "text": "hold over"
+        },
+        {
+          "text": "push back"
+        }
+      ],
+      "coreCount": 5,
+      "day": 4,
+      "relatedCollocationIds": []
+    },
+    {
+      "id": "g72",
+      "no": 72,
+      "raw": "Complaint = grievance = objection = criticism",
+      "pos": "n",
+      "vi": "lời phàn nàn",
+      "terms": [
+        {
+          "text": "complaint"
+        },
+        {
+          "text": "grievance"
+        },
+        {
+          "text": "objection"
+        },
+        {
+          "text": "criticism"
+        }
+      ],
+      "coreCount": 4,
+      "day": 4,
+      "relatedCollocationIds": [
+        "c55"
+      ]
+    },
+    {
+      "id": "g73",
+      "no": 73,
+      "raw": "Feedback = review = comment = idea = opinion = testimonial",
+      "pos": "n",
+      "vi": "lời nhận xét/ đánh giá",
+      "terms": [
+        {
+          "text": "feedback"
+        },
+        {
+          "text": "review"
+        },
+        {
+          "text": "comment"
+        },
+        {
+          "text": "idea"
+        },
+        {
+          "text": "opinion"
+        },
+        {
+          "text": "testimonial"
+        }
+      ],
+      "coreCount": 6,
+      "day": 4,
+      "relatedCollocationIds": [
+        "c98"
+      ]
+    },
+    {
+      "id": "g74",
+      "no": 74,
+      "raw": "Deposit = down payment = advance payment = prepayment",
+      "pos": "n",
+      "vi": "tiền đặt cọc",
+      "terms": [
+        {
+          "text": "deposit"
+        },
+        {
+          "text": "down payment"
+        },
+        {
+          "text": "advance payment"
+        },
+        {
+          "text": "prepayment"
+        }
+      ],
+      "coreCount": 4,
+      "day": 4,
+      "relatedCollocationIds": []
+    },
+    {
+      "id": "g75",
+      "no": 75,
+      "raw": "Error = mistake = fault = flaw = defect = oversight",
+      "pos": "n",
+      "vi": "lỗi, thiếu sót",
+      "terms": [
+        {
+          "text": "error"
+        },
+        {
+          "text": "mistake"
+        },
+        {
+          "text": "fault"
+        },
+        {
+          "text": "flaw"
+        },
+        {
+          "text": "defect"
+        },
+        {
+          "text": "oversight"
+        }
+      ],
+      "coreCount": 6,
+      "day": 4,
+      "relatedCollocationIds": []
+    },
+    {
+      "id": "g76",
+      "no": 76,
+      "raw": "Expire = become invalid = run out",
+      "pos": "v",
+      "vi": "hết hạn",
+      "terms": [
+        {
+          "text": "expire"
+        },
+        {
+          "text": "become invalid"
+        },
+        {
+          "text": "run out"
+        }
+      ],
+      "coreCount": 3,
+      "day": 4,
+      "relatedCollocationIds": []
+    },
+    {
+      "id": "g77",
+      "no": 77,
+      "raw": "Become valid/ effective = take effect = come into effect = come into force = come into operation",
+      "pos": "v",
+      "vi": "có hiệu lực",
+      "terms": [
+        {
+          "text": "become valid",
+          "variants": [
+            "become valid",
+            "become effective"
+          ]
+        },
+        {
+          "text": "take effect"
+        },
+        {
+          "text": "come into effect"
+        },
+        {
+          "text": "come into force"
+        },
+        {
+          "text": "come into operation"
+        }
+      ],
+      "coreCount": 5,
+      "day": 4,
+      "relatedCollocationIds": [
+        "c38"
+      ]
+    },
+    {
+      "id": "g78",
+      "no": 78,
+      "raw": "Effort = attempt = try = strive = endeavor",
+      "pos": "n",
+      "vi": "sự cố gắng, nỗ lực",
+      "terms": [
+        {
+          "text": "effort"
+        },
+        {
+          "text": "attempt"
+        },
+        {
+          "text": "try"
+        },
+        {
+          "text": "strive",
+          "note": "động từ (cố gắng, phấn đấu); các từ còn lại dùng như danh từ"
+        },
+        {
+          "text": "endeavor"
+        }
+      ],
+      "coreCount": 5,
+      "day": 4,
+      "relatedCollocationIds": [
+        "c23",
+        "c78"
+      ]
+    },
+    {
+      "id": "g79",
+      "no": 79,
+      "raw": "Estimate = quote = quotation = costing",
+      "pos": "n",
+      "vi": "bảng báo giá",
+      "terms": [
+        {
+          "text": "estimate"
+        },
+        {
+          "text": "quote"
+        },
+        {
+          "text": "quotation"
+        },
+        {
+          "text": "costing"
+        }
+      ],
+      "coreCount": 4,
+      "day": 4,
+      "relatedCollocationIds": []
+    },
+    {
+      "id": "g80",
+      "no": 80,
+      "raw": "Expert = professional = specialist = authority",
+      "pos": "n",
+      "vi": "chuyên gia",
+      "terms": [
+        {
+          "text": "expert"
+        },
+        {
+          "text": "professional"
+        },
+        {
+          "text": "specialist"
+        },
+        {
+          "text": "authority"
+        }
+      ],
+      "coreCount": 4,
+      "day": 5,
+      "relatedCollocationIds": []
+    },
+    {
+      "id": "g81",
+      "no": 81,
+      "raw": "Guarantee = assure = ensure = make sure = secure = promise",
+      "pos": "v",
+      "vi": "đảm bảo",
+      "terms": [
+        {
+          "text": "guarantee"
+        },
+        {
+          "text": "assure"
+        },
+        {
+          "text": "ensure"
+        },
+        {
+          "text": "make sure"
+        },
+        {
+          "text": "secure"
+        },
+        {
+          "text": "promise"
+        }
+      ],
+      "coreCount": 6,
+      "day": 5,
+      "relatedCollocationIds": []
+    },
+    {
+      "id": "g82",
+      "no": 82,
+      "raw": "Move = relocate = transfer",
+      "pos": "v",
+      "vi": "di dời",
+      "terms": [
+        {
+          "text": "move"
+        },
+        {
+          "text": "relocate"
+        },
+        {
+          "text": "transfer"
+        }
+      ],
+      "coreCount": 3,
+      "day": 5,
+      "relatedCollocationIds": []
+    },
+    {
+      "id": "g83",
+      "no": 83,
+      "raw": "Remove = eliminate = get rid of = dispose of = throw away/out",
+      "pos": "v",
+      "vi": "loại bỏ, vứt bỏ",
+      "terms": [
+        {
+          "text": "remove"
+        },
+        {
+          "text": "eliminate"
+        },
+        {
+          "text": "get rid of"
+        },
+        {
+          "text": "dispose of"
+        },
+        {
+          "text": "throw away",
+          "variants": [
+            "throw away",
+            "throw out"
+          ]
+        }
+      ],
+      "coreCount": 5,
+      "day": 5,
+      "relatedCollocationIds": [
+        "c18"
+      ]
+    },
+    {
+      "id": "g84",
+      "no": 84,
+      "raw": "Notify = inform = warn = brief",
+      "pos": "v",
+      "vi": "thông báo cho ai",
+      "terms": [
+        {
+          "text": "notify"
+        },
+        {
+          "text": "inform"
+        },
+        {
+          "text": "warn"
+        },
+        {
+          "text": "brief"
+        }
+      ],
+      "coreCount": 4,
+      "day": 5,
+      "relatedCollocationIds": []
+    },
+    {
+      "id": "g85",
+      "no": 85,
+      "raw": "Perform = conduct = carry out = do = implement",
+      "pos": "v",
+      "vi": "thực hiện",
+      "terms": [
+        {
+          "text": "perform"
+        },
+        {
+          "text": "conduct"
+        },
+        {
+          "text": "carry out"
+        },
+        {
+          "text": "do"
+        },
+        {
+          "text": "implement"
+        }
+      ],
+      "coreCount": 5,
+      "day": 5,
+      "relatedCollocationIds": [
+        "c1",
+        "c89"
+      ]
+    },
+    {
+      "id": "g86",
+      "no": 86,
+      "raw": "Penalty = fine",
+      "pos": "n",
+      "vi": "tiền phạt",
+      "terms": [
+        {
+          "text": "penalty"
+        },
+        {
+          "text": "fine"
+        }
+      ],
+      "coreCount": 2,
+      "day": 5,
+      "relatedCollocationIds": [
+        "c28"
+      ]
+    },
+    {
+      "id": "g87",
+      "no": 87,
+      "raw": "Construct = build = put up = erect",
+      "pos": "v",
+      "vi": "xây dựng",
+      "terms": [
+        {
+          "text": "construct"
+        },
+        {
+          "text": "build"
+        },
+        {
+          "text": "put up"
+        },
+        {
+          "text": "erect"
+        }
+      ],
+      "coreCount": 4,
+      "day": 5,
+      "relatedCollocationIds": []
+    },
+    {
+      "id": "g88",
+      "no": 88,
+      "raw": "Destroy = demolish = knock down = tear down = ruin = put down",
+      "pos": "v",
+      "vi": "phá hủy",
+      "terms": [
+        {
+          "text": "destroy"
+        },
+        {
+          "text": "demolish"
+        },
+        {
+          "text": "knock down"
+        },
+        {
+          "text": "tear down"
+        },
+        {
+          "text": "ruin"
+        },
+        {
+          "text": "put down",
+          "note": "trong ngữ cảnh phá dỡ thường gặp 'pull down'; giữ theo tài liệu gốc"
+        }
+      ],
+      "coreCount": 6,
+      "day": 5,
+      "relatedCollocationIds": []
+    },
+    {
+      "id": "g89",
+      "no": 89,
+      "raw": "Rapidly = quickly = fast = swiftly = promptly = dramatically = suddenly",
+      "pos": "adv",
+      "vi": "một cách nhanh chóng",
+      "terms": [
+        {
+          "text": "rapidly"
+        },
+        {
+          "text": "quickly"
+        },
+        {
+          "text": "fast"
+        },
+        {
+          "text": "swiftly"
+        },
+        {
+          "text": "promptly"
+        },
+        {
+          "text": "dramatically"
+        },
+        {
+          "text": "suddenly"
+        }
+      ],
+      "coreCount": 5,
+      "day": 5,
+      "relatedCollocationIds": []
+    },
+    {
+      "id": "g90",
+      "no": 90,
+      "raw": "Avoid = keep away from = stay away from = refrain from",
+      "pos": "v",
+      "vi": "tránh",
+      "terms": [
+        {
+          "text": "avoid"
+        },
+        {
+          "text": "keep away from"
+        },
+        {
+          "text": "stay away from"
+        },
+        {
+          "text": "refrain from"
+        }
+      ],
+      "coreCount": 4,
+      "day": 5,
+      "relatedCollocationIds": []
+    },
+    {
+      "id": "g91",
+      "no": 91,
+      "raw": "Approach = method = strategy = way = measure",
+      "pos": "n",
+      "vi": "cách tiếp cận, phương pháp",
+      "terms": [
+        {
+          "text": "approach"
+        },
+        {
+          "text": "method"
+        },
+        {
+          "text": "strategy"
+        },
+        {
+          "text": "way"
+        },
+        {
+          "text": "measure"
+        }
+      ],
+      "coreCount": 5,
+      "day": 5,
+      "relatedCollocationIds": [
+        "c120"
+      ]
+    },
+    {
+      "id": "g92",
+      "no": 92,
+      "raw": "Measurement = size = dimension (length & width)",
+      "pos": "n",
+      "vi": "kích thước",
+      "terms": [
+        {
+          "text": "measurement"
+        },
+        {
+          "text": "size"
+        },
+        {
+          "text": "dimension",
+          "note": "length & width"
+        }
+      ],
+      "coreCount": 3,
+      "day": 5,
+      "relatedCollocationIds": []
+    },
+    {
+      "id": "g93",
+      "no": 93,
+      "raw": "Scope = extent = range = scale",
+      "pos": "n",
+      "vi": "phạm vi",
+      "terms": [
+        {
+          "text": "scope"
+        },
+        {
+          "text": "extent"
+        },
+        {
+          "text": "range"
+        },
+        {
+          "text": "scale"
+        }
+      ],
+      "coreCount": 4,
+      "day": 5,
+      "relatedCollocationIds": []
+    },
+    {
+      "id": "g94",
+      "no": 94,
+      "raw": "Inspect = examine = check = go over = investigation",
+      "pos": "v",
+      "vi": "kiểm tra",
+      "terms": [
+        {
+          "text": "inspect"
+        },
+        {
+          "text": "examine"
+        },
+        {
+          "text": "check"
+        },
+        {
+          "text": "go over"
+        },
+        {
+          "text": "investigation",
+          "note": "danh từ (cuộc điều tra); động từ tương ứng là 'investigate'"
+        }
+      ],
+      "coreCount": 5,
+      "day": 5,
+      "relatedCollocationIds": [
+        "c102",
+        "c119"
+      ]
+    },
+    {
+      "id": "g95",
+      "no": 95,
+      "raw": "Former = previous = old = past = last = earlier",
+      "pos": "adj",
+      "vi": "trước đây",
+      "terms": [
+        {
+          "text": "former"
+        },
+        {
+          "text": "previous"
+        },
+        {
+          "text": "old"
+        },
+        {
+          "text": "past"
+        },
+        {
+          "text": "last"
+        },
+        {
+          "text": "earlier"
+        }
+      ],
+      "coreCount": 6,
+      "day": 5,
+      "relatedCollocationIds": []
+    },
+    {
+      "id": "g96",
+      "no": 96,
+      "raw": "Headquarters = head office = main office",
+      "pos": "n",
+      "vi": "trụ sở chính",
+      "terms": [
+        {
+          "text": "headquarters"
+        },
+        {
+          "text": "head office"
+        },
+        {
+          "text": "main office"
+        }
+      ],
+      "coreCount": 3,
+      "day": 5,
+      "relatedCollocationIds": []
+    },
+    {
+      "id": "g97",
+      "no": 97,
+      "raw": "Improve = enhance = promote = make better = advance = boost = further",
+      "pos": "v",
+      "vi": "cải thiện, thúc đẩy",
+      "terms": [
+        {
+          "text": "improve"
+        },
+        {
+          "text": "enhance"
+        },
+        {
+          "text": "promote"
+        },
+        {
+          "text": "make better"
+        },
+        {
+          "text": "advance"
+        },
+        {
+          "text": "boost"
+        },
+        {
+          "text": "further"
+        }
+      ],
+      "coreCount": 5,
+      "day": 6,
+      "relatedCollocationIds": [
+        "c87"
+      ]
+    },
+    {
+      "id": "g98",
+      "no": 98,
+      "raw": "Purpose = aim = target = objective = goal = intention = intent",
+      "pos": "n",
+      "vi": "mục đích, mục tiêu",
+      "terms": [
+        {
+          "text": "purpose"
+        },
+        {
+          "text": "aim"
+        },
+        {
+          "text": "target"
+        },
+        {
+          "text": "objective"
+        },
+        {
+          "text": "goal"
+        },
+        {
+          "text": "intention"
+        },
+        {
+          "text": "intent"
+        }
+      ],
+      "coreCount": 5,
+      "day": 6,
+      "relatedCollocationIds": [
+        "c19"
+      ]
+    },
+    {
+      "id": "g99",
+      "no": 99,
+      "raw": "Supervise = manage = oversee = monitor = keep track of",
+      "pos": "v",
+      "vi": "giám sát, quản lý",
+      "terms": [
+        {
+          "text": "supervise"
+        },
+        {
+          "text": "manage"
+        },
+        {
+          "text": "oversee"
+        },
+        {
+          "text": "monitor"
+        },
+        {
+          "text": "keep track of"
+        }
+      ],
+      "coreCount": 5,
+      "day": 6,
+      "relatedCollocationIds": [
+        "c92"
+      ]
+    },
+    {
+      "id": "g100",
+      "no": 100,
+      "raw": "Banquet = dinner = reception = luncheon (tiệc trưa) = party",
+      "pos": "n",
+      "vi": "bữa tiệc",
+      "terms": [
+        {
+          "text": "banquet"
+        },
+        {
+          "text": "dinner"
+        },
+        {
+          "text": "reception"
+        },
+        {
+          "text": "luncheon",
+          "note": "tiệc trưa"
+        },
+        {
+          "text": "party"
+        }
+      ],
+      "coreCount": 5,
+      "day": 6,
+      "relatedCollocationIds": []
+    },
+    {
+      "id": "g101",
+      "no": 101,
+      "raw": "Proper = appropriate = suitable = fitting/ fit = adequate",
+      "pos": "adj",
+      "vi": "thích hợp, phù hợp",
+      "terms": [
+        {
+          "text": "proper"
+        },
+        {
+          "text": "appropriate"
+        },
+        {
+          "text": "suitable"
+        },
+        {
+          "text": "fitting",
+          "variants": [
+            "fitting",
+            "fit"
+          ]
+        },
+        {
+          "text": "adequate"
+        }
+      ],
+      "coreCount": 5,
+      "day": 6,
+      "relatedCollocationIds": [
+        "c33"
+      ]
+    },
+    {
+      "id": "g102",
+      "no": 102,
+      "raw": "Adequate = enough = sufficient",
+      "pos": "adj",
+      "vi": "đủ",
+      "terms": [
+        {
+          "text": "adequate"
+        },
+        {
+          "text": "enough"
+        },
+        {
+          "text": "sufficient"
+        }
+      ],
+      "coreCount": 3,
+      "day": 6,
+      "relatedCollocationIds": []
+    },
+    {
+      "id": "g103",
+      "no": 103,
+      "raw": "Resign = leave = quit = give up = stand/step down",
+      "pos": "v",
+      "vi": "từ chức",
+      "terms": [
+        {
+          "text": "resign"
+        },
+        {
+          "text": "leave"
+        },
+        {
+          "text": "quit"
+        },
+        {
+          "text": "give up"
+        },
+        {
+          "text": "stand down",
+          "variants": [
+            "stand down",
+            "step down"
+          ]
+        }
+      ],
+      "coreCount": 5,
+      "day": 6,
+      "relatedCollocationIds": []
+    },
+    {
+      "id": "g104",
+      "no": 104,
+      "raw": "Rest = remainder = remaining part",
+      "pos": "n",
+      "vi": "phần còn lại",
+      "terms": [
+        {
+          "text": "rest"
+        },
+        {
+          "text": "remainder"
+        },
+        {
+          "text": "remaining part"
+        }
+      ],
+      "coreCount": 3,
+      "day": 6,
+      "relatedCollocationIds": []
+    },
+    {
+      "id": "g105",
+      "no": 105,
+      "raw": "Sales = revenue",
+      "pos": "n",
+      "vi": "doanh thu",
+      "terms": [
+        {
+          "text": "sales"
+        },
+        {
+          "text": "revenue"
+        }
+      ],
+      "coreCount": 2,
+      "day": 6,
+      "relatedCollocationIds": []
+    },
+    {
+      "id": "g106",
+      "no": 106,
+      "raw": "Routine = regular = normal = usual = ordinary = customary",
+      "pos": "adj",
+      "vi": "thông thường",
+      "terms": [
+        {
+          "text": "routine"
+        },
+        {
+          "text": "regular"
+        },
+        {
+          "text": "normal"
+        },
+        {
+          "text": "usual"
+        },
+        {
+          "text": "ordinary"
+        },
+        {
+          "text": "customary"
+        }
+      ],
+      "coreCount": 6,
+      "day": 6,
+      "relatedCollocationIds": [
+        "c10"
+      ]
+    },
+    {
+      "id": "g107",
+      "no": 107,
+      "raw": "Stationery = office supplies",
+      "pos": "n",
+      "vi": "đồ dùng văn phòng",
+      "terms": [
+        {
+          "text": "stationery"
+        },
+        {
+          "text": "office supplies"
+        }
+      ],
+      "coreCount": 2,
+      "day": 6,
+      "relatedCollocationIds": []
+    },
+    {
+      "id": "g108",
+      "no": 108,
+      "raw": "Warehouse = storeroom = stockroom = storage = storehouse",
+      "pos": "n",
+      "vi": "nhà kho",
+      "terms": [
+        {
+          "text": "warehouse"
+        },
+        {
+          "text": "storeroom"
+        },
+        {
+          "text": "stockroom"
+        },
+        {
+          "text": "storage"
+        },
+        {
+          "text": "storehouse"
+        }
+      ],
+      "coreCount": 5,
+      "day": 6,
+      "relatedCollocationIds": []
+    },
+    {
+      "id": "g109",
+      "no": 109,
+      "raw": "Attract = draw = appeal to",
+      "pos": "v",
+      "vi": "thu hút",
+      "terms": [
+        {
+          "text": "attract"
+        },
+        {
+          "text": "draw"
+        },
+        {
+          "text": "appeal to"
+        }
+      ],
+      "coreCount": 3,
+      "day": 6,
+      "relatedCollocationIds": []
+    },
+    {
+      "id": "g110",
+      "no": 110,
+      "raw": "Collaborate with = cooperate with = combine with = work with = team up with",
+      "pos": "v",
+      "vi": "hợp tác",
+      "terms": [
+        {
+          "text": "collaborate with"
+        },
+        {
+          "text": "cooperate with"
+        },
+        {
+          "text": "combine with"
+        },
+        {
+          "text": "work with"
+        },
+        {
+          "text": "team up with"
+        }
+      ],
+      "coreCount": 5,
+      "day": 6,
+      "relatedCollocationIds": []
+    },
+    {
+      "id": "g111",
+      "no": 111,
+      "raw": "Collaborative = cooperative",
+      "pos": "adj",
+      "vi": "có tính hợp tác",
+      "terms": [
+        {
+          "text": "collaborative"
+        },
+        {
+          "text": "cooperative"
+        }
+      ],
+      "coreCount": 2,
+      "day": 6,
+      "relatedCollocationIds": [
+        "c23"
+      ]
+    },
+    {
+      "id": "g112",
+      "no": 112,
+      "raw": "Creative = innovative",
+      "pos": "adj",
+      "vi": "sáng tạo",
+      "terms": [
+        {
+          "text": "creative"
+        },
+        {
+          "text": "innovative"
+        }
+      ],
+      "coreCount": 2,
+      "day": 6,
+      "relatedCollocationIds": []
+    },
+    {
+      "id": "g113",
+      "no": 113,
+      "raw": "Renovate = remodel = restore = upgrade = refurbish",
+      "pos": "v",
+      "vi": "nâng cấp, cải tạo",
+      "terms": [
+        {
+          "text": "renovate"
+        },
+        {
+          "text": "remodel"
+        },
+        {
+          "text": "restore"
+        },
+        {
+          "text": "upgrade"
+        },
+        {
+          "text": "refurbish"
+        }
+      ],
+      "coreCount": 5,
+      "day": 6,
+      "relatedCollocationIds": []
+    },
+    {
+      "id": "g114",
+      "no": 114,
+      "raw": "Business = firm = company = organization = corporation = enterprise",
+      "pos": "n",
+      "vi": "công ty, tập đoàn",
+      "terms": [
+        {
+          "text": "business"
+        },
+        {
+          "text": "firm"
+        },
+        {
+          "text": "company"
+        },
+        {
+          "text": "organization"
+        },
+        {
+          "text": "corporation"
+        },
+        {
+          "text": "enterprise"
+        }
+      ],
+      "coreCount": 6,
+      "day": 7,
+      "relatedCollocationIds": []
+    },
+    {
+      "id": "g115",
+      "no": 115,
+      "raw": "Advertise = promote = publicize",
+      "pos": "v",
+      "vi": "quảng cáo",
+      "terms": [
+        {
+          "text": "advertise"
+        },
+        {
+          "text": "promote"
+        },
+        {
+          "text": "publicize"
+        }
+      ],
+      "coreCount": 3,
+      "day": 7,
+      "relatedCollocationIds": []
+    },
+    {
+      "id": "g116",
+      "no": 116,
+      "raw": "Commercial = promotion = advertisement",
+      "pos": "n",
+      "vi": "quảng cáo",
+      "terms": [
+        {
+          "text": "commercial"
+        },
+        {
+          "text": "promotion"
+        },
+        {
+          "text": "advertisement"
+        }
+      ],
+      "coreCount": 3,
+      "day": 7,
+      "relatedCollocationIds": []
+    },
+    {
+      "id": "g117",
+      "no": 117,
+      "raw": "Distribute = deliver = hand out",
+      "pos": "v",
+      "vi": "phát ra",
+      "terms": [
+        {
+          "text": "distribute"
+        },
+        {
+          "text": "deliver"
+        },
+        {
+          "text": "hand out"
+        }
+      ],
+      "coreCount": 3,
+      "day": 7,
+      "relatedCollocationIds": [
+        "c39"
+      ]
+    },
+    {
+      "id": "g118",
+      "no": 118,
+      "raw": "Alternative = alternate = replacement = different = other = substitute",
+      "pos": "adj",
+      "vi": "thay thế, khác",
+      "terms": [
+        {
+          "text": "alternative"
+        },
+        {
+          "text": "alternate"
+        },
+        {
+          "text": "replacement",
+          "note": "thường là danh từ dùng bổ nghĩa trước danh từ khác (replacement part)"
+        },
+        {
+          "text": "different"
+        },
+        {
+          "text": "other"
+        },
+        {
+          "text": "substitute"
+        }
+      ],
+      "coreCount": 6,
+      "day": 7,
+      "relatedCollocationIds": []
+    },
+    {
+      "id": "g119",
+      "no": 119,
+      "raw": "Feature = article = story = column = report",
+      "pos": "n",
+      "vi": "bài báo",
+      "terms": [
+        {
+          "text": "feature"
+        },
+        {
+          "text": "article"
+        },
+        {
+          "text": "story"
+        },
+        {
+          "text": "column"
+        },
+        {
+          "text": "report"
+        }
+      ],
+      "coreCount": 5,
+      "day": 7,
+      "relatedCollocationIds": []
+    },
+    {
+      "id": "g120",
+      "no": 120,
+      "raw": "Columnist = reporter = journalist = correspondent",
+      "pos": "n",
+      "vi": "nhà báo, phóng viên",
+      "terms": [
+        {
+          "text": "columnist"
+        },
+        {
+          "text": "reporter"
+        },
+        {
+          "text": "journalist"
+        },
+        {
+          "text": "correspondent"
+        }
+      ],
+      "coreCount": 4,
+      "day": 7,
+      "relatedCollocationIds": []
+    },
+    {
+      "id": "g121",
+      "no": 121,
+      "raw": "Regularly = frequently = often = habitually = routinely",
+      "pos": "adv",
+      "vi": "thường xuyên",
+      "terms": [
+        {
+          "text": "regularly"
+        },
+        {
+          "text": "frequently"
+        },
+        {
+          "text": "often"
+        },
+        {
+          "text": "habitually"
+        },
+        {
+          "text": "routinely"
+        }
+      ],
+      "coreCount": 5,
+      "day": 7,
+      "relatedCollocationIds": []
+    },
+    {
+      "id": "g122",
+      "no": 122,
+      "raw": "Recently = lately = not long ago = a short time ago",
+      "pos": "adv",
+      "vi": "gần đây",
+      "terms": [
+        {
+          "text": "recently"
+        },
+        {
+          "text": "lately"
+        },
+        {
+          "text": "not long ago"
+        },
+        {
+          "text": "a short time ago"
+        }
+      ],
+      "coreCount": 4,
+      "day": 7,
+      "relatedCollocationIds": []
+    },
+    {
+      "id": "g123",
+      "no": 123,
+      "raw": "Rarely = seldom = infrequently = hardly = scarcely = not often",
+      "pos": "adv",
+      "vi": "ít khi",
+      "terms": [
+        {
+          "text": "rarely"
+        },
+        {
+          "text": "seldom"
+        },
+        {
+          "text": "infrequently"
+        },
+        {
+          "text": "hardly"
+        },
+        {
+          "text": "scarcely"
+        },
+        {
+          "text": "not often"
+        }
+      ],
+      "coreCount": 6,
+      "day": 7,
+      "relatedCollocationIds": []
+    },
+    {
+      "id": "g124",
+      "no": 124,
+      "raw": "Use = utilize = employ = make use of",
+      "pos": "v",
+      "vi": "sử dụng",
+      "terms": [
+        {
+          "text": "use"
+        },
+        {
+          "text": "utilize"
+        },
+        {
+          "text": "employ"
+        },
+        {
+          "text": "make use of"
+        }
+      ],
+      "coreCount": 4,
+      "day": 7,
+      "relatedCollocationIds": []
+    },
+    {
+      "id": "g125",
+      "no": 125,
+      "raw": "Surpass = exceed",
+      "pos": "v",
+      "vi": "vượt quá",
+      "terms": [
+        {
+          "text": "surpass"
+        },
+        {
+          "text": "exceed"
+        }
+      ],
+      "coreCount": 2,
+      "day": 7,
+      "relatedCollocationIds": []
+    },
+    {
+      "id": "g126",
+      "no": 126,
+      "raw": "Important = vital = crucial = critical = essential = necessary",
+      "pos": "adj",
+      "vi": "quan trọng",
+      "terms": [
+        {
+          "text": "important"
+        },
+        {
+          "text": "vital"
+        },
+        {
+          "text": "crucial"
+        },
+        {
+          "text": "critical"
+        },
+        {
+          "text": "essential"
+        },
+        {
+          "text": "necessary"
+        }
+      ],
+      "coreCount": 6,
+      "day": 7,
+      "relatedCollocationIds": []
+    },
+    {
+      "id": "g127",
+      "no": 127,
+      "raw": "Colleague = coworker = teammate = workmate",
+      "pos": "n",
+      "vi": "đồng nghiệp",
+      "terms": [
+        {
+          "text": "colleague"
+        },
+        {
+          "text": "coworker"
+        },
+        {
+          "text": "teammate"
+        },
+        {
+          "text": "workmate"
+        }
+      ],
+      "coreCount": 4,
+      "day": 7,
+      "relatedCollocationIds": []
+    },
+    {
+      "id": "g128",
+      "no": 128,
+      "raw": "Interesting = entertaining = fascinating = compelling = attractive",
+      "pos": "adj",
+      "vi": "thú vị",
+      "terms": [
+        {
+          "text": "interesting"
+        },
+        {
+          "text": "entertaining"
+        },
+        {
+          "text": "fascinating"
+        },
+        {
+          "text": "compelling"
+        },
+        {
+          "text": "attractive"
+        }
+      ],
+      "coreCount": 5,
+      "day": 7,
+      "relatedCollocationIds": []
+    },
+    {
+      "id": "g129",
+      "no": 129,
+      "raw": "Launch = release = introduce = make available/ public = reveal = disclose = divulge",
+      "pos": "v",
+      "vi": "ra mắt, giới thiệu",
+      "terms": [
+        {
+          "text": "launch",
+          "subLabel": "ra mắt, phát hành"
+        },
+        {
+          "text": "release",
+          "subLabel": "ra mắt, phát hành"
+        },
+        {
+          "text": "introduce",
+          "subLabel": "ra mắt, phát hành"
+        },
+        {
+          "text": "make available",
+          "variants": [
+            "make available",
+            "make public"
+          ],
+          "subLabel": "ra mắt, phát hành"
+        },
+        {
+          "text": "reveal",
+          "subLabel": "tiết lộ"
+        },
+        {
+          "text": "disclose",
+          "subLabel": "tiết lộ"
+        },
+        {
+          "text": "divulge",
+          "subLabel": "tiết lộ"
+        }
+      ],
+      "coreCount": 5,
+      "day": 7,
+      "relatedCollocationIds": [
+        "c60"
+      ]
+    },
+    {
+      "id": "g130",
+      "no": 130,
+      "raw": "Journal = magazine = periodical = newspaper",
+      "pos": "n",
+      "vi": "tạp chí, báo",
+      "terms": [
+        {
+          "text": "journal"
+        },
+        {
+          "text": "magazine"
+        },
+        {
+          "text": "periodical"
+        },
+        {
+          "text": "newspaper"
+        }
+      ],
+      "coreCount": 4,
+      "day": 7,
+      "relatedCollocationIds": []
+    },
+    {
+      "id": "g131",
+      "no": 131,
+      "raw": "Manual = instruction book = guidebook = handbook = how-to book",
+      "pos": "n",
+      "vi": "sách hướng dẫn",
+      "terms": [
+        {
+          "text": "manual"
+        },
+        {
+          "text": "instruction book"
+        },
+        {
+          "text": "guidebook"
+        },
+        {
+          "text": "handbook"
+        },
+        {
+          "text": "how-to book"
+        }
+      ],
+      "coreCount": 5,
+      "day": 8,
+      "relatedCollocationIds": []
+    },
+    {
+      "id": "g132",
+      "no": 132,
+      "raw": "Brochure = pamphlet = leaflet = flyer = handout",
+      "pos": "n",
+      "vi": "tờ rơi, tờ quảng cáo",
+      "terms": [
+        {
+          "text": "brochure"
+        },
+        {
+          "text": "pamphlet"
+        },
+        {
+          "text": "leaflet"
+        },
+        {
+          "text": "flyer"
+        },
+        {
+          "text": "handout"
+        }
+      ],
+      "coreCount": 5,
+      "day": 8,
+      "relatedCollocationIds": []
+    },
+    {
+      "id": "g133",
+      "no": 133,
+      "raw": "Customize = personalize = tailor",
+      "pos": "v",
+      "vi": "tùy chỉnh/ thiết kế theo ý khách hàng",
+      "terms": [
+        {
+          "text": "customize"
+        },
+        {
+          "text": "personalize"
+        },
+        {
+          "text": "tailor"
+        }
+      ],
+      "coreCount": 3,
+      "day": 8,
+      "relatedCollocationIds": []
+    },
+    {
+      "id": "g134",
+      "no": 134,
+      "raw": "Donation = contribution",
+      "pos": "n",
+      "vi": "sự quyên góp, sự đóng góp",
+      "terms": [
+        {
+          "text": "donation"
+        },
+        {
+          "text": "contribution"
+        }
+      ],
+      "coreCount": 2,
+      "day": 8,
+      "relatedCollocationIds": [
+        "c54",
+        "c107"
+      ]
+    },
+    {
+      "id": "g135",
+      "no": 135,
+      "raw": "Assist = give/ lend a hand = help = support = aid",
+      "pos": "v",
+      "vi": "hỗ trợ, giúp đỡ",
+      "terms": [
+        {
+          "text": "assist"
+        },
+        {
+          "text": "give a hand",
+          "variants": [
+            "give a hand",
+            "lend a hand"
+          ]
+        },
+        {
+          "text": "help"
+        },
+        {
+          "text": "support"
+        },
+        {
+          "text": "aid"
+        }
+      ],
+      "coreCount": 5,
+      "day": 8,
+      "relatedCollocationIds": []
+    },
+    {
+      "id": "g136",
+      "no": 136,
+      "raw": "Expand = enlarge = widen = broaden",
+      "pos": "v",
+      "vi": "mở rộng",
+      "terms": [
+        {
+          "text": "expand"
+        },
+        {
+          "text": "enlarge"
+        },
+        {
+          "text": "widen"
+        },
+        {
+          "text": "broaden"
+        }
+      ],
+      "coreCount": 4,
+      "day": 8,
+      "relatedCollocationIds": []
+    },
+    {
+      "id": "g137",
+      "no": 137,
+      "raw": "Last = extend = lengthen = prolong",
+      "pos": "v",
+      "vi": "kéo dài",
+      "terms": [
+        {
+          "text": "last"
+        },
+        {
+          "text": "extend"
+        },
+        {
+          "text": "lengthen"
+        },
+        {
+          "text": "prolong"
+        }
+      ],
+      "coreCount": 4,
+      "day": 8,
+      "relatedCollocationIds": []
+    },
+    {
+      "id": "g138",
+      "no": 138,
+      "raw": "Originally = initially = first",
+      "pos": "adv",
+      "vi": "ban đầu",
+      "terms": [
+        {
+          "text": "originally"
+        },
+        {
+          "text": "initially"
+        },
+        {
+          "text": "first"
+        }
+      ],
+      "coreCount": 3,
+      "day": 8,
+      "relatedCollocationIds": []
+    },
+    {
+      "id": "g139",
+      "no": 139,
+      "raw": "However = nonetheless = nevertheless",
+      "pos": "adv",
+      "vi": "tuy nhiên",
+      "terms": [
+        {
+          "text": "however"
+        },
+        {
+          "text": "nonetheless"
+        },
+        {
+          "text": "nevertheless"
+        }
+      ],
+      "coreCount": 3,
+      "day": 8,
+      "relatedCollocationIds": []
+    },
+    {
+      "id": "g140",
+      "no": 140,
+      "raw": "Moreover = furthermore = additionally = in addition = besides",
+      "pos": "adv",
+      "vi": "ngoài ra, hơn nữa",
+      "terms": [
+        {
+          "text": "moreover"
+        },
+        {
+          "text": "furthermore"
+        },
+        {
+          "text": "additionally"
+        },
+        {
+          "text": "in addition"
+        },
+        {
+          "text": "besides"
+        }
+      ],
+      "coreCount": 5,
+      "day": 8,
+      "relatedCollocationIds": []
+    },
+    {
+      "id": "g141",
+      "no": 141,
+      "raw": "Therefore = as a result = consequently = for that reason = hence = thus = accordingly",
+      "pos": "adv",
+      "vi": "do đó, vì thế",
+      "terms": [
+        {
+          "text": "therefore"
+        },
+        {
+          "text": "as a result"
+        },
+        {
+          "text": "consequently"
+        },
+        {
+          "text": "for that reason"
+        },
+        {
+          "text": "hence"
+        },
+        {
+          "text": "thus"
+        },
+        {
+          "text": "accordingly"
+        }
+      ],
+      "coreCount": 5,
+      "day": 8,
+      "relatedCollocationIds": [
+        "c97"
+      ]
+    },
+    {
+      "id": "g142",
+      "no": 142,
+      "raw": "Manufacture = make = produce = create",
+      "pos": "v",
+      "vi": "sản xuất",
+      "terms": [
+        {
+          "text": "manufacture"
+        },
+        {
+          "text": "make"
+        },
+        {
+          "text": "produce"
+        },
+        {
+          "text": "create"
+        }
+      ],
+      "coreCount": 4,
+      "day": 8,
+      "relatedCollocationIds": []
+    },
+    {
+      "id": "g143",
+      "no": 143,
+      "raw": "Goods = merchandise = item = product",
+      "pos": "n",
+      "vi": "sản phẩm/ hàng hóa",
+      "terms": [
+        {
+          "text": "goods"
+        },
+        {
+          "text": "merchandise"
+        },
+        {
+          "text": "item"
+        },
+        {
+          "text": "product"
+        }
+      ],
+      "coreCount": 4,
+      "day": 8,
+      "relatedCollocationIds": []
+    },
+    {
+      "id": "g144",
+      "no": 144,
+      "raw": "Photograph = photo = picture = image",
+      "pos": "n",
+      "vi": "hình ảnh",
+      "terms": [
+        {
+          "text": "photograph"
+        },
+        {
+          "text": "photo"
+        },
+        {
+          "text": "picture"
+        },
+        {
+          "text": "image"
+        }
+      ],
+      "coreCount": 4,
+      "day": 8,
+      "relatedCollocationIds": []
+    },
+    {
+      "id": "g145",
+      "no": 145,
+      "raw": "Dispute = debate = argue = controvert",
+      "pos": "v",
+      "vi": "tranh cãi",
+      "terms": [
+        {
+          "text": "dispute"
+        },
+        {
+          "text": "debate"
+        },
+        {
+          "text": "argue"
+        },
+        {
+          "text": "controvert"
+        }
+      ],
+      "coreCount": 4,
+      "day": 8,
+      "relatedCollocationIds": []
+    },
+    {
+      "id": "g146",
+      "no": 146,
+      "raw": "Dispute = debate = argument = controversy",
+      "pos": "n",
+      "vi": "cuộc tranh cãi",
+      "terms": [
+        {
+          "text": "dispute"
+        },
+        {
+          "text": "debate"
+        },
+        {
+          "text": "argument"
+        },
+        {
+          "text": "controversy"
+        }
+      ],
+      "coreCount": 4,
+      "day": 8,
+      "relatedCollocationIds": []
+    },
+    {
+      "id": "g147",
+      "no": 147,
+      "raw": "Oppose = be against = object to = disagree with",
+      "pos": "v",
+      "vi": "phản đối",
+      "terms": [
+        {
+          "text": "oppose"
+        },
+        {
+          "text": "be against"
+        },
+        {
+          "text": "object to"
+        },
+        {
+          "text": "disagree with"
+        }
+      ],
+      "coreCount": 4,
+      "day": 8,
+      "relatedCollocationIds": []
+    },
+    {
+      "id": "g148",
+      "no": 148,
+      "raw": "Resident = citizen = inhabitant = local",
+      "pos": "n",
+      "vi": "cư dân",
+      "terms": [
+        {
+          "text": "resident"
+        },
+        {
+          "text": "citizen"
+        },
+        {
+          "text": "inhabitant"
+        },
+        {
+          "text": "local"
+        }
+      ],
+      "coreCount": 4,
+      "day": 9,
+      "relatedCollocationIds": []
+    },
+    {
+      "id": "g149",
+      "no": 149,
+      "raw": "Shortage (of) = lack (of) = deficit = shortfall",
+      "pos": "n",
+      "vi": "sự thiếu hụt",
+      "terms": [
+        {
+          "text": "shortage (of)",
+          "variants": [
+            "shortage",
+            "shortage of"
+          ]
+        },
+        {
+          "text": "lack (of)",
+          "variants": [
+            "lack",
+            "lack of"
+          ]
+        },
+        {
+          "text": "deficit"
+        },
+        {
+          "text": "shortfall"
+        }
+      ],
+      "coreCount": 4,
+      "day": 9,
+      "relatedCollocationIds": []
+    },
+    {
+      "id": "g150",
+      "no": 150,
+      "raw": "Equivalent = equal = comparable = similar",
+      "pos": "adj",
+      "vi": "tương đương",
+      "terms": [
+        {
+          "text": "equivalent"
+        },
+        {
+          "text": "equal"
+        },
+        {
+          "text": "comparable"
+        },
+        {
+          "text": "similar"
+        }
+      ],
+      "coreCount": 4,
+      "day": 9,
+      "relatedCollocationIds": [
+        "c26",
+        "c27"
+      ]
+    },
+    {
+      "id": "g151",
+      "no": 151,
+      "raw": "Large = huge = sizable = enormous = immense = tremendous = vast",
+      "pos": "adj",
+      "vi": "rộng lớn",
+      "terms": [
+        {
+          "text": "large"
+        },
+        {
+          "text": "huge"
+        },
+        {
+          "text": "sizable"
+        },
+        {
+          "text": "enormous"
+        },
+        {
+          "text": "immense"
+        },
+        {
+          "text": "tremendous"
+        },
+        {
+          "text": "vast"
+        }
+      ],
+      "coreCount": 5,
+      "day": 9,
+      "relatedCollocationIds": []
+    },
+    {
+      "id": "g152",
+      "no": 152,
+      "raw": "Annually = yearly = once a year = every year = each year = per year",
+      "pos": "adv",
+      "vi": "hàng năm",
+      "terms": [
+        {
+          "text": "annually"
+        },
+        {
+          "text": "yearly"
+        },
+        {
+          "text": "once a year"
+        },
+        {
+          "text": "every year"
+        },
+        {
+          "text": "each year"
+        },
+        {
+          "text": "per year"
+        }
+      ],
+      "coreCount": 6,
+      "day": 9,
+      "relatedCollocationIds": []
+    },
+    {
+      "id": "g153",
+      "no": 153,
+      "raw": "Appoint = select = elect = choose = name = nominate",
+      "pos": "v",
+      "vi": "bổ nhiệm, đề cử",
+      "terms": [
+        {
+          "text": "appoint"
+        },
+        {
+          "text": "select"
+        },
+        {
+          "text": "elect"
+        },
+        {
+          "text": "choose"
+        },
+        {
+          "text": "name"
+        },
+        {
+          "text": "nominate"
+        }
+      ],
+      "coreCount": 6,
+      "day": 9,
+      "relatedCollocationIds": []
+    },
+    {
+      "id": "g154",
+      "no": 154,
+      "raw": "Anonymous = unknown = unnamed = nameless",
+      "pos": "adj",
+      "vi": "ẩn danh, giấu tên",
+      "terms": [
+        {
+          "text": "anonymous"
+        },
+        {
+          "text": "unknown"
+        },
+        {
+          "text": "unnamed"
+        },
+        {
+          "text": "nameless"
+        }
+      ],
+      "coreCount": 4,
+      "day": 9,
+      "relatedCollocationIds": []
+    },
+    {
+      "id": "g155",
+      "no": 155,
+      "raw": "Branch = office = subsidiary = agency = affiliate",
+      "pos": "n",
+      "vi": "chi nhánh, công ty con",
+      "terms": [
+        {
+          "text": "branch"
+        },
+        {
+          "text": "office"
+        },
+        {
+          "text": "subsidiary"
+        },
+        {
+          "text": "agency"
+        },
+        {
+          "text": "affiliate"
+        }
+      ],
+      "coreCount": 5,
+      "day": 9,
+      "relatedCollocationIds": []
+    },
+    {
+      "id": "g156",
+      "no": 156,
+      "raw": "Challenging = difficult = hard = tough",
+      "pos": "adj",
+      "vi": "khó khăn",
+      "terms": [
+        {
+          "text": "challenging"
+        },
+        {
+          "text": "difficult"
+        },
+        {
+          "text": "hard"
+        },
+        {
+          "text": "tough"
+        }
+      ],
+      "coreCount": 4,
+      "day": 9,
+      "relatedCollocationIds": []
+    },
+    {
+      "id": "g157",
+      "no": 157,
+      "raw": "Dedicated = devoted = committed",
+      "pos": "adj",
+      "vi": "tận tâm, tận tụy",
+      "terms": [
+        {
+          "text": "dedicated"
+        },
+        {
+          "text": "devoted"
+        },
+        {
+          "text": "committed"
+        }
+      ],
+      "coreCount": 3,
+      "day": 9,
+      "relatedCollocationIds": []
+    },
+    {
+      "id": "g158",
+      "no": 158,
+      "raw": "Fill out = complete = finish",
+      "pos": "v",
+      "vi": "hoàn thành, điền vào",
+      "terms": [
+        {
+          "text": "fill out"
+        },
+        {
+          "text": "complete"
+        },
+        {
+          "text": "finish"
+        }
+      ],
+      "coreCount": 3,
+      "day": 9,
+      "relatedCollocationIds": []
+    },
+    {
+      "id": "g159",
+      "no": 159,
+      "raw": "Process = procedure",
+      "pos": "n",
+      "vi": "quy trình",
+      "terms": [
+        {
+          "text": "process"
+        },
+        {
+          "text": "procedure"
+        }
+      ],
+      "coreCount": 2,
+      "day": 9,
+      "relatedCollocationIds": []
+    },
+    {
+      "id": "g160",
+      "no": 160,
+      "raw": "Additional = extra = added = more = further = supplementary = supplemental",
+      "pos": "adj",
+      "vi": "bổ sung, thêm",
+      "terms": [
+        {
+          "text": "additional"
+        },
+        {
+          "text": "extra"
+        },
+        {
+          "text": "added"
+        },
+        {
+          "text": "more"
+        },
+        {
+          "text": "further"
+        },
+        {
+          "text": "supplementary"
+        },
+        {
+          "text": "supplemental"
+        }
+      ],
+      "coreCount": 5,
+      "day": 9,
+      "relatedCollocationIds": [
+        "c13"
+      ]
+    },
+    {
+      "id": "g161",
+      "no": 161,
+      "raw": "Complicated = complex = confusing",
+      "pos": "adj",
+      "vi": "phức tạp",
+      "terms": [
+        {
+          "text": "complicated"
+        },
+        {
+          "text": "complex"
+        },
+        {
+          "text": "confusing"
+        }
+      ],
+      "coreCount": 3,
+      "day": 9,
+      "relatedCollocationIds": []
+    },
+    {
+      "id": "g162",
+      "no": 162,
+      "raw": "Hold = host = organize = arrange = set up",
+      "pos": "v",
+      "vi": "tổ chức",
+      "terms": [
+        {
+          "text": "hold"
+        },
+        {
+          "text": "host"
+        },
+        {
+          "text": "organize"
+        },
+        {
+          "text": "arrange"
+        },
+        {
+          "text": "set up"
+        }
+      ],
+      "coreCount": 5,
+      "day": 9,
+      "relatedCollocationIds": []
+    },
+    {
+      "id": "g163",
+      "no": 163,
+      "raw": "Allowance = benefit = grant",
+      "pos": "n",
+      "vi": "tiền trợ cấp",
+      "terms": [
+        {
+          "text": "allowance"
+        },
+        {
+          "text": "benefit"
+        },
+        {
+          "text": "grant"
+        }
+      ],
+      "coreCount": 3,
+      "day": 9,
+      "relatedCollocationIds": []
+    },
+    {
+      "id": "g164",
+      "no": 164,
+      "raw": "Encourage = motivate = stimulate = urge",
+      "pos": "v",
+      "vi": "khuyến khích",
+      "terms": [
+        {
+          "text": "encourage"
+        },
+        {
+          "text": "motivate"
+        },
+        {
+          "text": "stimulate"
+        },
+        {
+          "text": "urge"
+        }
+      ],
+      "coreCount": 4,
+      "day": 9,
+      "relatedCollocationIds": []
+    },
+    {
+      "id": "g165",
+      "no": 165,
+      "raw": "Effective = efficient",
+      "pos": "adj",
+      "vi": "có hiệu quả",
+      "terms": [
+        {
+          "text": "effective"
+        },
+        {
+          "text": "efficient"
+        }
+      ],
+      "coreCount": 2,
+      "day": 10,
+      "relatedCollocationIds": [
+        "c87"
+      ]
+    },
+    {
+      "id": "g166",
+      "no": 166,
+      "raw": "Clothes/ clothing = outfit = attire = apparel = garment = uniform = costume = dress",
+      "pos": "n",
+      "vi": "quần áo, trang phục",
+      "terms": [
+        {
+          "text": "clothes",
+          "variants": [
+            "clothes",
+            "clothing"
+          ]
+        },
+        {
+          "text": "outfit"
+        },
+        {
+          "text": "attire"
+        },
+        {
+          "text": "apparel"
+        },
+        {
+          "text": "garment"
+        },
+        {
+          "text": "uniform"
+        },
+        {
+          "text": "costume"
+        },
+        {
+          "text": "dress"
+        }
+      ],
+      "coreCount": 5,
+      "day": 10,
+      "relatedCollocationIds": []
+    },
+    {
+      "id": "g167",
+      "no": 167,
+      "raw": "Schedule = itinerary = timetable = timeline = travel plan",
+      "pos": "n",
+      "vi": "lịch trình",
+      "terms": [
+        {
+          "text": "schedule"
+        },
+        {
+          "text": "itinerary"
+        },
+        {
+          "text": "timetable"
+        },
+        {
+          "text": "timeline"
+        },
+        {
+          "text": "travel plan"
+        }
+      ],
+      "coreCount": 5,
+      "day": 10,
+      "relatedCollocationIds": [
+        "c56"
+      ]
+    },
+    {
+      "id": "g168",
+      "no": 168,
+      "raw": "Limit = restrict = restrain",
+      "pos": "v",
+      "vi": "giới hạn",
+      "terms": [
+        {
+          "text": "limit"
+        },
+        {
+          "text": "restrict"
+        },
+        {
+          "text": "restrain"
+        }
+      ],
+      "coreCount": 3,
+      "day": 10,
+      "relatedCollocationIds": []
+    },
+    {
+      "id": "g169",
+      "no": 169,
+      "raw": "Forecast = predict = foresee",
+      "pos": "v",
+      "vi": "dự đoán",
+      "terms": [
+        {
+          "text": "forecast"
+        },
+        {
+          "text": "predict"
+        },
+        {
+          "text": "foresee"
+        }
+      ],
+      "coreCount": 3,
+      "day": 10,
+      "relatedCollocationIds": []
+    },
+    {
+      "id": "g170",
+      "no": 170,
+      "raw": "Located = situated",
+      "pos": "adj",
+      "vi": "nằm ở, tọa lạc ở",
+      "terms": [
+        {
+          "text": "located"
+        },
+        {
+          "text": "situated"
+        }
+      ],
+      "coreCount": 2,
+      "day": 10,
+      "relatedCollocationIds": [
+        "c8"
+      ]
+    },
+    {
+      "id": "g171",
+      "no": 171,
+      "raw": "Take advantage of = make the most/ best of = use up",
+      "pos": "v",
+      "vi": "tận dụng",
+      "terms": [
+        {
+          "text": "take advantage of"
+        },
+        {
+          "text": "make the most of",
+          "variants": [
+            "make the most of",
+            "make the best of"
+          ]
+        }
+      ],
+      "coreCount": 2,
+      "day": 10,
+      "relatedCollocationIds": [],
+      "note": "Lưu ý: 'use up' (từ tệp gốc) có nghĩa là 'dùng hết, dùng cạn', không đồng nghĩa với 'tận dụng' nên đã tách khỏi danh sách."
+    },
+    {
+      "id": "g172",
+      "no": 172,
+      "raw": "Various = diverse = a variety of = varied",
+      "pos": "adj",
+      "vi": "đa dạng, khác nhau",
+      "terms": [
+        {
+          "text": "various"
+        },
+        {
+          "text": "diverse"
+        },
+        {
+          "text": "a variety of",
+          "note": "cụm định lượng đứng trước danh từ số nhiều"
+        },
+        {
+          "text": "varied"
+        }
+      ],
+      "coreCount": 4,
+      "day": 10,
+      "relatedCollocationIds": []
+    },
+    {
+      "id": "g173",
+      "no": 173,
+      "raw": "Attendee = participant",
+      "pos": "n",
+      "vi": "người tham dự",
+      "terms": [
+        {
+          "text": "attendee"
+        },
+        {
+          "text": "participant"
+        }
+      ],
+      "coreCount": 2,
+      "day": 10,
+      "relatedCollocationIds": []
+    },
+    {
+      "id": "g174",
+      "no": 174,
+      "raw": "Attendant = server = waiter",
+      "pos": "n",
+      "vi": "người phục vụ",
+      "terms": [
+        {
+          "text": "attendant"
+        },
+        {
+          "text": "server"
+        },
+        {
+          "text": "waiter"
+        }
+      ],
+      "coreCount": 3,
+      "day": 10,
+      "relatedCollocationIds": []
+    },
+    {
+      "id": "g175",
+      "no": 175,
+      "raw": "Attendance = turnout",
+      "pos": "n",
+      "vi": "số người tham dự",
+      "terms": [
+        {
+          "text": "attendance"
+        },
+        {
+          "text": "turnout"
+        }
+      ],
+      "coreCount": 2,
+      "day": 10,
+      "relatedCollocationIds": []
+    },
+    {
+      "id": "g176",
+      "no": 176,
+      "raw": "Abroad = overseas = out of the country",
+      "pos": "adv",
+      "vi": "ở nước ngoài",
+      "terms": [
+        {
+          "text": "abroad"
+        },
+        {
+          "text": "overseas"
+        },
+        {
+          "text": "out of the country"
+        }
+      ],
+      "coreCount": 3,
+      "day": 10,
+      "relatedCollocationIds": []
+    },
+    {
+      "id": "g177",
+      "no": 177,
+      "raw": "Booth = counter = stand = stall",
+      "pos": "n",
+      "vi": "quầy",
+      "terms": [
+        {
+          "text": "booth"
+        },
+        {
+          "text": "counter"
+        },
+        {
+          "text": "stand"
+        },
+        {
+          "text": "stall"
+        }
+      ],
+      "coreCount": 4,
+      "day": 10,
+      "relatedCollocationIds": []
+    },
+    {
+      "id": "g178",
+      "no": 178,
+      "raw": "Reception area = front desk",
+      "pos": "n",
+      "vi": "khu vực lễ tân",
+      "terms": [
+        {
+          "text": "reception area"
+        },
+        {
+          "text": "front desk"
+        }
+      ],
+      "coreCount": 2,
+      "day": 10,
+      "relatedCollocationIds": []
+    },
+    {
+      "id": "g179",
+      "no": 179,
+      "raw": "Receptionist = front desk staff",
+      "pos": "n",
+      "vi": "nhân viên lễ tân",
+      "terms": [
+        {
+          "text": "receptionist"
+        },
+        {
+          "text": "front desk staff"
+        }
+      ],
+      "coreCount": 2,
+      "day": 10,
+      "relatedCollocationIds": []
+    },
+    {
+      "id": "g180",
+      "no": 180,
+      "raw": "Luggage = baggage = suitcase = bag = backpack",
+      "pos": "n",
+      "vi": "túi, hành lý",
+      "terms": [
+        {
+          "text": "luggage"
+        },
+        {
+          "text": "baggage"
+        },
+        {
+          "text": "suitcase"
+        },
+        {
+          "text": "bag"
+        },
+        {
+          "text": "backpack"
+        }
+      ],
+      "coreCount": 5,
+      "day": 10,
+      "relatedCollocationIds": []
+    },
+    {
+      "id": "g181",
+      "no": 181,
+      "raw": "Rubbish = garbage = trash = refuse = waste = litter = scraps",
+      "pos": "n",
+      "vi": "rác",
+      "terms": [
+        {
+          "text": "rubbish"
+        },
+        {
+          "text": "garbage"
+        },
+        {
+          "text": "trash"
+        },
+        {
+          "text": "refuse"
+        },
+        {
+          "text": "waste"
+        },
+        {
+          "text": "litter"
+        },
+        {
+          "text": "scraps"
+        }
+      ],
+      "coreCount": 5,
+      "day": 10,
+      "relatedCollocationIds": []
+    },
+    {
+      "id": "g182",
+      "no": 182,
+      "raw": "License = permit = authorization = permission",
+      "pos": "n",
+      "vi": "giấy phép",
+      "terms": [
+        {
+          "text": "license"
+        },
+        {
+          "text": "permit"
+        },
+        {
+          "text": "authorization"
+        },
+        {
+          "text": "permission"
+        }
+      ],
+      "coreCount": 4,
+      "day": 10,
+      "relatedCollocationIds": [
+        "c95"
+      ]
+    }
+  ],
+  "collocations": [
+    {
+      "id": "c1",
+      "no": 1,
+      "phrase": "implement a change",
+      "vi": "thực hiện sự thay đổi",
+      "day": 1,
+      "relatedGroupIds": [
+        "g63",
+        "g85"
+      ]
+    },
+    {
+      "id": "c2",
+      "no": 2,
+      "phrase": "institute a system",
+      "vi": "thiết lập một hệ thống",
+      "day": 1,
+      "relatedGroupIds": [
+        "g53"
+      ]
+    },
+    {
+      "id": "c3",
+      "no": 3,
+      "phrase": "exemplary performance",
+      "vi": "hiệu suất làm việc gương mẫu",
+      "day": 1,
+      "relatedGroupIds": []
+    },
+    {
+      "id": "c4",
+      "no": 4,
+      "phrase": "exhaustive study",
+      "vi": "nghiên cứu toàn diện, kỹ lưỡng",
+      "day": 1,
+      "relatedGroupIds": []
+    },
+    {
+      "id": "c5",
+      "no": 5,
+      "phrase": "work closely",
+      "vi": "hợp tác chặt chẽ",
+      "day": 1,
+      "relatedGroupIds": []
+    },
+    {
+      "id": "c6",
+      "no": 6,
+      "phrase": "unanimously approve",
+      "vi": "nhất trí phê duyệt / tán thành",
+      "day": 1,
+      "relatedGroupIds": []
+    },
+    {
+      "id": "c7",
+      "no": 7,
+      "phrase": "redeemable coupon",
+      "vi": "phiếu đổi hàng / phiếu giảm giá",
+      "day": 1,
+      "relatedGroupIds": []
+    },
+    {
+      "id": "c8",
+      "no": 8,
+      "phrase": "conveniently located",
+      "vi": "nằm ở vị trí thuận tiện",
+      "day": 1,
+      "relatedGroupIds": [
+        "g170"
+      ]
+    },
+    {
+      "id": "c9",
+      "no": 9,
+      "phrase": "build recognition",
+      "vi": "xây dựng độ nhận diện",
+      "day": 1,
+      "relatedGroupIds": []
+    },
+    {
+      "id": "c10",
+      "no": 10,
+      "phrase": "routine maintenance",
+      "vi": "bảo trì định kỳ",
+      "day": 1,
+      "relatedGroupIds": [
+        "g106"
+      ]
+    },
+    {
+      "id": "c11",
+      "no": 11,
+      "phrase": "waive a fee",
+      "vi": "miễn phí / miễn lệ phí",
+      "day": 1,
+      "relatedGroupIds": []
+    },
+    {
+      "id": "c12",
+      "no": 12,
+      "phrase": "arrive punctually",
+      "vi": "đến đúng giờ",
+      "day": 2,
+      "relatedGroupIds": []
+    },
+    {
+      "id": "c13",
+      "no": 13,
+      "phrase": "until further notice",
+      "vi": "cho đến khi có thông báo mới",
+      "day": 2,
+      "relatedGroupIds": [
+        "g160"
+      ]
+    },
+    {
+      "id": "c14",
+      "no": 14,
+      "phrase": "renew a subscription",
+      "vi": "gia hạn đăng ký (dịch vụ, tạp chí)",
+      "day": 2,
+      "relatedGroupIds": []
+    },
+    {
+      "id": "c15",
+      "no": 15,
+      "phrase": "settle a disagreement",
+      "vi": "giải quyết bất đồng",
+      "day": 2,
+      "relatedGroupIds": []
+    },
+    {
+      "id": "c16",
+      "no": 16,
+      "phrase": "unusually high",
+      "vi": "cao bất thường",
+      "day": 2,
+      "relatedGroupIds": []
+    },
+    {
+      "id": "c17",
+      "no": 17,
+      "phrase": "not necessarily",
+      "vi": "không nhất thiết phải là",
+      "day": 2,
+      "relatedGroupIds": []
+    },
+    {
+      "id": "c18",
+      "no": 18,
+      "phrase": "disposable containers",
+      "vi": "hộp đựng dùng một lần",
+      "day": 2,
+      "relatedGroupIds": [
+        "g83"
+      ]
+    },
+    {
+      "id": "c19",
+      "no": 19,
+      "phrase": "achieve a goal",
+      "vi": "đạt được mục tiêu",
+      "day": 2,
+      "relatedGroupIds": [
+        "g98"
+      ]
+    },
+    {
+      "id": "c20",
+      "no": 20,
+      "phrase": "environmentally friendly",
+      "vi": "thân thiện với môi trường",
+      "day": 2,
+      "relatedGroupIds": []
+    },
+    {
+      "id": "c21",
+      "no": 21,
+      "phrase": "nearly double",
+      "vi": "tăng gần gấp đôi",
+      "day": 2,
+      "relatedGroupIds": []
+    },
+    {
+      "id": "c22",
+      "no": 22,
+      "phrase": "fully operational",
+      "vi": "hoạt động hết công suất / hoàn toàn",
+      "day": 2,
+      "relatedGroupIds": []
+    },
+    {
+      "id": "c23",
+      "no": 23,
+      "phrase": "collaborative effort",
+      "vi": "nỗ lực hợp tác chung",
+      "day": 3,
+      "relatedGroupIds": [
+        "g78",
+        "g111"
+      ]
+    },
+    {
+      "id": "c24",
+      "no": 24,
+      "phrase": "slightly differ",
+      "vi": "hơi khác một chút",
+      "day": 3,
+      "relatedGroupIds": []
+    },
+    {
+      "id": "c25",
+      "no": 25,
+      "phrase": "prominently displayed",
+      "vi": "được trưng bày ở vị trí nổi bật",
+      "day": 3,
+      "relatedGroupIds": [
+        "g50"
+      ]
+    },
+    {
+      "id": "c26",
+      "no": 26,
+      "phrase": "comparable brand",
+      "vi": "thương hiệu tương đương",
+      "day": 3,
+      "relatedGroupIds": [
+        "g150"
+      ]
+    },
+    {
+      "id": "c27",
+      "no": 27,
+      "phrase": "equivalent experience",
+      "vi": "kinh nghiệm tương đương",
+      "day": 3,
+      "relatedGroupIds": [
+        "g150"
+      ]
+    },
+    {
+      "id": "c28",
+      "no": 28,
+      "phrase": "impose a fine",
+      "vi": "áp dụng mức phạt tiền",
+      "day": 3,
+      "relatedGroupIds": [
+        "g86"
+      ]
+    },
+    {
+      "id": "c29",
+      "no": 29,
+      "phrase": "unless otherwise",
+      "vi": "trừ khi có quy định / hướng dẫn khác",
+      "day": 3,
+      "relatedGroupIds": []
+    },
+    {
+      "id": "c30",
+      "no": 30,
+      "phrase": "preliminary research",
+      "vi": "nghiên cứu sơ bộ",
+      "day": 3,
+      "relatedGroupIds": []
+    },
+    {
+      "id": "c31",
+      "no": 31,
+      "phrase": "follow guidelines",
+      "vi": "tuân theo hướng dẫn",
+      "day": 3,
+      "relatedGroupIds": []
+    },
+    {
+      "id": "c32",
+      "no": 32,
+      "phrase": "assume responsibility",
+      "vi": "nhận trách nhiệm",
+      "day": 3,
+      "relatedGroupIds": [
+        "g33"
+      ]
+    },
+    {
+      "id": "c33",
+      "no": 33,
+      "phrase": "operate properly",
+      "vi": "hoạt động đúng cách",
+      "day": 3,
+      "relatedGroupIds": [
+        "g101"
+      ]
+    },
+    {
+      "id": "c34",
+      "no": 34,
+      "phrase": "fulfill a request",
+      "vi": "đáp ứng một yêu cầu",
+      "day": 4,
+      "relatedGroupIds": []
+    },
+    {
+      "id": "c35",
+      "no": 35,
+      "phrase": "primarily due to",
+      "vi": "chủ yếu là do",
+      "day": 4,
+      "relatedGroupIds": [
+        "g29"
+      ]
+    },
+    {
+      "id": "c36",
+      "no": 36,
+      "phrase": "reach an agreement",
+      "vi": "đạt được thỏa thuận",
+      "day": 4,
+      "relatedGroupIds": [
+        "g62"
+      ]
+    },
+    {
+      "id": "c37",
+      "no": 37,
+      "phrase": "announce officially",
+      "vi": "thông báo chính thức",
+      "day": 4,
+      "relatedGroupIds": []
+    },
+    {
+      "id": "c38",
+      "no": 38,
+      "phrase": "effective immediately",
+      "vi": "có hiệu lực ngay lập tức",
+      "day": 4,
+      "relatedGroupIds": [
+        "g36",
+        "g77"
+      ]
+    },
+    {
+      "id": "c39",
+      "no": 39,
+      "phrase": "distribute evenly",
+      "vi": "phân phối đồng đều",
+      "day": 4,
+      "relatedGroupIds": [
+        "g117"
+      ]
+    },
+    {
+      "id": "c40",
+      "no": 40,
+      "phrase": "take a precaution",
+      "vi": "thực hiện biện pháp phòng ngừa",
+      "day": 4,
+      "relatedGroupIds": []
+    },
+    {
+      "id": "c41",
+      "no": 41,
+      "phrase": "activate an account",
+      "vi": "kích hoạt tài khoản",
+      "day": 4,
+      "relatedGroupIds": []
+    },
+    {
+      "id": "c42",
+      "no": 42,
+      "phrase": "partially covered",
+      "vi": "được chi trả / bao phủ một phần",
+      "day": 4,
+      "relatedGroupIds": []
+    },
+    {
+      "id": "c43",
+      "no": 43,
+      "phrase": "extend one's gratitude",
+      "vi": "bày tỏ lòng biết ơn",
+      "day": 4,
+      "relatedGroupIds": []
+    },
+    {
+      "id": "c44",
+      "no": 44,
+      "phrase": "shortly after",
+      "vi": "ngay sau khi",
+      "day": 4,
+      "relatedGroupIds": []
+    },
+    {
+      "id": "c45",
+      "no": 45,
+      "phrase": "outstanding balance",
+      "vi": "số dư chưa thanh toán",
+      "day": 5,
+      "relatedGroupIds": []
+    },
+    {
+      "id": "c46",
+      "no": 46,
+      "phrase": "increase incrementally",
+      "vi": "tăng dần từng bước",
+      "day": 5,
+      "relatedGroupIds": []
+    },
+    {
+      "id": "c47",
+      "no": 47,
+      "phrase": "establish partnerships",
+      "vi": "thiết lập quan hệ đối tác",
+      "day": 5,
+      "relatedGroupIds": []
+    },
+    {
+      "id": "c48",
+      "no": 48,
+      "phrase": "issue a statement",
+      "vi": "đưa ra tuyên bố / thông cáo",
+      "day": 5,
+      "relatedGroupIds": []
+    },
+    {
+      "id": "c49",
+      "no": 49,
+      "phrase": "address a concern",
+      "vi": "giải quyết mối lo ngại / vấn đề",
+      "day": 5,
+      "relatedGroupIds": []
+    },
+    {
+      "id": "c50",
+      "no": 50,
+      "phrase": "optimal performance",
+      "vi": "hiệu suất tối ưu",
+      "day": 5,
+      "relatedGroupIds": []
+    },
+    {
+      "id": "c51",
+      "no": 51,
+      "phrase": "eagerly await",
+      "vi": "háo hức chờ đợi",
+      "day": 5,
+      "relatedGroupIds": []
+    },
+    {
+      "id": "c52",
+      "no": 52,
+      "phrase": "exercise caution",
+      "vi": "thận trọng, cẩn trọng",
+      "day": 5,
+      "relatedGroupIds": []
+    },
+    {
+      "id": "c53",
+      "no": 53,
+      "phrase": "welcome addition",
+      "vi": "sự bổ sung đáng hoan nghênh",
+      "day": 5,
+      "relatedGroupIds": []
+    },
+    {
+      "id": "c54",
+      "no": 54,
+      "phrase": "contribute financially",
+      "vi": "đóng góp về mặt tài chính",
+      "day": 5,
+      "relatedGroupIds": [
+        "g134"
+      ]
+    },
+    {
+      "id": "c55",
+      "no": 55,
+      "phrase": "file a complaint",
+      "vi": "nộp đơn khiếu nại",
+      "day": 5,
+      "relatedGroupIds": [
+        "g39",
+        "g72"
+      ]
+    },
+    {
+      "id": "c56",
+      "no": 56,
+      "phrase": "tentatively scheduled",
+      "vi": "được lên lịch dự kiến",
+      "day": 6,
+      "relatedGroupIds": [
+        "g167"
+      ]
+    },
+    {
+      "id": "c57",
+      "no": 57,
+      "phrase": "compile information",
+      "vi": "tổng hợp thông tin",
+      "day": 6,
+      "relatedGroupIds": []
+    },
+    {
+      "id": "c58",
+      "no": 58,
+      "phrase": "densely populated",
+      "vi": "đông dân cư",
+      "day": 6,
+      "relatedGroupIds": []
+    },
+    {
+      "id": "c59",
+      "no": 59,
+      "phrase": "preferred means",
+      "vi": "phương thức được ưu tiên",
+      "day": 6,
+      "relatedGroupIds": []
+    },
+    {
+      "id": "c60",
+      "no": 60,
+      "phrase": "readily available",
+      "vi": "luôn có sẵn, dễ dàng tiếp cận",
+      "day": 6,
+      "relatedGroupIds": [
+        "g129"
+      ]
+    },
+    {
+      "id": "c76",
+      "no": 76,
+      "phrase": "highly regarded",
+      "vi": "được đánh giá cao / coi trọng",
+      "day": 6,
+      "relatedGroupIds": []
+    },
+    {
+      "id": "c77",
+      "no": 77,
+      "phrase": "reserve the right",
+      "vi": "bảo lưu quyền lợi / giữ quyền",
+      "day": 6,
+      "relatedGroupIds": []
+    },
+    {
+      "id": "c78",
+      "no": 78,
+      "phrase": "concentrated effort",
+      "vi": "nỗ lực tập trung cao độ",
+      "day": 6,
+      "relatedGroupIds": [
+        "g78"
+      ]
+    },
+    {
+      "id": "c79",
+      "no": 79,
+      "phrase": "display initiative",
+      "vi": "thể hiện tinh thần chủ động",
+      "day": 6,
+      "relatedGroupIds": []
+    },
+    {
+      "id": "c80",
+      "no": 80,
+      "phrase": "critically acclaimed",
+      "vi": "được giới phê bình khen ngợi",
+      "day": 6,
+      "relatedGroupIds": []
+    },
+    {
+      "id": "c81",
+      "no": 81,
+      "phrase": "deal exclusively with",
+      "vi": "làm việc / giao dịch độc quyền với",
+      "day": 7,
+      "relatedGroupIds": []
+    },
+    {
+      "id": "c82",
+      "no": 82,
+      "phrase": "rise substantially",
+      "vi": "tăng lên đáng kể",
+      "day": 7,
+      "relatedGroupIds": [
+        "g37"
+      ]
+    },
+    {
+      "id": "c83",
+      "no": 83,
+      "phrase": "strictly prohibited",
+      "vi": "nghiêm cấm tuyệt đối",
+      "day": 7,
+      "relatedGroupIds": []
+    },
+    {
+      "id": "c84",
+      "no": 84,
+      "phrase": "absolutely free",
+      "vi": "hoàn toàn miễn phí",
+      "day": 7,
+      "relatedGroupIds": [
+        "g21"
+      ]
+    },
+    {
+      "id": "c85",
+      "no": 85,
+      "phrase": "well received",
+      "vi": "được đón nhận nồng nhiệt",
+      "day": 7,
+      "relatedGroupIds": []
+    },
+    {
+      "id": "c86",
+      "no": 86,
+      "phrase": "rate among",
+      "vi": "được xếp vào hàng ngũ / nhóm",
+      "day": 7,
+      "relatedGroupIds": [
+        "g22"
+      ]
+    },
+    {
+      "id": "c87",
+      "no": 87,
+      "phrase": "enhance efficiency",
+      "vi": "nâng cao hiệu quả",
+      "day": 7,
+      "relatedGroupIds": [
+        "g97",
+        "g165"
+      ]
+    },
+    {
+      "id": "c88",
+      "no": 88,
+      "phrase": "increase productivity",
+      "vi": "tăng năng suất",
+      "day": 7,
+      "relatedGroupIds": []
+    },
+    {
+      "id": "c89",
+      "no": 89,
+      "phrase": "conduct a survey",
+      "vi": "tiến hành khảo sát",
+      "day": 7,
+      "relatedGroupIds": [
+        "g85"
+      ]
+    },
+    {
+      "id": "c90",
+      "no": 90,
+      "phrase": "widespread popularity",
+      "vi": "sự phổ biến rộng rãi",
+      "day": 7,
+      "relatedGroupIds": [
+        "g50"
+      ]
+    },
+    {
+      "id": "c91",
+      "no": 91,
+      "phrase": "speak highly of",
+      "vi": "đánh giá cao, khen ngợi",
+      "day": 8,
+      "relatedGroupIds": []
+    },
+    {
+      "id": "c92",
+      "no": 92,
+      "phrase": "periodically monitor",
+      "vi": "theo dõi / kiểm tra định kỳ",
+      "day": 8,
+      "relatedGroupIds": [
+        "g99"
+      ]
+    },
+    {
+      "id": "c93",
+      "no": 93,
+      "phrase": "competitive edge",
+      "vi": "lợi thế cạnh tranh",
+      "day": 8,
+      "relatedGroupIds": []
+    },
+    {
+      "id": "c94",
+      "no": 94,
+      "phrase": "adversely influence",
+      "vi": "ảnh hưởng bất lợi / tiêu cực",
+      "day": 8,
+      "relatedGroupIds": [
+        "g38"
+      ]
+    },
+    {
+      "id": "c95",
+      "no": 95,
+      "phrase": "obtain permission",
+      "vi": "xin được sự cho phép",
+      "day": 8,
+      "relatedGroupIds": [
+        "g65",
+        "g182"
+      ]
+    },
+    {
+      "id": "c96",
+      "no": 96,
+      "phrase": "direct questions to",
+      "vi": "gửi / chuyển câu hỏi tới ai",
+      "day": 8,
+      "relatedGroupIds": []
+    },
+    {
+      "id": "c97",
+      "no": 97,
+      "phrase": "plan accordingly",
+      "vi": "lên kế hoạch phù hợp",
+      "day": 8,
+      "relatedGroupIds": [
+        "g141"
+      ]
+    },
+    {
+      "id": "c98",
+      "no": 98,
+      "phrase": "thorough review",
+      "vi": "sự xem xét / đánh giá kỹ lưỡng",
+      "day": 8,
+      "relatedGroupIds": [
+        "g73"
+      ]
+    },
+    {
+      "id": "c99",
+      "no": 99,
+      "phrase": "reliable service",
+      "vi": "dịch vụ đáng tin cậy",
+      "day": 8,
+      "relatedGroupIds": [
+        "g55"
+      ]
+    },
+    {
+      "id": "c100",
+      "no": 100,
+      "phrase": "resolve an issue",
+      "vi": "giải quyết một vấn đề",
+      "day": 8,
+      "relatedGroupIds": []
+    },
+    {
+      "id": "c101",
+      "no": 101,
+      "phrase": "progress smoothly",
+      "vi": "tiến triển suôn sẻ",
+      "day": 9,
+      "relatedGroupIds": []
+    },
+    {
+      "id": "c102",
+      "no": 102,
+      "phrase": "rigorous inspection",
+      "vi": "cuộc kiểm tra nghiêm ngặt",
+      "day": 9,
+      "relatedGroupIds": [
+        "g94"
+      ]
+    },
+    {
+      "id": "c103",
+      "no": 103,
+      "phrase": "successful candidate",
+      "vi": "ứng viên trúng tuyển",
+      "day": 9,
+      "relatedGroupIds": [
+        "g24"
+      ]
+    },
+    {
+      "id": "c104",
+      "no": 104,
+      "phrase": "specifically designed",
+      "vi": "được thiết kế đặc biệt",
+      "day": 9,
+      "relatedGroupIds": []
+    },
+    {
+      "id": "c105",
+      "no": 105,
+      "phrase": "win a bid",
+      "vi": "thắng thầu",
+      "day": 9,
+      "relatedGroupIds": []
+    },
+    {
+      "id": "c106",
+      "no": 106,
+      "phrase": "deliver a speech",
+      "vi": "phát biểu, đọc diễn văn",
+      "day": 9,
+      "relatedGroupIds": []
+    },
+    {
+      "id": "c107",
+      "no": 107,
+      "phrase": "generous donation",
+      "vi": "khoản quyên góp hào phóng",
+      "day": 9,
+      "relatedGroupIds": [
+        "g134"
+      ]
+    },
+    {
+      "id": "c108",
+      "no": 108,
+      "phrase": "reasonably priced",
+      "vi": "có giá cả phải chăng",
+      "day": 9,
+      "relatedGroupIds": []
+    },
+    {
+      "id": "c109",
+      "no": 109,
+      "phrase": "prior engagement",
+      "vi": "lịch hẹn / cam kết từ trước",
+      "day": 9,
+      "relatedGroupIds": []
+    },
+    {
+      "id": "c110",
+      "no": 110,
+      "phrase": "mutually beneficial",
+      "vi": "cùng có lợi cho đôi bên",
+      "day": 9,
+      "relatedGroupIds": []
+    },
+    {
+      "id": "c111",
+      "no": 111,
+      "phrase": "beyond expectations",
+      "vi": "vượt ngoài mong đợi",
+      "day": 10,
+      "relatedGroupIds": []
+    },
+    {
+      "id": "c112",
+      "no": 112,
+      "phrase": "extensive knowledge",
+      "vi": "kiến thức sâu rộng",
+      "day": 10,
+      "relatedGroupIds": []
+    },
+    {
+      "id": "c113",
+      "no": 113,
+      "phrase": "anticipated outcome",
+      "vi": "kết quả được dự đoán trước",
+      "day": 10,
+      "relatedGroupIds": []
+    },
+    {
+      "id": "c114",
+      "no": 114,
+      "phrase": "consistently positive",
+      "vi": "luôn tích cực một cách nhất quán",
+      "day": 10,
+      "relatedGroupIds": []
+    },
+    {
+      "id": "c115",
+      "no": 115,
+      "phrase": "acknowledge receipt",
+      "vi": "xác nhận đã nhận được",
+      "day": 10,
+      "relatedGroupIds": []
+    },
+    {
+      "id": "c116",
+      "no": 116,
+      "phrase": "decline an invitation",
+      "vi": "từ chối lời mời",
+      "day": 10,
+      "relatedGroupIds": []
+    },
+    {
+      "id": "c117",
+      "no": 117,
+      "phrase": "commonly used",
+      "vi": "được sử dụng phổ biến",
+      "day": 10,
+      "relatedGroupIds": []
+    },
+    {
+      "id": "c118",
+      "no": 118,
+      "phrase": "put emphasis on",
+      "vi": "chú trọng vào / nhấn mạnh vào",
+      "day": 10,
+      "relatedGroupIds": []
+    },
+    {
+      "id": "c119",
+      "no": 119,
+      "phrase": "undergo an inspection",
+      "vi": "trải qua cuộc kiểm tra / thanh tra",
+      "day": 10,
+      "relatedGroupIds": [
+        "g94"
+      ]
+    },
+    {
+      "id": "c120",
+      "no": 120,
+      "phrase": "take a measure",
+      "vi": "thực hiện biện pháp",
+      "day": 10,
+      "relatedGroupIds": [
+        "g91"
+      ]
+    }
+  ],
+  "examples": {
+    "g12#0": {
+      "en": "Please send the finalized invoice to our accounting office before Friday.",
+      "surface": "invoice"
+    },
+    "g12#1": {
+      "en": "Travelers must keep every hotel receipt to claim meal allowances.",
+      "surface": "receipt"
+    },
+    "g12#2": {
+      "en": "After the client lunch, the regional director asked the server for the check.",
+      "surface": "check"
+    },
+    "g12#3": {
+      "en": "The monthly utility bill for the northern warehouse rose sharply in January.",
+      "surface": "bill"
+    },
+    "g12#4": {
+      "en": "Customers returning defective electronics must show valid proof of purchase at the desk.",
+      "surface": "proof of purchase"
+    },
+    "g13#0": {
+      "en": "The onboarding manual provides clear instructions for setting up remote access.",
+      "surface": "provides"
+    },
+    "g13#1": {
+      "en": "Two certified vendors supply fresh produce to our corporate cafeteria daily.",
+      "surface": "supply"
+    },
+    "g13#2": {
+      "en": "We offer a two-year service warranty on all industrial printers.",
+      "surface": "offer"
+    },
+    "g13#3": {
+      "en": "Our downtown showroom stocks ergonomic chairs in six standard finishes.",
+      "surface": "stocks"
+    },
+    "g14#0": {
+      "en": "Either party may terminate the lease with thirty days of written notice.",
+      "surface": "terminate"
+    },
+    "g14#1": {
+      "en": "Technicians had to stop the conveyor belt during the unscheduled safety audit.",
+      "surface": "stop"
+    },
+    "g14#2": {
+      "en": "The keynote speaker will conclude the morning session with a brief Q&A.",
+      "surface": "conclude"
+    },
+    "g14#3": {
+      "en": "The older assembly line will cease operations once the new wing opens.",
+      "surface": "cease"
+    },
+    "g14#4": {
+      "en": "Both firms agreed to end their distribution partnership after the fourth quarter.",
+      "surface": "end"
+    },
+    "g15#0": {
+      "en": "The new trade treaty obligates exporters to verify raw material origins.",
+      "surface": "obligates"
+    },
+    "g15#1": {
+      "en": "Strict aviation rules oblige cargo carriers to inspect containers before loading.",
+      "surface": "oblige"
+    },
+    "g15#2": {
+      "en": "Rising fuel prices forced the logistics division to revise its shipping routes.",
+      "surface": "forced"
+    },
+    "g15#3": {
+      "en": "Local fire codes compel building owners to install emergency exit lighting.",
+      "surface": "compel"
+    },
+    "g16#0": {
+      "en": "Wearing protective eyewear is obligatory inside the chemical testing laboratory.",
+      "surface": "obligatory"
+    },
+    "g16#1": {
+      "en": "All newly hired drivers must attend a mandatory defensive driving workshop.",
+      "surface": "mandatory"
+    },
+    "g16#2": {
+      "en": "Annual ethics certification has become compulsory for every procurement officer.",
+      "surface": "compulsory"
+    },
+    "g16#3": {
+      "en": "A supervisor's signature is required before purchasing software above five hundred dollars.",
+      "surface": "required"
+    },
+    "g17#0": {
+      "en": "Several board members were reluctant to approve the overseas expansion plan.",
+      "surface": "reluctant"
+    },
+    "g17#1": {
+      "en": "Small retailers remain hesitant about adopting an unfamiliar inventory platform.",
+      "surface": "hesitant"
+    },
+    "g17#2": {
+      "en": "The landlord proved unwilling to shorten the five-year commercial lease term.",
+      "surface": "unwilling"
+    },
+    "g18#0": {
+      "en": "Our logistics subsidiary posted a record net profit in the second quarter.",
+      "surface": "profit"
+    },
+    "g18#1": {
+      "en": "Analysts expect annual earnings to climb once the automated plant opens.",
+      "surface": "earnings"
+    },
+    "g18#2": {
+      "en": "All proceeds from the charity auction will fund local vocational scholarships.",
+      "surface": "proceeds"
+    },
+    "g18#3": {
+      "en": "Box office receipts for the autumn trade fair surpassed last year's figures.",
+      "surface": "receipts"
+    },
+    "g18#4": {
+      "en": "Long-term bonds delivered steady returns despite volatility in the currency market.",
+      "surface": "returns"
+    },
+    "g19#0": {
+      "en": "The offer letter outlines your starting salary and annual performance bonus.",
+      "surface": "salary"
+    },
+    "g19#1": {
+      "en": "Seasonal warehouse assistants receive hourly wages paid every second Friday.",
+      "surface": "wages"
+    },
+    "g19#2": {
+      "en": "Technicians working overnight shifts are eligible for extra holiday pay.",
+      "surface": "pay"
+    },
+    "g19#3": {
+      "en": "Freelance translators receive direct bank payment within fourteen business days.",
+      "surface": "payment"
+    },
+    "g19#4": {
+      "en": "Summer engineering interns are granted a modest monthly stipend for housing.",
+      "surface": "stipend"
+    },
+    "g20#0": {
+      "en": "Switching to solar panels will reduce the annual heating cost substantially.",
+      "surface": "cost"
+    },
+    "g20#1": {
+      "en": "Airfare for the regional summit counts as a reimbursable travel expense.",
+      "surface": "expense"
+    },
+    "g20#2": {
+      "en": "Moving to a smaller studio helped the agency lower its fixed overheads.",
+      "surface": "overheads"
+    },
+    "g20#3": {
+      "en": "Upgrading the server room requires a large initial capital outlay.",
+      "surface": "outlay"
+    },
+    "g20#4": {
+      "en": "The finance committee reviewed quarterly expenditure across all twelve branch offices.",
+      "surface": "expenditure"
+    },
+    "g21#0": {
+      "en": "Registered delegates enjoy free shuttle transfers between the airport and venue.",
+      "surface": "free"
+    },
+    "g21#1": {
+      "en": "Hotel guests on the executive floor receive a complimentary breakfast buffet.",
+      "surface": "complimentary"
+    },
+    "g21#2": {
+      "en": "Software security patches are delivered free of cost to active subscribers.",
+      "surface": "free of cost"
+    },
+    "g21#3": {
+      "en": "We will replace damaged courier parcels without cost under our guarantee.",
+      "surface": "without cost"
+    },
+    "g21#4": {
+      "en": "Local nonprofits may reserve our auditorium at no cost on weekday mornings.",
+      "surface": "at no cost"
+    },
+    "g21#5": {
+      "en": "The consultant reviewed our draft compliance checklist for nothing during the call.",
+      "surface": "for nothing"
+    },
+    "g22#0": {
+      "en": "Human resources will evaluate each probation report before confirming permanent contracts.",
+      "surface": "evaluate"
+    },
+    "g22#1": {
+      "en": "Independent inspectors arrived today to assess structural damage after the storm.",
+      "surface": "assess"
+    },
+    "g22#2": {
+      "en": "Survey respondents rated our overnight technical support desk very highly.",
+      "surface": "rated"
+    },
+    "g22#3": {
+      "en": "A licensed specialist will appraise the commercial warehouse before the sale.",
+      "surface": "appraise"
+    },
+    "g22#4": {
+      "en": "Project engineers estimate total renovation timelines at roughly six weeks.",
+      "surface": "estimate"
+    },
+    "g23#0": {
+      "en": "Over four hundred pharmacists registered for the annual medical conference.",
+      "surface": "conference"
+    },
+    "g23#1": {
+      "en": "The weekly sales meeting was moved to Tuesday morning in Room 4B.",
+      "surface": "meeting"
+    },
+    "g23#2": {
+      "en": "Equipment makers unveiled new robotic arms at the autumn industrial convention.",
+      "surface": "convention"
+    },
+    "g23#3": {
+      "en": "Senior tax attorneys led a practical seminar on cross-border invoicing rules.",
+      "surface": "seminar"
+    },
+    "g23#4": {
+      "en": "Designers attended a hands-on workshop covering mobile accessibility standards.",
+      "surface": "workshop"
+    },
+    "g23#5": {
+      "en": "All factory supervisors gathered for a brief morning assembly on workplace safety.",
+      "surface": "assembly"
+    },
+    "g23#6": {
+      "en": "The firm hosted an informal evening gathering to thank retiring mentors.",
+      "surface": "gathering"
+    },
+    "g24#0": {
+      "en": "The hiring panel shortlisted three bilingual candidates for the final presentation.",
+      "surface": "candidates"
+    },
+    "g24#1": {
+      "en": "Every online applicant receives an automated confirmation message upon submission.",
+      "surface": "applicant"
+    },
+    "g24#2": {
+      "en": "Hundreds of job-seekers visited our recruitment booth at the downtown career expo.",
+      "surface": "job-seekers"
+    },
+    "g24#3": {
+      "en": "Each interviewee was asked to solve a brief budgeting case study.",
+      "surface": "interviewee"
+    },
+    "g25#0": {
+      "en": "Please contact the billing department if any discrepancy appears on your statement.",
+      "surface": "contact"
+    },
+    "g25#1": {
+      "en": "Clients can reach our emergency dispatcher twenty-four hours a day by phone.",
+      "surface": "reach"
+    },
+    "g25#2": {
+      "en": "Our account coordinator will get in touch with you once the quote clears.",
+      "surface": "get in touch with"
+    },
+    "g26#0": {
+      "en": "The standard insurance policy covers accidental water damage to office equipment.",
+      "surface": "covers"
+    },
+    "g26#1": {
+      "en": "Each sealed shipment crate contains twenty calibrated optical sensors.",
+      "surface": "contains"
+    },
+    "g26#2": {
+      "en": "The registration package includes full workshop materials and three catered lunches.",
+      "surface": "includes"
+    },
+    "g26#3": {
+      "en": "The auditing committee consists of four accountants and two legal advisors.",
+      "surface": "consists of"
+    },
+    "g26#4": {
+      "en": "The updated flagship laptop features a brighter screen and faster charging.",
+      "surface": "features"
+    },
+    "g27#0": {
+      "en": "Applicants should include two professional reference letters inside the application packet.",
+      "surface": "include"
+    },
+    "g27#1": {
+      "en": "Remember to attach the revised spreadsheet before emailing the steering committee.",
+      "surface": "attach"
+    },
+    "g27#2": {
+      "en": "Please enclose a signed check with your paper renewal form.",
+      "surface": "enclose"
+    },
+    "g27#3": {
+      "en": "A detailed customs declaration must accompany every international freight consignment.",
+      "surface": "accompany"
+    },
+    "g28#0": {
+      "en": "We postponed the outdoor launch because heavy rain flooded the courtyard.",
+      "surface": "because"
+    },
+    "g28#1": {
+      "en": "Since the main server is under maintenance, file uploads are temporarily paused.",
+      "surface": "Since"
+    },
+    "g28#2": {
+      "en": "As the director was traveling overseas, her deputy signed the vendor contract.",
+      "surface": "As"
+    },
+    "g28#3": {
+      "en": "The bakery expanded its evening hours, for commuter demand had doubled.",
+      "surface": "for"
+    },
+    "g28#4": {
+      "en": "Now that the new bridge is open, delivery vans save twenty minutes.",
+      "surface": "Now that"
+    },
+    "g28#5": {
+      "en": "Seeing that all seats are booked, we will stream the lecture live.",
+      "surface": "Seeing that"
+    },
+    "g28#6": {
+      "en": "The revised workflow helps remote staff in that it removes manual approvals.",
+      "surface": "in that"
+    },
+    "g29#0": {
+      "en": "The morning train ran behind schedule because of a signal fault.",
+      "surface": "because of"
+    },
+    "g29#1": {
+      "en": "Store hours were shortened today due to a scheduled electrical inspection.",
+      "surface": "due to"
+    },
+    "g29#2": {
+      "en": "Export volumes declined slightly owing to tighter port regulations abroad.",
+      "surface": "owing to"
+    },
+    "g29#3": {
+      "en": "Customer satisfaction rose sharply thanks to our redesigned onboarding guide.",
+      "surface": "thanks to"
+    },
+    "g29#4": {
+      "en": "The rooftop reception moved indoors on account of strong coastal winds.",
+      "surface": "on account of"
+    },
+    "g29#5": {
+      "en": "In view of recent budget cuts, nonessential travel has been frozen.",
+      "surface": "In view of"
+    },
+    "g29#6": {
+      "en": "Manufacturing defects dropped by half as a result of stricter quality checks.",
+      "surface": "as a result of"
+    },
+    "g30#0": {
+      "en": "Although the deadline was tight, the graphic team delivered crisp brochures.",
+      "surface": "Although"
+    },
+    "g30#1": {
+      "en": "Even though shipping rates climbed, our retail prices stayed unchanged.",
+      "surface": "Even though"
+    },
+    "g30#2": {
+      "en": "Though the conference hall seemed small, every attendee found a seat.",
+      "surface": "Though"
+    },
+    "g30#3": {
+      "en": "Notwithstanding that initial sales lagged, the product gained strong repeat orders.",
+      "surface": "Notwithstanding that"
+    },
+    "g30#4": {
+      "en": "While our northern branch focuses on wholesale, the southern office serves consumers.",
+      "surface": "While"
+    },
+    "g31#0": {
+      "en": "Despite fierce local competition, the café opened two profitable branches.",
+      "surface": "Despite"
+    },
+    "g31#1": {
+      "en": "In spite of the power outage, backup generators kept the clinic running.",
+      "surface": "In spite of"
+    },
+    "g31#2": {
+      "en": "Notwithstanding minor customs delays, all spare parts arrived before Friday.",
+      "surface": "Notwithstanding"
+    },
+    "g31#3": {
+      "en": "The warranty covers battery replacement regardless of the purchase location.",
+      "surface": "regardless of"
+    },
+    "g32#0": {
+      "en": "All conference rooms have projectors except for the small mezzanine alcove.",
+      "surface": "except for"
+    },
+    "g32#1": {
+      "en": "No staff member other than the payroll lead may view salary records.",
+      "surface": "other than"
+    },
+    "g32#2": {
+      "en": "Apart from a brief audio glitch, the product demonstration ran flawlessly.",
+      "surface": "Apart from"
+    },
+    "g32#3": {
+      "en": "Aside from basic stationery, the starter kit includes an ergonomic mouse.",
+      "surface": "Aside from"
+    },
+    "g32#4": {
+      "en": "Barring unforeseen port strikes, the vessel will dock on Thursday morning.",
+      "surface": "Barring"
+    },
+    "g32#5": {
+      "en": "The quoted package price covers hotel stays, excluding airport taxi fares.",
+      "surface": "excluding"
+    },
+    "g32#6": {
+      "en": "Our division employs forty analysts, not including seasonal contract staff.",
+      "surface": "not including"
+    },
+    "g33#0": {
+      "en": "Verifying daily cash register totals is part of the shift manager's duty.",
+      "surface": "duty"
+    },
+    "g33#1": {
+      "en": "Her latest overseas assignment involves auditing three regional distribution hubs.",
+      "surface": "assignment"
+    },
+    "g33#2": {
+      "en": "Automating invoice reminders saved the clerk hours of repetitive administrative tasks.",
+      "surface": "tasks"
+    },
+    "g33#3": {
+      "en": "Protecting client confidentiality remains a core responsibility for every advisor.",
+      "surface": "responsibility"
+    },
+    "g34#0": {
+      "en": "The operations lead is responsible for coordinating weekly freight schedules.",
+      "surface": "responsible for"
+    },
+    "g34#1": {
+      "en": "Department heads are accountable for keeping departmental spending within annual caps.",
+      "surface": "accountable for"
+    },
+    "g34#2": {
+      "en": "Ms. Tran is in charge of welcoming visiting executives at the lobby.",
+      "surface": "in charge of"
+    },
+    "g35#0": {
+      "en": "The airline compensated stranded passengers with meal vouchers and hotel rooms.",
+      "surface": "compensated"
+    },
+    "g35#1": {
+      "en": "We will refund your full ticket price if the seminar is canceled.",
+      "surface": "refund"
+    },
+    "g35#2": {
+      "en": "The company reimburses sales representatives for documented client mileage.",
+      "surface": "reimburses"
+    },
+    "g35#3": {
+      "en": "The insurer agreed to recompense the warehouse owner for storm losses.",
+      "surface": "recompense"
+    },
+    "g36#0": {
+      "en": "Please report any lost access badge to building security immediately.",
+      "surface": "immediately"
+    },
+    "g36#1": {
+      "en": "After landing in Seoul, the delegation proceeded directly to the embassy.",
+      "surface": "directly"
+    },
+    "g36#2": {
+      "en": "When the fire alarm sounded, employees evacuated the third floor at once.",
+      "surface": "at once"
+    },
+    "g36#3": {
+      "en": "The upgraded payment terminal verifies contactless cards almost instantly.",
+      "surface": "instantly"
+    },
+    "g36#4": {
+      "en": "Send the corrected shipping label to the loading dock right away.",
+      "surface": "right away"
+    },
+    "g36#5": {
+      "en": "Maintenance crews repaired the leaking cooling pipe without delay.",
+      "surface": "without delay"
+    },
+    "g37#0": {
+      "en": "Online subscription revenue grew significantly during the holiday promotion.",
+      "surface": "significantly"
+    },
+    "g37#1": {
+      "en": "The new scheduling software reduced average patient wait times considerably.",
+      "surface": "considerably"
+    },
+    "g37#2": {
+      "en": "Insulating the roof lowered winter heating bills substantially across the plant.",
+      "surface": "substantially"
+    },
+    "g37#3": {
+      "en": "Office noise levels dropped noticeably after acoustic panels were installed.",
+      "surface": "noticeably"
+    },
+    "g37#4": {
+      "en": "Production speed improved remarkably following the two-day staff retraining.",
+      "surface": "remarkably"
+    },
+    "g38#0": {
+      "en": "Extended port congestion could impact quarterly delivery targets across Asia.",
+      "surface": "impact"
+    },
+    "g38#1": {
+      "en": "Unusually cold weather affected agricultural yields throughout the valley.",
+      "surface": "affected"
+    },
+    "g38#2": {
+      "en": "Verified buyer reviews strongly influence purchasing choices on our storefront.",
+      "surface": "influence"
+    },
+    "g39#0": {
+      "en": "Contractors must submit sealed project bids before noon on Wednesday.",
+      "surface": "submit"
+    },
+    "g39#1": {
+      "en": "Please turn in your signed expense vouchers to payroll by Friday.",
+      "surface": "turn in"
+    },
+    "g39#2": {
+      "en": "Visiting consultants must hand in their temporary keycards before leaving.",
+      "surface": "hand in"
+    },
+    "g39#3": {
+      "en": "Small businesses have until April fifteenth to file annual tax returns.",
+      "surface": "file"
+    },
+    "g40#0": {
+      "en": "The concierge earned praise for providing exceptional hospitality to diplomatic guests.",
+      "surface": "exceptional"
+    },
+    "g40#1": {
+      "en": "Our quality assurance lab maintains an excellent track record for precision.",
+      "surface": "excellent"
+    },
+    "g40#2": {
+      "en": "Three engineers received cash awards for their outstanding patent designs.",
+      "surface": "outstanding"
+    },
+    "g40#3": {
+      "en": "Loyalty members receive special discounts during the pre-season catalog launch.",
+      "surface": "special"
+    },
+    "g41#0": {
+      "en": "All support agents should be familiar with our updated return policy.",
+      "surface": "familiar with"
+    },
+    "g41#1": {
+      "en": "Experienced auditors are accustomed to working under tight quarterly deadlines.",
+      "surface": "accustomed to"
+    },
+    "g41#2": {
+      "en": "New interns spent Monday morning getting acquainted with the archive system.",
+      "surface": "acquainted with"
+    },
+    "g42#0": {
+      "en": "The merger will create roughly two hundred logistics jobs in the port city.",
+      "surface": "create"
+    },
+    "g42#1": {
+      "en": "Our editorial studio makes short instructional videos for software clients.",
+      "surface": "makes"
+    },
+    "g42#2": {
+      "en": "The autumn referral campaign generated record traffic to our booking portal.",
+      "surface": "generated"
+    },
+    "g42#3": {
+      "en": "This coastal facility produces recycled packaging trays for regional grocers.",
+      "surface": "produces"
+    },
+    "g43#0": {
+      "en": "All incoming analysts attend a full-day orientation before accessing client files.",
+      "surface": "orientation"
+    },
+    "g43#1": {
+      "en": "Forklift operators complete refresher safety training every twelve months.",
+      "surface": "training"
+    },
+    "g44#0": {
+      "en": "The regional expo offers an ideal opportunity to meet wholesale buyers.",
+      "surface": "opportunity"
+    },
+    "g44#1": {
+      "en": "Early registrants have a better chance of securing front-row workshop seats.",
+      "surface": "chance"
+    },
+    "g45#0": {
+      "en": "Our accounting team currently has an immediate opening for a payroll clerk.",
+      "surface": "opening"
+    },
+    "g45#1": {
+      "en": "The hospitality group posted a vacancy for an experienced banquet coordinator.",
+      "surface": "vacancy"
+    },
+    "g45#2": {
+      "en": "Internal staff may apply for any open position listed on the intranet.",
+      "surface": "open position"
+    },
+    "g45#3": {
+      "en": "Recruiters aim to fill the vacant job in customer analytics within three weeks.",
+      "surface": "vacant job"
+    },
+    "g46#0": {
+      "en": "Full-time employees are eligible for subsidized public transit passes.",
+      "surface": "employees"
+    },
+    "g46#1": {
+      "en": "The medical clinic hired additional nursing staff ahead of the winter season.",
+      "surface": "staff"
+    },
+    "g46#2": {
+      "en": "Assembly workers rotated stations every two hours to prevent fatigue.",
+      "surface": "workers"
+    },
+    "g46#3": {
+      "en": "Only authorized maintenance personnel may enter the high-voltage generator room.",
+      "surface": "personnel"
+    },
+    "g46#4": {
+      "en": "Flexible remote policies helped the firm retain a diverse global workforce.",
+      "surface": "workforce"
+    },
+    "g47#0": {
+      "en": "Please forward signed confidentiality forms directly to the personnel office.",
+      "surface": "personnel"
+    },
+    "g47#1": {
+      "en": "Employees seeking parental leave guidance should schedule a meeting with HR.",
+      "surface": "HR"
+    },
+    "g48#0": {
+      "en": "The construction project entered its second phase after foundation tests passed.",
+      "surface": "phase"
+    },
+    "g48#1": {
+      "en": "Our new billing app is still in the beta testing stage.",
+      "surface": "stage"
+    },
+    "g48#2": {
+      "en": "Confirming vendor insurance certificates is a vital step before contract signing.",
+      "surface": "step"
+    },
+    "g48#3": {
+      "en": "Retail sales remained brisk throughout the six-week holiday shopping period.",
+      "surface": "period"
+    },
+    "g49#0": {
+      "en": "The shuttle bus departs from Gate Three at exactly eight o'clock.",
+      "surface": "exactly"
+    },
+    "g49#1": {
+      "en": "Ensure every postal code is entered correctly before printing courier labels.",
+      "surface": "correctly"
+    },
+    "g49#2": {
+      "en": "Modern laser scanners measure pallet dimensions far more accurately than tape.",
+      "surface": "accurately"
+    },
+    "g49#3": {
+      "en": "The contract defines delivery milestones precisely to avoid billing disputes.",
+      "surface": "precisely"
+    },
+    "g50#0": {
+      "en": "The harbor district is famous for its historic seafood markets.",
+      "surface": "famous"
+    },
+    "g50#1": {
+      "en": "Our compact travel adapter remains the most popular item in the catalog.",
+      "surface": "popular"
+    },
+    "g50#2": {
+      "en": "The architecture studio is well-known for energy-efficient municipal libraries.",
+      "surface": "well-known"
+    },
+    "g50#3": {
+      "en": "A renowned economist will deliver the opening keynote at our forum.",
+      "surface": "renowned"
+    },
+    "g50#4": {
+      "en": "Several prominent legal scholars contributed essays to the compliance handbook.",
+      "surface": "prominent"
+    },
+    "g50#5": {
+      "en": "The coastal resort is noted for its quiet conference suites and gardens.",
+      "surface": "noted"
+    },
+    "g50#6": {
+      "en": "A celebrated pastry chef designed the dessert menu for our gala dinner.",
+      "surface": "celebrated"
+    },
+    "g50#7": {
+      "en": "The board honored Ms. Park for thirty years of distinguished public service.",
+      "surface": "distinguished"
+    },
+    "g50#8": {
+      "en": "He built a respected auditing practice serving mid-sized manufacturing firms.",
+      "surface": "respected"
+    },
+    "g51#0": {
+      "en": "The clinic is recruiting an experienced dental hygienist for weekday shifts.",
+      "surface": "experienced"
+    },
+    "g51#1": {
+      "en": "Skilled cabinetmakers crafted the reception desk from reclaimed oak.",
+      "surface": "Skilled"
+    },
+    "g51#2": {
+      "en": "Our call center relies on well trained representatives to resolve technical claims.",
+      "surface": "well trained"
+    },
+    "g51#3": {
+      "en": "An accomplished symphony conductor will lead the charity benefit concert.",
+      "surface": "accomplished"
+    },
+    "g51#4": {
+      "en": "With a practiced eye, the inspector spotted a hairline crack immediately.",
+      "surface": "practiced"
+    },
+    "g51#5": {
+      "en": "Applicants must be proficient in spreadsheet modeling and financial forecasting.",
+      "surface": "proficient"
+    },
+    "g51#6": {
+      "en": "A seasoned negotiator guided both unions toward a fair wage agreement.",
+      "surface": "seasoned"
+    },
+    "g52#0": {
+      "en": "The technology hub plans to recruit forty software testers this autumn.",
+      "surface": "recruit"
+    },
+    "g52#1": {
+      "en": "We need to hire a bilingual receptionist before the downtown branch opens.",
+      "surface": "hire"
+    },
+    "g52#2": {
+      "en": "Our regional distribution network currently employs over six hundred drivers.",
+      "surface": "employs"
+    },
+    "g52#3": {
+      "en": "The board voted to engage an external security firm for the annual summit.",
+      "surface": "engage"
+    },
+    "g53#0": {
+      "en": "Morning shift briefings start promptly at seven thirty in the break room.",
+      "surface": "start"
+    },
+    "g53#1": {
+      "en": "Roof waterproofing will begin next Monday if dry weather holds.",
+      "surface": "begin"
+    },
+    "g53#2": {
+      "en": "Direct ferry service across the bay will commence on June first.",
+      "surface": "commence"
+    },
+    "g53#3": {
+      "en": "Management decided to institute a stricter verification protocol for wire transfers.",
+      "surface": "institute"
+    },
+    "g53#4": {
+      "en": "The procurement lead initiated a thorough cost review across regional suppliers.",
+      "surface": "initiated"
+    },
+    "g54#0": {
+      "en": "The mayor commended local transit crews for restoring service overnight.",
+      "surface": "commended"
+    },
+    "g54#1": {
+      "en": "Clients frequently praise our onboarding specialists for their patient explanations.",
+      "surface": "praise"
+    },
+    "g54#2": {
+      "en": "Visiting partners complimented the catering team on the well-timed luncheon.",
+      "surface": "complimented"
+    },
+    "g54#3": {
+      "en": "The trade association will honor three sustainable packaging pioneers tonight.",
+      "surface": "honor"
+    },
+    "g55#0": {
+      "en": "Hospital laboratories depend on reliable backup power during severe storms.",
+      "surface": "reliable"
+    },
+    "g55#1": {
+      "en": "Our courier partner has proved dependable even during peak December volume.",
+      "surface": "dependable"
+    },
+    "g55#2": {
+      "en": "Small businesses seek a trustworthy bookkeeping advisor for tax season.",
+      "surface": "trustworthy"
+    },
+    "g56#0": {
+      "en": "Remote design teams rely on cloud dashboards to track daily milestones.",
+      "surface": "rely on"
+    },
+    "g56#1": {
+      "en": "Final shipping costs depend on parcel weight and customs clearance speed.",
+      "surface": "depend on"
+    },
+    "g56#2": {
+      "en": "Subscribers can count on twenty-four-hour technical help without extra fees.",
+      "surface": "count on"
+    },
+    "g57#0": {
+      "en": "Over eighty graphic designers entered our annual packaging design contest.",
+      "surface": "contest"
+    },
+    "g57#1": {
+      "en": "The company sponsored a weekend charity golf tournament for local clinics.",
+      "surface": "tournament"
+    },
+    "g57#2": {
+      "en": "Stiff price competition pushed regional airlines to upgrade cabin seating.",
+      "surface": "competition"
+    },
+    "g57#3": {
+      "en": "Tech manufacturers are locked in a close race to build lighter batteries.",
+      "surface": "race"
+    },
+    "g57#4": {
+      "en": "Our staff futsal match raised funds for neighborhood youth sports equipment.",
+      "surface": "match"
+    },
+    "g58#0": {
+      "en": "Our closest competitor lowered its monthly subscription rate by ten percent.",
+      "surface": "competitor"
+    },
+    "g58#1": {
+      "en": "Two rival logistics carriers bid aggressively for the national postal contract.",
+      "surface": "rival"
+    },
+    "g58#2": {
+      "en": "The zoning proposal faced vocal opponents from nearby residential blocks.",
+      "surface": "opponents"
+    },
+    "g58#3": {
+      "en": "Even a tough legal adversary acknowledged the clarity of our patent filing.",
+      "surface": "adversary"
+    },
+    "g59#0": {
+      "en": "Delegates must register online before May tenth to receive early pricing.",
+      "surface": "register"
+    },
+    "g59#1": {
+      "en": "Full-time staff may enroll in evening business writing classes at reduced rates.",
+      "surface": "enroll in"
+    },
+    "g59#2": {
+      "en": "Over three hundred shoppers signed up for our weekly clearance newsletter.",
+      "surface": "signed up"
+    },
+    "g60#0": {
+      "en": "Flexible scheduling allows parents to adjust their weekday starting hours.",
+      "surface": "allows"
+    },
+    "g60#1": {
+      "en": "Building regulations do not permit commercial deliveries through the front lobby.",
+      "surface": "permit"
+    },
+    "g60#2": {
+      "en": "The new barcode scanner enables clerks to verify inventory in seconds.",
+      "surface": "enables"
+    },
+    "g60#3": {
+      "en": "Only the finance director may authorize reimbursements exceeding two thousand dollars.",
+      "surface": "authorize"
+    },
+    "g60#4": {
+      "en": "A gold membership card entitles holders to complimentary airport lounge entry.",
+      "surface": "entitles"
+    },
+    "g61#0": {
+      "en": "Please reserve the boardroom through the calendar app at least two days ahead.",
+      "surface": "reserve"
+    },
+    "g61#1": {
+      "en": "Our travel desk can book direct morning flights for visiting engineers.",
+      "surface": "book"
+    },
+    "g61#2": {
+      "en": "Guests should make a reservation early for the private dining room.",
+      "surface": "make a reservation"
+    },
+    "g62#0": {
+      "en": "Both software vendors signed a joint licensing agreement on Tuesday afternoon.",
+      "surface": "agreement"
+    },
+    "g62#1": {
+      "en": "Our legal counsel reviewed every clause of the three-year maintenance contract.",
+      "surface": "contract"
+    }
+  },
+  "collocationContent": {
+    "c1": {
+      "sentence": "The operations committee voted to implement a change in our weekend shift rotation.",
+      "answer": "implement",
+      "distractors": [
+        "invent",
+        "imply",
+        "impress"
+      ]
+    },
+    "c2": {
+      "sentence": "Management decided to institute a system for tracking visitor badges digitally.",
+      "answer": "institute",
+      "distractors": [
+        "instruct",
+        "insist",
+        "inspect"
+      ]
+    },
+    "c3": {
+      "sentence": "Ms. Cho received a promotion in recognition of her exemplary performance this year.",
+      "answer": "exemplary",
+      "distractors": [
+        "empty",
+        "exempt",
+        "excessive"
+      ]
+    },
+    "c4": {
+      "sentence": "Before opening the southern factory, engineers completed an exhaustive study of soil drainage.",
+      "answer": "exhaustive",
+      "distractors": [
+        "exhausted",
+        "exclusive",
+        "exotic"
+      ]
+    },
+    "c5": {
+      "sentence": "Our software developers work closely with quality analysts to fix bugs rapidly.",
+      "answer": "closely",
+      "distractors": [
+        "narrowly",
+        "tightly",
+        "nearly"
+      ]
+    },
+    "c6": {
+      "sentence": "The board members unanimously approve the revised sustainability budget every autumn.",
+      "answer": "unanimously",
+      "distractors": [
+        "anonymously",
+        "unusually",
+        "unevenly"
+      ]
+    },
+    "c7": {
+      "sentence": "Every newsletter subscriber receives a redeemable coupon for twenty percent off stationery.",
+      "answer": "redeemable",
+      "distractors": [
+        "readable",
+        "reliable",
+        "removable"
+      ]
+    },
+    "c8": {
+      "sentence": "The new training center is conveniently located two blocks from Central Station.",
+      "answer": "conveniently",
+      "distractors": [
+        "commonly",
+        "currently",
+        "constantly"
+      ]
+    },
+    "c9": {
+      "sentence": "Sponsoring regional design workshops helped the studio build recognition among architects.",
+      "answer": "recognition",
+      "distractors": [
+        "recollection",
+        "recommendation",
+        "recreation"
+      ]
+    },
+    "c10": {
+      "sentence": "All passenger elevators undergo routine maintenance on the first Sunday of each month.",
+      "answer": "routine",
+      "distractors": [
+        "route",
+        "casual",
+        "random"
+      ]
+    },
+    "c11": {
+      "sentence": "The bank agreed to waive a fee for new business accounts opened in May.",
+      "answer": "waive",
+      "distractors": [
+        "wave",
+        "waste",
+        "wait"
+      ]
+    },
+    "c12": {
+      "sentence": "All panel speakers are asked to arrive punctually for the sound check at nine.",
+      "answer": "punctually",
+      "distractors": [
+        "partially",
+        "plainly",
+        "publicly"
+      ]
+    },
+    "c13": {
+      "sentence": "The north parking garage will remain closed for resurfacing until further notice.",
+      "answer": "further",
+      "distractors": [
+        "farther",
+        "future",
+        "former"
+      ]
+    },
+    "c14": {
+      "sentence": "Please renew a subscription to our industry journal before your access expires Friday.",
+      "answer": "renew",
+      "distractors": [
+        "repair",
+        "return",
+        "replace"
+      ]
+    },
+    "c15": {
+      "sentence": "A neutral mediator helped both contractors settle a disagreement over invoice dates.",
+      "answer": "settle",
+      "distractors": [
+        "seat",
+        "send",
+        "sell"
+      ]
+    },
+    "c16": {
+      "sentence": "Heating bills were unusually high in February because of the prolonged cold snap.",
+      "answer": "unusually",
+      "distractors": [
+        "unanimously",
+        "urgently",
+        "utterly"
+      ]
+    },
+    "c17": {
+      "sentence": "A higher retail price does not necessarily guarantee longer battery lifespan.",
+      "answer": "necessarily",
+      "distractors": [
+        "needlessly",
+        "naturally",
+        "nearly"
+      ]
+    },
+    "c18": {
+      "sentence": "The cafeteria replaced plastic forks and disposable containers with compostable trays.",
+      "answer": "disposable",
+      "distractors": [
+        "dependable",
+        "durable",
+        "divisible"
+      ]
+    },
+    "c19": {
+      "sentence": "Clear weekly checkpoints help remote teams achieve a goal ahead of schedule.",
+      "answer": "achieve",
+      "distractors": [
+        "arrive",
+        "approve",
+        "advise"
+      ]
+    },
+    "c20": {
+      "sentence": "Our packaging plant switched to environmentally friendly inks made from soy oil.",
+      "answer": "environmentally",
+      "distractors": [
+        "economically",
+        "eventually",
+        "equally"
+      ]
+    },
+    "c21": {
+      "sentence": "Annual online orders will nearly double once the mobile checkout launches.",
+      "answer": "nearly",
+      "distractors": [
+        "closely",
+        "hardly",
+        "rarely"
+      ]
+    },
+    "c22": {
+      "sentence": "Following electrical testing, the expanded cold storage wing is now fully operational.",
+      "answer": "operational",
+      "distractors": [
+        "optional",
+        "occasional",
+        "original"
+      ]
+    },
+    "c23": {
+      "sentence": "Launching the bilingual portal ahead of schedule was a true collaborative effort.",
+      "answer": "collaborative",
+      "distractors": [
+        "collectible",
+        "comparable",
+        "comfortable"
+      ]
+    },
+    "c24": {
+      "sentence": "Regional warranty terms may slightly differ depending on local consumer statutes.",
+      "answer": "slightly",
+      "distractors": [
+        "strictly",
+        "sharply",
+        "swiftly"
+      ]
+    },
+    "c25": {
+      "sentence": "Emergency evacuation maps must be prominently displayed beside every elevator bank.",
+      "answer": "prominently",
+      "distractors": [
+        "promptly",
+        "properly",
+        "previously"
+      ]
+    },
+    "c26": {
+      "sentence": "Our budget espresso machine outperforms any comparable brand in durability tests.",
+      "answer": "comparable",
+      "distractors": [
+        "compatible",
+        "capable",
+        "comfortable"
+      ]
+    },
+    "c27": {
+      "sentence": "Candidates need a finance degree or five years of equivalent experience in auditing.",
+      "answer": "equivalent",
+      "distractors": [
+        "evident",
+        "efficient",
+        "eloquent"
+      ]
+    },
+    "c28": {
+      "sentence": "Municipal inspectors may impose a fine on shops that block fire exits.",
+      "answer": "impose",
+      "distractors": [
+        "import",
+        "improve",
+        "impress"
+      ]
+    },
+    "c29": {
+      "sentence": "All conference sessions begin at nine o'clock unless otherwise stated on your badge.",
+      "answer": "otherwise",
+      "distractors": [
+        "likewise",
+        "elsewhere",
+        "nonetheless"
+      ]
+    },
+    "c30": {
+      "sentence": "Our analysts conducted preliminary research before recommending the coastal retail site.",
+      "answer": "preliminary",
+      "distractors": [
+        "primary",
+        "permanent",
+        "prominent"
+      ]
+    },
+    "c31": {
+      "sentence": "Laboratory technicians must follow guidelines strictly when handling chemical reagents.",
+      "answer": "guidelines",
+      "distractors": [
+        "headlines",
+        "deadlines",
+        "outlines"
+      ]
+    },
+    "c32": {
+      "sentence": "Next month Mr. Patel will assume responsibility for overseeing regional warehouse audits.",
+      "answer": "assume",
+      "distractors": [
+        "assure",
+        "assign",
+        "assist"
+      ]
+    },
+    "c33": {
+      "sentence": "Technicians calibrated the ventilation sensors so the cooling unit would operate properly.",
+      "answer": "properly",
+      "distractors": [
+        "promptly",
+        "proudly",
+        "publicly"
+      ]
+    }
+  },
+  "grammarNotes": {}
+}
